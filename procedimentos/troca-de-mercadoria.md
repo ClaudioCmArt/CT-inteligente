@@ -19,15 +19,13 @@ Loja (frente de caixa e balcão de trocas).
 
 ## Menu e tela de início
 
-O menu tem `Loja > Troca` (programa `LJ0116`), mas **não há formulário dessa
-tela nos executáveis analisados** — ela não foi extraída nem do
-`Simestrategia.exe` nem do `PreVenda.exe`. Não dá para descrever os campos dela
-sem inventar.
+O menu tem `Loja > Troca`, mas **ainda não há como descrever essa tela em
+detalhe** — não foi possível levantar as informações dela ainda. Não dá para
+descrever os campos sem inventar.
 
 O caminho que existe e está documentado é a **devolução**:
 
-`Loja > Devolução de Cliente` → tela **Devolução de Cliente** (programa
-`LJ0205`, executável `PreVenda.exe`).
+`Loja > Devolução de Cliente` → tela **Devolução de Cliente**.
 
 A tela tem:
 
@@ -54,7 +52,7 @@ A tela tem:
 
 ## Passos — troca pela tela de venda
 
-A tela **Venda** tem a forma de pagamento **VENDA \TROCA** (código 21). Ela
+A tela **Venda** tem a forma de pagamento **VENDA \TROCA**. Ela
 existe para registrar a troca dentro da própria venda. Na base ela **nunca foi
 usada** (0 recebimentos), então não há como confirmar o passo a passo real.
 

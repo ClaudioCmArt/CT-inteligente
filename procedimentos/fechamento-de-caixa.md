@@ -18,8 +18,7 @@ Loja (frente de caixa). É a última rotina do dia.
 
 ## Menu e tela de início
 
-`Loja > Fechamento do Caixa` → tela **Fechamento do Caixa** (programa `LJ0083`,
-executável `PreVenda.exe`).
+`Loja > Fechamento do Caixa` → tela **Fechamento do Caixa**.
 
 Atenção: existem **três telas com nome parecido**:
 

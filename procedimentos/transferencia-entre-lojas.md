@@ -12,18 +12,16 @@ Escritório (origem e, às vezes, recebedor) e loja de destino (recebimento).
 
 ## Cadastro de lojas (código → nome)
 
-| Código | Loja | Tipo |
-|---|---|---|
-| 0 | COLOR TIME ESCRITORIO | M |
-| 1 | COLOR TIME INTERNACIONAL | F |
-| 2 | COLOR TIME JERICOACOARA | F |
-| 3 | COLOR TIME F NORONHA | F |
-| 4 | COLOR TIME PRAÇA JERI | F |
-| 5 | COLOR TIME NACIONAL | F |
-| 6 | COLOR TIME NORONHA | F |
-| 99 | DPA | D |
-
-Fonte: `LJLOJ` (`EMPRESA`, `LOJA`, `Fantasia`, `TIPOLOJA`).
+| Código | Loja |
+|---|---|
+| 0 | COLOR TIME ESCRITORIO |
+| 1 | COLOR TIME INTERNACIONAL |
+| 2 | COLOR TIME JERICOACOARA |
+| 3 | COLOR TIME F NORONHA |
+| 4 | COLOR TIME PRAÇA JERI |
+| 5 | COLOR TIME NACIONAL |
+| 6 | COLOR TIME NORONHA |
+| 99 | DPA |
 
 ## Quando é usada
 
@@ -61,12 +59,12 @@ apareceu a 3, mas ela não é a regra.
 
 ## Menu e tela de início
 
-| Etapa | Caminho | Tela | Formulário |
-|---|---|---|---|
-| 1. Envio | `Estoque > Movimentação > Saída de Estoque > Transferência` | **Transferência** | `TFLJ0111_N` (`DLLEstoque.dll`) |
-| 2. Nota | `Estoque > Movimentação > Nota Fiscal > Nota Fiscal de Transferência` | **Impressão da Nota Fiscal** | `TFRM_LJ0157` |
-| 3. Recebimento | `Estoque > Movimentação > Entrada no Estoque > Transferência` | **Entrada no Estoque** | `TFRM_LJ0121` |
-| 4. Consulta | `Relatórios > Transferências entre Lojas` | **Transferências entre Lojas** | `TFRM_LJ0282` (`DllRelat.dll`) |
+| Etapa | Caminho | Tela |
+|---|---|---|
+| 1. Envio | `Estoque > Movimentação > Saída de Estoque > Transferência` | **Transferência** |
+| 2. Nota | `Estoque > Movimentação > Nota Fiscal > Nota Fiscal de Transferência` | **Impressão da Nota Fiscal** |
+| 3. Recebimento | `Estoque > Movimentação > Entrada no Estoque > Transferência` | **Entrada no Estoque** |
+| 4. Consulta | `Relatórios > Transferências entre Lojas` | **Transferências entre Lojas** |
 
 > **Atenção ao nome no menu.** A opção "TRANSFERÊNCIA" abre a **Entrada no
 > Estoque**, não a saída. A saída é a tela **Transferência**.
@@ -80,7 +78,7 @@ Tela **Transferência**. Botões: `Confirma` · `Atualizar` · `Sair`.
    - `Devolução para Fábrica`;
    - `Saída para Conserto`.
 2. **Tabela de Preço** — depende da loja de destino (ver tabela acima). No teste
-   veio `TABELA TRANSFERENCIAS` (código 3).
+   veio preenchida automaticamente como "Tabela Transferências".
 3. **Loja Destino** — escolher na lista.
 4. Incluir os itens no painel, escolhendo o modo:
    - **Manual** — digitar Referência, Cor, Tamanho e Quantidade;

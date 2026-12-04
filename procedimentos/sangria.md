@@ -20,8 +20,7 @@ Loja (frente de caixa). Exige o caixa aberto.
 
 ## Menu e tela de início
 
-`Loja > Sangria` → tela **Operações Diversas** (programa `LJ0084`, executável
-`PreVenda.exe`).
+`Loja > Sangria` → tela **Operações Diversas**.
 
 A tela tem três abas:
 

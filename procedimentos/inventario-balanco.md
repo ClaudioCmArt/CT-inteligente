@@ -66,7 +66,7 @@ barra quando a peça tem etiqueta; a de grade quando não tem.
 
 ## O que o banco registra
 
-### `LJBALANCO` — o cabeçalho do balanço
+**O cabeçalho do balanço**
 
 | Campo | Significado |
 |---|---|
@@ -76,7 +76,7 @@ barra quando a peça tem etiqueta; a de grade quando não tem.
 | `SITUACAO` | `0` = em aberto (a tela procura assim) · `2` = finalizado |
 | `TIPO` | `T` na base |
 
-### `LJBALANCO_ITEM` — uma linha por referência + cor + tamanho
+**Uma linha por referência + cor + tamanho**
 
 | Campo | Significado |
 |---|---|

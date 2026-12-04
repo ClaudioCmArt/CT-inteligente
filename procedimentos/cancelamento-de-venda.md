@@ -19,8 +19,7 @@ Loja (frente de caixa). Exige senha de gerente.
 
 ## Menu e tela de início
 
-`Loja > Cancelamento da Venda` → tela **Cancelamento de Venda** (programa
-`LJ0078`, executável `PreVenda.exe`).
+`Loja > Cancelamento da Venda` → tela **Cancelamento de Venda**.
 
 Também dá para chegar pelo botão **Cancelar** dentro da tela **Venda**.
 

@@ -19,8 +19,7 @@ Escritório / servidor. É rotina de administração — não é operação de l
 
 ## Menu e tela de início
 
-`Estoque > Backup - Banco de Dados` → tela **Geração de Backup - Banco de Dados**
-(programa `LJBACKUP`, biblioteca `SilLoja.dll`).
+`Estoque > Backup - Banco de Dados` → tela **Geração de Backup - Banco de Dados**.
 
 A tela tem:
 

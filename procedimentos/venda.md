@@ -8,8 +8,8 @@ Validado pelo responsável? **Não**.
 
 ## Estação
 
-Loja (frente de caixa). A venda é registrada no `PreVenda.exe`, não no
-`Simestrategia.exe` do escritório.
+Loja (frente de caixa). A venda é registrada no sistema de frente de caixa, não
+no sistema do escritório.
 
 ## Quando é usada
 
@@ -20,7 +20,7 @@ Loja (frente de caixa). A venda é registrada no `PreVenda.exe`, não no
 
 ## Menu e tela de início
 
-`Loja > Venda` → tela **Venda** (programa `LJ0027`, executável `PreVenda.exe`).
+`Loja > Venda` → tela **Venda**.
 
 A tela tem:
 
@@ -107,8 +107,8 @@ recebimento. Depois de recebida, entra no movimento do dia e no fechamento.
 4. **Venda gravada e não recebida** fica como pedido e não entra no caixa.
 5. **Cancelar venda** é outra rotina (botão **Cancelar** ou
    `Loja > Cancelamento da Venda`), com senha e motivo.
-6. **A venda não é feita no escritório.** Quem abre o `Simestrategia.exe` não vê
-   esta tela; ela é da frente de caixa.
+6. **A venda não é feita no escritório.** Quem usa o sistema do escritório não
+   vê esta tela; ela é da frente de caixa.
 
 ## Quando encaminhar a dúvida
 

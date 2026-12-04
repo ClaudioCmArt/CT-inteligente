@@ -19,8 +19,7 @@ recebimento de venda e a sangria não funcionam.
 
 ## Menu e tela de início
 
-`Loja > Abertura do Caixa` → tela **Abertura do Caixa** (programa `LJ0030`,
-executável `PreVenda.exe`).
+`Loja > Abertura do Caixa` → tela **Abertura do Caixa**.
 
 A tela tem:
 
