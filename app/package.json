@@ -1,0 +1,13 @@
+{
+  "name": "ct-intelligence",
+  "version": "0.1.0",
+  "description": "Assistente de passagem de função nas rotinas do Gera 3",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

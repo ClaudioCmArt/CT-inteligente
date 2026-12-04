@@ -1,0 +1,506 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<title>Folhas de validação — CT Intelligence</title>
+<style>
+@page { size: A4; margin: 14mm 12mm; }
+* { box-sizing: border-box; }
+body { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5pt;
+       color: #1d232b; line-height: 1.45; margin: 0; background: #fff; }
+section.folha { page-break-after: always; }
+section.folha:last-child { page-break-after: auto; }
+h1 { font-size: 17pt; margin: 0 0 6mm; border-bottom: 2px solid #1d232b; padding-bottom: 3mm; }
+h2 { font-size: 11.5pt; margin: 6mm 0 2mm; color: #123b5c; }
+p { margin: 1.5mm 0; }
+p.dica { background: #f2f5f8; border-left: 3px solid #7aa7c7; padding: 2.5mm 3mm;
+         font-size: 9.5pt; margin: 3mm 0 5mm; }
+table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 9.5pt; }
+th, td { border: 0.4pt solid #9aa7b4; padding: 1.6mm 2mm; text-align: left;
+         vertical-align: top; }
+th { background: #e8eef3; font-size: 9pt; }
+td:nth-child(1), th:nth-child(1) { width: 7mm; text-align: center; }
+td.marcar, th.marcar { width: 9mm; text-align: center; font-size: 12pt; }
+code { font-family: Consolas, monospace; font-size: 9pt; background: #f2f5f8; padding: 0 1mm; }
+ol, ul { margin: 1.5mm 0 3mm 5mm; padding: 0; }
+li { margin: 1mm 0; }
+ul.resultado { list-style: none; margin-left: 0; }
+ul.resultado li::before { content: "☐ "; font-size: 12pt; }
+ul.resultado li { margin: 1.5mm 0; }
+div.linhas { margin: 2mm 0; }
+div.linhas span { display: block; border-bottom: 0.5pt solid #8b98a5; height: 7mm; }
+.capa h1 { border: none; }
+.capa .meta { color: #5b6774; font-size: 10pt; margin-bottom: 8mm; }
+.capa table { font-size: 9.5pt; }
+@media screen { body { max-width: 200mm; margin: 10mm auto; padding: 0 6mm; } }
+</style></head><body>
+<section class="folha capa">
+<h1>Folhas de validação — rotinas do Gera 3</h1>
+<p class="meta">16 rotinas · CT Intelligence · imprima em A4, uma folha por rotina</p>
+<table><thead><tr><th style="width:auto;text-align:left">Rotina</th><th style="width:auto;text-align:left">Telas</th><th style="width:auto;text-align:left">Status</th></tr></thead><tbody>
+<tr><td style="width:auto;text-align:left">Cadastro de Referências</td><td style="width:auto;text-align:left">LJ0022, LJ00221</td><td style="width:auto;text-align:left">pendente</td></tr>
+<tr><td style="width:auto;text-align:left">Cadastro de cliente</td><td style="width:auto;text-align:left">LJ0082</td><td style="width:auto;text-align:left">pendente</td></tr>
+<tr><td style="width:auto;text-align:left">Cadastro de credor (fornecedor)</td><td style="width:auto;text-align:left">LJ0008, LJ0061</td><td style="width:auto;text-align:left">pendente</td></tr>
+<tr><td style="width:auto;text-align:left">Cadastro de loja</td><td style="width:auto;text-align:left">LJ0180</td><td style="width:auto;text-align:left">pendente</td></tr>
+<tr><td style="width:auto;text-align:left">Cadastros de apoio do estoque</td><td style="width:auto;text-align:left">LJ0020, LJ0003, LJ0226, LJ0494, LJ0351, LJ0001, LJ0002, LJ0311, LJ0023</td><td style="width:auto;text-align:left">pendente</td></tr>
+<tr><td style="width:auto;text-align:left">Condições de pagamento</td><td style="width:auto;text-align:left">LJ0009</td><td style="width:auto;text-align:left">pendente</td></tr>
+<tr><td style="width:auto;text-align:left">Consulta de Posição de Estoque</td><td style="width:auto;text-align:left">LJ0031</td><td style="width:auto;text-align:left">pendente</td></tr>
+<tr><td style="width:auto;text-align:left">Entrada no estoque: importada e manual</td><td style="width:auto;text-align:left">LJ0121, LJ0137, LJ01372</td><td style="width:auto;text-align:left">pendente</td></tr>
+<tr><td style="width:auto;text-align:left">Exportação de arquivos (`LJ0310`)</td><td style="width:auto;text-align:left">LJ0310</td><td style="width:auto;text-align:left">pendente</td></tr>
+<tr><td style="width:auto;text-align:left">Ficha de movimentação do item</td><td style="width:auto;text-align:left">LJ0119</td><td style="width:auto;text-align:left">pendente</td></tr>
+<tr><td style="width:auto;text-align:left">Inventário (Balanço)</td><td style="width:auto;text-align:left">LJ0165, LJ0192, LJ0108</td><td style="width:auto;text-align:left">pendente</td></tr>
+<tr><td style="width:auto;text-align:left">Natureza da operação (CFOP)</td><td style="width:auto;text-align:left">LJ0110</td><td style="width:auto;text-align:left">pendente</td></tr>
+<tr><td style="width:auto;text-align:left">Nota fiscal: qual tela usar</td><td style="width:auto;text-align:left">LJ0157, LJ0177, LJ0194</td><td style="width:auto;text-align:left">pendente</td></tr>
+<tr><td style="width:auto;text-align:left">Parâmetros do sistema (`LJ0093`)</td><td style="width:auto;text-align:left">LJ0093</td><td style="width:auto;text-align:left">pendente</td></tr>
+<tr><td style="width:auto;text-align:left">Pedido de compra</td><td style="width:auto;text-align:left">LJ0092</td><td style="width:auto;text-align:left">pendente</td></tr>
+<tr><td style="width:auto;text-align:left">Transferência de estoque entre lojas</td><td style="width:auto;text-align:left">LJ0121, LJ0111_N</td><td style="width:auto;text-align:left">pendente</td></tr>
+</tbody></table>
+<p class="dica">Cada rotina começa numa folha nova. Marque <strong>C</strong> (confere) ou <strong>N</strong> (não confere); deixe em branco o que não souber.</p>
+</section>
+<section class="folha">
+<h1>Validação — Cadastro de Referências</h1>
+<p><strong>Rotina:</strong> Cadastro de Referências</p>
+<p><strong>Telas:</strong> LJ0022, LJ00221</p>
+<p><strong>Arquivo de origem:</strong> <code>../procedimentos/referencias.md</code></p>
+<p><strong>Quem responde:</strong> ______________________________  <strong>Data:</strong> ____/____/______</p>
+<p><strong>Estação:</strong> Escritório (cadastro central) — a referência cadastrada vale para todas as lojas.</p>
+<p class="dica">Como preencher: leia cada linha e marque <strong>C</strong> se confere ou <strong>N</strong> se não confere. Linha em branco = não sei. No fim, responda as perguntas em aberto. O objetivo é achar onde o procedimento está errado, não escrever bonito.</p>
+<h2>1. A rotina é usada para isto?</h2>
+<table><thead><tr><th>#</th><th>Afirmação do procedimento</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Cadastrar peça nova (nova referência, nova cor ou novo tamanho).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Corrigir descrição, grupo, coleção, fornecedor ou NCM.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Definir preço e margem.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Inativar peça que saiu de linha.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>2. Estes campos realmente precisam de atenção?</h2>
+<table><thead><tr><th>#</th><th>Campo</th><th>Por quê</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Referência</td><td>é a chave de tudo: estoque, barra, pedido e nota apontam para ela</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Coleção / Grupo / Linha</td><td>é por aqui que os relatórios e filtros encontram a peça</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Fornecedor</td><td>erra o fornecedor, erra o custo e o relatório de compra</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>NCM / Posição NCM</td><td>erra o NCM, erra a nota fiscal</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>UN de Venda / Fator de Conversão</td><td>muda a quantidade vendida e o preço</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Custo / MC / %IPI / ICMS</td><td>muda preço e margem em todas as tabelas</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>3. Estas armadilhas acontecem na prática?</h2>
+<table><thead><tr><th>#</th><th>O procedimento afirma</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Referência é chave, não texto livre. Depois de gravada e usada em movimento, trocar o código quebra o histórico.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>STATUS só tem A (ativa) e I (inativa) na base atual. Inativar é o caminho normal; não há exclusão.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Cor e tamanho não ficam na referência — ficam nas tabelas filhas (LJREFC, LJREFT, LJBAR). Referência sem grade não vende.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>NCM errado contamina a nota. Corrigir depois não conserta nota já emitida.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>A tela checa permissão no banco (SIPRU, por empresa/loja/funcionário/ programa) — se o botão não funciona, pode ser liberação de acesso, não erro.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>4. Perguntas que só quem executa responde</h2>
+<ol><li>Quem cadastra referência hoje — escritório ou cada loja? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Calcular é usado sempre, ou só quando muda custo/margem? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Qual tabela de preço é a padrão para transferência? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Peça nova entra com Sincroniza para o Ecommerce marcado por padrão? R: ________________________________________________________________________________________</li></ol>
+<h2>5. O que falta neste procedimento</h2>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<h2>6. Resultado</h2>
+<ul class="resultado"><li>Confere — pode marcar como validado</li><li>Confere com as correções anotadas acima</li><li>Precisa ser reescrito</li><li>A rotina não é mais usada assim</li></ul>
+<p>Nome de quem validou: ______________________________  Data: ____/____/______</p>
+</section>
+<section class="folha">
+<h1>Validação — Cadastro de cliente</h1>
+<p><strong>Rotina:</strong> Cadastro de cliente</p>
+<p><strong>Telas:</strong> LJ0082</p>
+<p><strong>Arquivo de origem:</strong> <code>../procedimentos/cadastro-de-cliente.md</code></p>
+<p><strong>Quem responde:</strong> ______________________________  <strong>Data:</strong> ____/____/______</p>
+<p><strong>Estação:</strong> Loja (atendimento) e escritório (correção/consulta).</p>
+<p class="dica">Como preencher: leia cada linha e marque <strong>C</strong> se confere ou <strong>N</strong> se não confere. Linha em branco = não sei. No fim, responda as perguntas em aberto. O objetivo é achar onde o procedimento está errado, não escrever bonito.</p>
+<h2>1. A rotina é usada para isto?</h2>
+<table><thead><tr><th>#</th><th>Afirmação do procedimento</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Cliente novo querendo comprar e não tem cadastro.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Conferir se o CPF já tem cadastro (evita duplicar).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Corrigir nome, telefone, endereço ou e-mail.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Ver o histórico de compras e devoluções do cliente.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>2. Estes campos realmente precisam de atenção?</h2>
+<table><thead><tr><th>#</th><th>Campo</th><th>Por quê</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>CPF / CNPJ</td><td>é o que impede cadastro duplicado; errado, o cliente vira dois</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Nome / Razão Social</td><td>é o que sai na nota e na cobrança</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Situação</td><td>cliente inativo não aparece na venda</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Loja</td><td>amarra o cliente à loja que o cadastrou</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Telefone / WhatsApp</td><td>é o contato usado para cobrança e aviso</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Tipo Cliente</td><td>muda regra de preço/desconto em algumas operações</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>3. Estas armadilhas acontecem na prática?</h2>
+<table><thead><tr><th>#</th><th>O procedimento afirma</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Sempre consulte antes de incluir. O erro mais comum é o cliente já existir com outra grafia do nome.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>"CONSUMIDOR" é cliente genérico, não pessoa. Existem vários registros com esse nome (códigos 1 e 3 na base). Não use para identificar alguém.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>SITUAC e STATUS são campos diferentes. SITUAC é a situação cadastral; STATUS é o estado do registro (A/I). Os dois precisam estar coerentes.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>CPF e CNPJ convivem na mesma tabela. Pessoa física usa CPF; jurídica usa CGC + RAZAOSOCIAL. Preencher o campo errado deixa o cliente sem documento válido para a nota.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Importar da base central não é garantia de dado correto — confira telefone e endereço.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Excluir cliente não é o caminho. Use Situação = inativo.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>4. Perguntas que só quem executa responde</h2>
+<ol><li>Quem cadastra cliente: a loja ou o escritório? R: ________________________________________________________________________________________</li></ol>
+<ol><li>A Central Única de Clientes Maraponga Mart Moda é usada sempre ou só quando o cliente não tem cadastro? R: ________________________________________________________________________________________</li></ol>
+<ol><li>TIPOCLI e TPCLI — qual é o campo que vale para desconto? R: ________________________________________________________________________________________</li></ol>
+<ol><li>O cartão fidelidade é operado por esta tela ou por módulo separado? R: ________________________________________________________________________________________</li></ol>
+<h2>5. O que falta neste procedimento</h2>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<h2>6. Resultado</h2>
+<ul class="resultado"><li>Confere — pode marcar como validado</li><li>Confere com as correções anotadas acima</li><li>Precisa ser reescrito</li><li>A rotina não é mais usada assim</li></ul>
+<p>Nome de quem validou: ______________________________  Data: ____/____/______</p>
+</section>
+<section class="folha">
+<h1>Validação — Cadastro de credor (fornecedor)</h1>
+<p><strong>Rotina:</strong> Cadastro de credor (fornecedor)</p>
+<p><strong>Telas:</strong> LJ0008, LJ0061</p>
+<p><strong>Arquivo de origem:</strong> <code>../procedimentos/cadastro-de-credor.md</code></p>
+<p><strong>Quem responde:</strong> ______________________________  <strong>Data:</strong> ____/____/______</p>
+<p><strong>Estação:</strong> Escritório (compras/fiscal) e Fábrica — os tipos de credor incluem costura terceirizada, corte externo, estamparia e lavanderia, que são serviços da fábrica.</p>
+<p class="dica">Como preencher: leia cada linha e marque <strong>C</strong> se confere ou <strong>N</strong> se não confere. Linha em branco = não sei. No fim, responda as perguntas em aberto. O objetivo é achar onde o procedimento está errado, não escrever bonito.</p>
+<h2>1. A rotina é usada para isto?</h2>
+<table><thead><tr><th>#</th><th>Afirmação do procedimento</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Cadastrar um fornecedor novo (de produto ou de serviço).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Corrigir endereço, CNPJ, telefone ou e-mail de fornecedor.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Classificar o fornecedor pelo Tipo de Credor (é o que separa produto de serviço e alimenta o custo).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Inativar fornecedor que não se usa mais.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>2. Estes campos realmente precisam de atenção?</h2>
+<table><thead><tr><th>#</th><th>Campo</th><th>Por quê</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Tipo Credor</td><td>define se o gasto é produto, despesa ou serviço de produção</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>CNPJ/CPF</td><td>sai na nota e no financeiro; errado, o pagamento não casa</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Nome</td><td>é o que aparece na nota e no relatório</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Situação</td><td>credor inativo não aparece na hora de comprar</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Comércio</td><td>separa fornecedor de mercadoria de prestador de serviço</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>UF = EX</td><td>fornecedor do exterior muda o tratamento fiscal (importação)</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>3. Estas armadilhas acontecem na prática?</h2>
+<table><thead><tr><th>#</th><th>O procedimento afirma</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Credor ≠ cliente. São cadastros separados (LJCRE × LJCLI). O campo Cliente existe para o caso de a mesma pessoa ser as duas coisas — não significa que todo credor é cliente.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Duplicar credor é o erro mais comum (cadastrar "COSTURA MARIA" e "MARIA COSTURA"). Consulte pelo CNPJ antes.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Tipo Credor errado desclassifica o custo. Trocar depois exige corrigir os lançamentos já feitos.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Fornecedor do exterior não tem CNPJ brasileiro: UF = EX e endereço estrangeiro. Não force cidade brasileira.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>A tela LJ0061 não inclui — ela lista. Para alterar, abra a LJ0008.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Código é sequencial e aparece em documentos; não reaproveite código de credor inativo.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>4. Perguntas que só quem executa responde</h2>
+<ol><li>Quem cadastra credor hoje — compras, fiscal ou a fábrica? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Por que só 2 credores são COSTURA TERCEIROS, se a fábrica usa costura terceirizada? Os demais estão em outro lugar? R: ________________________________________________________________________________________</li></ol>
+<ol><li>COMERCIO marcado muda alguma regra prática ou é só classificação? R: ________________________________________________________________________________________</li></ol>
+<ol><li>O campo Cliente é usado? Existe caso real de credor que também compra? R: ________________________________________________________________________________________</li></ol>
+<h2>5. O que falta neste procedimento</h2>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<h2>6. Resultado</h2>
+<ul class="resultado"><li>Confere — pode marcar como validado</li><li>Confere com as correções anotadas acima</li><li>Precisa ser reescrito</li><li>A rotina não é mais usada assim</li></ul>
+<p>Nome de quem validou: ______________________________  Data: ____/____/______</p>
+</section>
+<section class="folha">
+<h1>Validação — Cadastro de loja</h1>
+<p><strong>Rotina:</strong> Cadastro de loja</p>
+<p><strong>Telas:</strong> LJ0180</p>
+<p><strong>Arquivo de origem:</strong> <code>../procedimentos/cadastro-de-loja.md</code></p>
+<p><strong>Quem responde:</strong> ______________________________  <strong>Data:</strong> ____/____/______</p>
+<p><strong>Estação:</strong> Escritório / administração. É cadastro central — vale para a rede inteira.</p>
+<p class="dica">Como preencher: leia cada linha e marque <strong>C</strong> se confere ou <strong>N</strong> se não confere. Linha em branco = não sei. No fim, responda as perguntas em aberto. O objetivo é achar onde o procedimento está errado, não escrever bonito.</p>
+<h2>1. A rotina é usada para isto?</h2>
+<table><thead><tr><th>#</th><th>Afirmação do procedimento</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Abrir uma loja nova.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Mudar endereço, telefone ou CNPJ de uma loja.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Ligar/desligar NF-e ou NFC-e de uma loja.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Definir quais tabelas de preço valem em cada loja.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>2. Estes campos realmente precisam de atenção?</h2>
+<table><thead><tr><th>#</th><th>Campo</th><th>Por quê</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Loja</td><td>é a chave usada em todo o sistema; trocar quebra o histórico</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>CNPJ / Inscrição Estadual</td><td>sai na nota; errado, a nota é rejeitada</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Tipo de Loja</td><td>matriz × filial muda numeração e obrigações</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>NF-E / NFC-e</td><td>desligar impede emissão naquela loja</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Optante do Simples / Substituição Tributária</td><td>muda o cálculo de imposto</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Tabelas de Preço</td><td>sem vínculo, a loja fica sem preço</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>3. Estas armadilhas acontecem na prática?</h2>
+<table><thead><tr><th>#</th><th>O procedimento afirma</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Não se cria loja para "teste". A loja entra na numeração fiscal e no faturamento. Para teste, use uma base separada.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Loja sem tabela de preço não vende com preço de tabela. Hoje 6 e 99 estão assim.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Mudar TIPOLOJA depois de emitir nota pode conflitar com a numeração já usada.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Status = I não apaga nada — só tira a loja das listas.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>O cadastro é central, mas a base de cada loja pode ter sua cópia (CONNECTIONSTRING, SINCRONIZA). Alteração local pode não subir para as outras.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>NFE = 'NUL' aparece em várias lojas (2, 3, 5, 6, 99) — é valor literal, não nulo. Trate como "não configurado", não como "não emite".</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>4. Perguntas que só quem executa responde</h2>
+<ol><li>Quem mantém o cadastro de loja — TI, fiscal ou administração? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Por que a loja 6 (Noronha) não tem tabela de preço vinculada? R: ________________________________________________________________________________________</li></ol>
+<ol><li>NFE/NFCE como NUL significa "não usa" ou "não configurado"? R: ________________________________________________________________________________________</li></ol>
+<ol><li>SINCRONIZA e CONNECTIONSTRING são usados hoje? A sincronização entre lojas está ativa? R: ________________________________________________________________________________________</li></ol>
+<h2>5. O que falta neste procedimento</h2>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<h2>6. Resultado</h2>
+<ul class="resultado"><li>Confere — pode marcar como validado</li><li>Confere com as correções anotadas acima</li><li>Precisa ser reescrito</li><li>A rotina não é mais usada assim</li></ul>
+<p>Nome de quem validou: ______________________________  Data: ____/____/______</p>
+</section>
+<section class="folha">
+<h1>Validação — Cadastros de apoio do estoque</h1>
+<p><strong>Rotina:</strong> Cadastros de apoio do estoque</p>
+<p><strong>Telas:</strong> LJ0020, LJ0003, LJ0226, LJ0494, LJ0351, LJ0001, LJ0002, LJ0311, LJ0023</p>
+<p><strong>Arquivo de origem:</strong> <code>../procedimentos/cadastros-de-apoio.md</code></p>
+<p><strong>Quem responde:</strong> ______________________________  <strong>Data:</strong> ____/____/______</p>
+<p><strong>Estação:</strong> Escritório. São cadastros centrais: o que se grava aqui vale para todas as lojas.</p>
+<p class="dica">Como preencher: leia cada linha e marque <strong>C</strong> se confere ou <strong>N</strong> se não confere. Linha em branco = não sei. No fim, responda as perguntas em aberto. O objetivo é achar onde o procedimento está errado, não escrever bonito.</p>
+<h2>1. A rotina é usada para isto?</h2>
+<table><thead><tr><th>#</th><th>Afirmação do procedimento</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>a lista de Coleção não tem a coleção nova;</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>a peça precisa de um Grupo que ainda não existe;</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>o NCM do fornecedor não está cadastrado;</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>é preciso criar uma tabela de preço ou mudar preço em lote.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>2. Estes campos realmente precisam de atenção?</h2>
+<table><thead><tr><th>#</th><th>Campo</th><th>Por quê</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Código</td><td>é a chave usada pela referência; trocar depois quebra o histórico</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Descrição</td><td>é o que aparece nos relatórios e na nota</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Status / Ativo</td><td>cadastro inativo não aparece na hora de escolher a referência</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>TIPO da tabela</td><td>define se a tabela é de venda ou de transferência</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>DTINICIAL do preço</td><td>preço com data futura não vale hoje</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Bloco K</td><td>muda a escrituração fiscal</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>3. Estas armadilhas acontecem na prática?</h2>
+<table><thead><tr><th>#</th><th>O procedimento afirma</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Cadastro duplicado é o erro mais comum. Antes de criar "VERÃO 2027", procure por "VERAO" — a base grava as descrições sem acento em vários lugares.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Cor e tamanho não se digitam na referência. A referência usa a grade de LJCOR/LJTAM; se faltar, a peça não tem código de barra.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Excluir não existe (ou é desencorajado): usar STATUS/Ativo.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Tabela de preço sem item não serve para nada — 5 tabelas e 1.034 preços significa que nem toda referência tem preço em toda tabela.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Copiar tabela cria preços iguais; mudar um preço depois é manual.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>NCM errado contamina a nota já emitida — corrigir depois não conserta documento transmitido.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>4. Perguntas que só quem executa responde</h2>
+<ol><li>Quem mantém esses cadastros hoje — uma pessoa só ou cada área? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Qual tabela de preço é a padrão de venda em cada loja? R: ________________________________________________________________________________________</li></ol>
+<ol><li>TIPO = V é "venda"? As tabelas 3 e 4 ficam sem tipo de propósito? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Categoria e Seção se sobrepõem a Grupo e Linha? Quando usar cada um? R: ________________________________________________________________________________________</li></ol>
+<ol><li>O Bloco K é usado na prática ou está marcado por padrão? R: ________________________________________________________________________________________</li></ol>
+<h2>5. O que falta neste procedimento</h2>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<h2>6. Resultado</h2>
+<ul class="resultado"><li>Confere — pode marcar como validado</li><li>Confere com as correções anotadas acima</li><li>Precisa ser reescrito</li><li>A rotina não é mais usada assim</li></ul>
+<p>Nome de quem validou: ______________________________  Data: ____/____/______</p>
+</section>
+<section class="folha">
+<h1>Validação — Condições de pagamento</h1>
+<p><strong>Rotina:</strong> Condições de pagamento</p>
+<p><strong>Telas:</strong> LJ0009</p>
+<p><strong>Arquivo de origem:</strong> <code>../procedimentos/condicoes-de-pagamento.md</code></p>
+<p><strong>Quem responde:</strong> ______________________________  <strong>Data:</strong> ____/____/______</p>
+<p><strong>Estação:</strong> Escritório (cadastro) e loja (escolha na venda).</p>
+<p class="dica">Como preencher: leia cada linha e marque <strong>C</strong> se confere ou <strong>N</strong> se não confere. Linha em branco = não sei. No fim, responda as perguntas em aberto. O objetivo é achar onde o procedimento está errado, não escrever bonito.</p>
+<h2>1. A rotina é usada para isto?</h2>
+<table><thead><tr><th>#</th><th>Afirmação do procedimento</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Escolher a forma de pagamento na venda (à vista, cartão, PIX, vale).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Cadastrar uma forma nova (bandeira, parcelamento, convênio).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Corrigir parcelas, prazo da primeira parcela ou desconto.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Conferir por que a venda saiu com fator/desconto diferente.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>2. Estes campos realmente precisam de atenção?</h2>
+<table><thead><tr><th>#</th><th>Campo</th><th>Por quê</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Tipo</td><td>à vista, cartão e prazo mudam a baixa e o fluxo de caixa</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Parcelas / intervalo</td><td>geram duplicatas com vencimentos errados</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Fator</td><td>é multiplicador, não percentual de desconto — confundir dobra o valor</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Desconto</td><td>desconto embutido reduz a receita sem aparecer como desconto</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Situação</td><td>forma inativa não aparece no caixa</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Loja</td><td>forma com loja fixa não vale nas outras</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>3. Estas armadilhas acontecem na prática?</h2>
+<table><thead><tr><th>#</th><th>O procedimento afirma</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>FATOR é fator, não percentual. FATOR = 1,05 multiplica por 1,05 (5% de acréscimo). Na base, todas as formas estão com 0,00 — ou seja, sem fator.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>PIX duplicado: existem duas formas PIX (41 e 42), iguais. Isso divide o relatório e confunde a operadora.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Cartão em 37 formas: cada bandeira × parcelamento é uma linha. Não crie uma por "2x sem juros" se já existe.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>LOJA vazio vale para todas — é o normal. Preencher restringe.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Inativar não apaga histórico. Vendas antigas continuam apontando para a forma inativa.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>PERCDESC × PERCDESCTITULO: um é desconto na venda, outro no título. Não são a mesma coisa.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>4. Perguntas que só quem executa responde</h2>
+<ol><li>Quem mantém as 42 formas — a loja ou o escritório? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Por que PIX está duplicado (41 e 42)? R: ________________________________________________________________________________________</li></ol>
+<ol><li>FATOR e desconto são usados em alguma negociação real? R: ________________________________________________________________________________________</li></ol>
+<ol><li>As formas INTERNET/MEIOPAGTO são usadas no e-commerce ou estão só cadastradas? R: ________________________________________________________________________________________</li></ol>
+<h2>5. O que falta neste procedimento</h2>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<h2>6. Resultado</h2>
+<ul class="resultado"><li>Confere — pode marcar como validado</li><li>Confere com as correções anotadas acima</li><li>Precisa ser reescrito</li><li>A rotina não é mais usada assim</li></ul>
+<p>Nome de quem validou: ______________________________  Data: ____/____/______</p>
+</section>
+<section class="folha">
+<h1>Validação — Consulta de Posição de Estoque</h1>
+<p><strong>Rotina:</strong> Consulta de Posição de Estoque</p>
+<p><strong>Telas:</strong> LJ0031</p>
+<p><strong>Arquivo de origem:</strong> <code>../procedimentos/posicao-de-estoque.md</code></p>
+<p><strong>Quem responde:</strong> ______________________________  <strong>Data:</strong> ____/____/______</p>
+<p><strong>Estação:</strong> Escritório e Fábrica — é consulta, não altera nada.</p>
+<p class="dica">Como preencher: leia cada linha e marque <strong>C</strong> se confere ou <strong>N</strong> se não confere. Linha em branco = não sei. No fim, responda as perguntas em aberto. O objetivo é achar onde o procedimento está errado, não escrever bonito.</p>
+<h2>1. A rotina é usada para isto?</h2>
+<table><thead><tr><th>#</th><th>Afirmação do procedimento</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Antes de transferir: saber se a peça existe e em qual loja.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Ao receber pedido de loja: verificar se há saldo para atender.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Ao desconfiar de saldo errado: comparar com a última venda/compra.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Para achar onde a peça está fisicamente (campo *Localização da Referência*).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Para imprimir a posição ou listar peças abaixo/acima de um saldo — nesse caso é o relatório LJ0065, não a consulta.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>2. Estes campos realmente precisam de atenção?</h2>
+<table><thead><tr><th>#</th><th>Campo</th><th>Por quê</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Loja</td><td>O saldo é por loja. Sem trocar a loja, você vê o estoque errado.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Situação</td><td>Ativa esconde referência inativa — se a peça "sumiu", tente Todas.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Com/Sem estoque</td><td>Sem estoque é o filtro útil para achar o que falta.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>3. Estas armadilhas acontecem na prática?</h2>
+<table><thead><tr><th>#</th><th>O procedimento afirma</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Não existe "estoque total" na tela. Para ver outra loja, troque a Loja e clique em Localizar de novo.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>A grade cobre 12 tamanhos (T1 a T12). Tamanho fora da grade não aparece na matriz.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>LJREF.STATUS só tem A (529) e I (4) na base. A opção Bloqueada existe na tela, mas não há registro com esse estado — na prática, filtrar por Bloqueada volta vazio.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Saldo zerado ou negativo é comum em peça recém-transferida (a saída baixa antes de a entrada ser lançada no destino).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>É consulta. Nada aqui corrige estoque; ajuste é feito por outra rotina (entrada/inventário).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>4. Perguntas que só quem executa responde</h2>
+<ol><li>A grade mostra EST_FISICO ou EST_FINANCEIRO? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Qual loja a equipe consulta por padrão — a própria ou uma específica? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Quando aparece divergência, quem autoriza o ajuste? R: ________________________________________________________________________________________</li></ol>
+<h2>5. O que falta neste procedimento</h2>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<h2>6. Resultado</h2>
+<ul class="resultado"><li>Confere — pode marcar como validado</li><li>Confere com as correções anotadas acima</li><li>Precisa ser reescrito</li><li>A rotina não é mais usada assim</li></ul>
+<p>Nome de quem validou: ______________________________  Data: ____/____/______</p>
+</section>
+<section class="folha">
+<h1>Validação — Entrada no estoque: importada e manual</h1>
+<p><strong>Rotina:</strong> Entrada no estoque: importada e manual</p>
+<p><strong>Telas:</strong> LJ0121, LJ0137, LJ01372</p>
+<p><strong>Arquivo de origem:</strong> <code>../procedimentos/entrada-no-estoque.md</code></p>
+<p><strong>Quem responde:</strong> ______________________________  <strong>Data:</strong> ____/____/______</p>
+<p><strong>Estação:</strong> Loja de destino (recebe) e escritório (nos casos de retirada/ajuste).</p>
+<p class="dica">Como preencher: leia cada linha e marque <strong>C</strong> se confere ou <strong>N</strong> se não confere. Linha em branco = não sei. No fim, responda as perguntas em aberto. O objetivo é achar onde o procedimento está errado, não escrever bonito.</p>
+<h2>1. A rotina é usada para isto?</h2>
+<table><thead><tr><th>#</th><th>Afirmação do procedimento</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Importada — a transferência foi enviada por outra loja e o destino vai dar baixa nela. É o fluxo normal entre lojas.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Manual — quando não há documento para importar (retirada, ajuste, conserto). Detalhe na outra ponta em transferencia-entre-lojas.md.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>2. Estes campos realmente precisam de atenção?</h2>
+<table><thead><tr><th>#</th><th>Campo</th><th>Por quê</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Documento (Controle)</td><td>amarra a entrada ao envio; número errado baixa o documento errado</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Loja Origem</td><td>se errar, a entrada entra na conta de outra loja</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Tipo de Entrada</td><td>Transferência × Conserto muda o tratamento</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Quantidade por item</td><td>é o que vira QTDE_REC</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Tabela</td><td>o preço vem da tabela; tabela diferente muda o valor</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>3. Estas armadilhas acontecem na prática?</h2>
+<table><thead><tr><th>#</th><th>O procedimento afirma</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>QTDE_REC = 0 não significa "não recebeu" — significa "não registrado". Só 14 itens têm o campo preenchido em toda a base.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>VISUALIZADO = 0 também não prova pendência — 94% dos documentos estão assim, inclusive de transferências antigas já concluídas.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>SITUAC não serve de status: 47% dos registros de LJTRANSF estão NULL.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Itens duplicados aparecem em LJTRANSFERENCIA_ITEM (mesmo documento, mesma referência, três vezes). Ao conferir, some por referência/cor/tamanho — não conte linha.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>A entrada também grava em LJTRANSF com o campo *Loja Origem* indo para LOJA_DESTINO (nome da coluna não corresponde ao conteúdo nesse caso).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Não existe "cancelar recebimento" na tela. Errou a quantidade? O caminho é ajuste de estoque, com autorização.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>4. Perguntas que só quem executa responde</h2>
+<ol><li>O dia a dia usa a importada (LJ0137) ou a manual (LJ0121)? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Por que a baixa de recebimento não é registrada? (operador não usa a tela, ou a sincronização entre lojas não marca?) R: ________________________________________________________________________________________</li></ol>
+<ol><li>Quem confere a quantidade que chega — a própria loja ou o escritório? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Conserto é usado para peças que voltam de reparo? Quem abre a entrada? R: ________________________________________________________________________________________</li></ol>
+<h2>5. O que falta neste procedimento</h2>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<h2>6. Resultado</h2>
+<ul class="resultado"><li>Confere — pode marcar como validado</li><li>Confere com as correções anotadas acima</li><li>Precisa ser reescrito</li><li>A rotina não é mais usada assim</li></ul>
+<p>Nome de quem validou: ______________________________  Data: ____/____/______</p>
+</section>
+<section class="folha">
+<h1>Validação — Exportação de arquivos (<code>LJ0310</code>)</h1>
+<p><strong>Rotina:</strong> Exportação de arquivos (<code>LJ0310</code>)</p>
+<p><strong>Telas:</strong> LJ0310</p>
+<p><strong>Arquivo de origem:</strong> <code>../procedimentos/exportacao-de-arquivos.md</code></p>
+<p><strong>Quem responde:</strong> ______________________________  <strong>Data:</strong> ____/____/______</p>
+<p><strong>Estação:</strong> Escritório — normalmente uma pessoa só, com acesso ao sistema todo.</p>
+<p class="dica">Como preencher: leia cada linha e marque <strong>C</strong> se confere ou <strong>N</strong> se não confere. Linha em branco = não sei. No fim, responda as perguntas em aberto. O objetivo é achar onde o procedimento está errado, não escrever bonito.</p>
+<h2>1. A rotina é usada para isto?</h2>
+<table><thead><tr><th>#</th><th>Afirmação do procedimento</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Fechamento do dia/semana: levar vendas, estoque e financeiro de uma loja para a matriz.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Abrir uma loja nova: copiar referências, preços e clientes da loja existente.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Enviar o balanço para consolidação.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Reenviar dados depois de uma falha de comunicação.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>2. Estes campos realmente precisam de atenção?</h2>
+<table><thead><tr><th>#</th><th>Campo</th><th>Por quê</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Loja de origem</td><td>exportar da loja errada leva dado errado para a matriz</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Período</td><td>período curto não fecha o dia; período repetido duplica</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Copiar Para / Loja Destino</td><td>sobrescreve o dado da loja destino</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Caminho do Arquivo</td><td>caminho inexistente gera arquivo em lugar nenhum</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Aba escolhida</td><td>exportar estoque quando o pedido era financeiro não dá erro — só não resolve</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>3. Estas armadilhas acontecem na prática?</h2>
+<table><thead><tr><th>#</th><th>O procedimento afirma</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>"Copiar Para" não é backup. O destino é sobrescrito com o que veio da origem. Exportar duas vezes o mesmo período pode duplicar movimento.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Exportar não valida o dado. Se a referência está errada na origem, o erro é copiado.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Cliente tem opção de exportar excluídos — ligar isso ressuscita cliente apagado na outra loja.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>"Atualizar valor em aberto do cliente" altera o campo LJCLI.VLABERTO na origem. Não é só leitura.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Pedido de compra na exportação — a tabela LJPEDIDO está vazia (0 registros); essa aba não tem o que exportar. Ver pedido-de-compra.md.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>A importação nunca rodou (DATAULTIMPORT = 1899): não presuma que o caminho de volta está testado.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>4. Perguntas que só quem executa responde</h2>
+<ol><li>Quem executa a exportação e com que frequência (diária, semanal)? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Para onde os arquivos vão — pasta de rede, FTP, e-mail? R: ________________________________________________________________________________________</li></ol>
+<ol><li>As três exportações estão S, mas a importação nunca rodou. Quem lê esses arquivos? R: ________________________________________________________________________________________</li></ol>
+<ol><li>A aba Pedido de Compra existe mesmo com LJPEDIDO vazio. Foi usada em outra época? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Exportar Clientes com "excluídos" é rotina ou foi uso pontual? R: ________________________________________________________________________________________</li></ol>
+<h2>5. O que falta neste procedimento</h2>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<h2>6. Resultado</h2>
+<ul class="resultado"><li>Confere — pode marcar como validado</li><li>Confere com as correções anotadas acima</li><li>Precisa ser reescrito</li><li>A rotina não é mais usada assim</li></ul>
+<p>Nome de quem validou: ______________________________  Data: ____/____/______</p>
+</section>
+<section class="folha">
+<h1>Validação — Ficha de movimentação do item</h1>
+<p><strong>Rotina:</strong> Ficha de movimentação do item</p>
+<p><strong>Telas:</strong> LJ0119</p>
+<p><strong>Arquivo de origem:</strong> <code>../procedimentos/ficha-movimentacao.md</code></p>
+<p><strong>Quem responde:</strong> ______________________________  <strong>Data:</strong> ____/____/______</p>
+<p><strong>Estação:</strong> Escritório (conferência) e loja (quando desconfia do saldo).</p>
+<p class="dica">Como preencher: leia cada linha e marque <strong>C</strong> se confere ou <strong>N</strong> se não confere. Linha em branco = não sei. No fim, responda as perguntas em aberto. O objetivo é achar onde o procedimento está errado, não escrever bonito.</p>
+<h2>1. A rotina é usada para isto?</h2>
+<table><thead><tr><th>#</th><th>Afirmação do procedimento</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>"O saldo está errado." — a ficha mostra cada movimento que entrou e saiu.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>"Essa peça foi vendida?" — dá para ver a venda e a data.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>"A transferência baixou o estoque?" — aparece o documento de transferência.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>"Quando foi o último inventário/balanço?" — a coluna DTBALANCO mostra.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>2. Estes campos realmente precisam de atenção?</h2>
+<table><thead><tr><th>#</th><th>Campo</th><th>Por quê</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Loja</td><td>o mesmo item tem histórico diferente em cada loja</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Período</td><td>comece largo; filtro curto esconde o movimento que causou o erro</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Tipo de Movimentação</td><td>com "todos", a lista fica longa; com um tipo só, some o resto</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Cor</td><td>sem cor, vêm todas as cores da referência juntas</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>3. Estas armadilhas acontecem na prática?</h2>
+<table><thead><tr><th>#</th><th>O procedimento afirma</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>SITUAC do movimento é quase toda NULL (218.644 de 255.182). Não filtre por situação esperando separar cancelado de ativo.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>TRANSFERENCIA (8) e TRANSF P/ LOJA (15) coexistem. Se não achar, tente o outro.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Movimento não é saldo. A ficha mostra o que passou; o saldo está em LJEST. Divergência entre os dois é sinal de ajuste ou de baixa não lançada.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>DTBALANCO indica a data do último balanço que tocou o item — útil para saber se o saldo foi "zerado" por inventário.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Não corrige. Ajuste é feito por balanço/inventário (outra rotina).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>4. Perguntas que só quem executa responde</h2>
+<ol><li>Quem usa esta ficha no dia a dia — escritório ou loja? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Qual tipo de transferência é o correto hoje: 8 ou 15? Os dois continuam em uso? R: ________________________________________________________________________________________</li></ol>
+<ol><li>O relatório em PDF é anexado em algum lugar (auditoria)? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Quando o saldo diverge, o caminho é esta ficha e depois balanço — ou existe outra tela de conferência? R: ________________________________________________________________________________________</li></ol>
+<h2>5. O que falta neste procedimento</h2>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<h2>6. Resultado</h2>
+<ul class="resultado"><li>Confere — pode marcar como validado</li><li>Confere com as correções anotadas acima</li><li>Precisa ser reescrito</li><li>A rotina não é mais usada assim</li></ul>
+<p>Nome de quem validou: ______________________________  Data: ____/____/______</p>
+</section>
+<section class="folha">
+<h1>Validação — Inventário (Balanço)</h1>
+<p><strong>Rotina:</strong> Inventário (Balanço)</p>
+<p><strong>Telas:</strong> LJ0165, LJ0192, LJ0108</p>
+<p><strong>Arquivo de origem:</strong> <code>../procedimentos/inventario-balanco.md</code></p>
+<p><strong>Quem responde:</strong> ______________________________  <strong>Data:</strong> ____/____/______</p>
+<p><strong>Estação:</strong> Fábrica e loja — quem conta é quem está com a mercadoria. A finalização e a exportação ficam no Escritório.</p>
+<p class="dica">Como preencher: leia cada linha e marque <strong>C</strong> se confere ou <strong>N</strong> se não confere. Linha em branco = não sei. No fim, responda as perguntas em aberto. O objetivo é achar onde o procedimento está errado, não escrever bonito.</p>
+<h2>1. A rotina é usada para isto?</h2>
+<table><thead><tr><th>#</th><th>Afirmação do procedimento</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Contagem periódica (fechamento de período).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Depois de uma suspeita de divergência grande (sumiço, erro de transferência).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Antes de virar o ano fiscal.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Quando o saldo do sistema "não bate" com o físico.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>2. Estes campos realmente precisam de atenção?</h2>
+<table><thead><tr><th>#</th><th>Campo</th><th>Por quê</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Data do Balanço</td><td>identifica o lote; data errada junta contagens diferentes</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Loja</td><td>contagem da loja errada ajusta o estoque errado</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Lote / Controle</td><td>dois lotes abertos na mesma data se misturam</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>EST_FISICO</td><td>é o que a pessoa contou — erro aqui vira ajuste</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>EST_FINAL nulo</td><td>item sem ajuste aplicado</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Finalizar</td><td>depois de finalizado, não se conta mais naquele lote</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>3. Estas armadilhas acontecem na prática?</h2>
+<table><thead><tr><th>#</th><th>O procedimento afirma</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Contar e não finalizar não ajusta nada. O balanço fica em aberto (SITUACAO = 0) e o estoque continua o do sistema.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Atualizar grava parcial; Finalizar fecha. Dá para salvar e continuar depois — mas duas pessoas no mesmo lote se atropelam.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Balanço não é conferência. Ele sobrescreve o saldo com a contagem. Se a contagem estiver errada, o erro vira oficial.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Item não contado: se a referência não entra no lote, o saldo dela não é ajustado — o sistema não zera automaticamente o que faltou contar.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>EST_FINAL nulo aparece em 4.861 itens: o ajuste não foi gravado. Vale conferir se esses balanços foram realmente aplicados.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Contagem por código de barra depende da etiqueta. Peça sem código não é contada nesse modo — use a grade.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>4. Perguntas que só quem executa responde</h2>
+<ol><li>Com que frequência o balanço deveria acontecer? O último foi em 10/2024. R: ________________________________________________________________________________________</li></ol>
+<ol><li>Por que 27% dos itens divergem — contagem apressada ou saldo errado? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Os 4.861 itens com EST_FINAL nulo tiveram ajuste ou ficaram pendentes? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Quem conta e quem finaliza — a mesma pessoa? Há dupla conferência? R: ________________________________________________________________________________________</li></ol>
+<ol><li>A Fábrica (lojas 3, 6 ou 99) faz inventário em outra rotina? R: ________________________________________________________________________________________</li></ol>
+<h2>5. O que falta neste procedimento</h2>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<h2>6. Resultado</h2>
+<ul class="resultado"><li>Confere — pode marcar como validado</li><li>Confere com as correções anotadas acima</li><li>Precisa ser reescrito</li><li>A rotina não é mais usada assim</li></ul>
+<p>Nome de quem validou: ______________________________  Data: ____/____/______</p>
+</section>
+<section class="folha">
+<h1>Validação — Natureza da operação (CFOP)</h1>
+<p><strong>Rotina:</strong> Natureza da operação (CFOP)</p>
+<p><strong>Telas:</strong> LJ0110</p>
+<p><strong>Arquivo de origem:</strong> <code>../procedimentos/natureza-da-operacao.md</code></p>
+<p><strong>Quem responde:</strong> ______________________________  <strong>Data:</strong> ____/____/______</p>
+<p><strong>Estação:</strong> Escritório / fiscal. É cadastro central — muda a nota de todas as lojas.</p>
+<p class="dica">Como preencher: leia cada linha e marque <strong>C</strong> se confere ou <strong>N</strong> se não confere. Linha em branco = não sei. No fim, responda as perguntas em aberto. O objetivo é achar onde o procedimento está errado, não escrever bonito.</p>
+<h2>1. A rotina é usada para isto?</h2>
+<table><thead><tr><th>#</th><th>Afirmação do procedimento</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Emitir nota e o sistema pede a natureza da operação.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Cadastrar uma operação nova (venda, transferência, devolução, conserto).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Conferir por que uma nota saiu com CFOP errado.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Explicar a diferença entre venda dentro do estado e venda para fora.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>2. Estes campos realmente precisam de atenção?</h2>
+<table><thead><tr><th>#</th><th>Campo</th><th>Por quê</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>CFOP</td><td>é o código fiscal; errado, a nota é rejeitada ou escriturada errado</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Descrição</td><td>é o que aparece na nota e no SPED</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>CST / CSOSN</td><td>define a tributação; CSOSN é para Simples, CST para regime normal</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Aba PF × PJ</td><td>os CSTs são separados; preencher só uma aba deixa a outra errada</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Produto importado</td><td>muda o CST e a base de cálculo</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Agrega IPI na base ST</td><td>muda o valor do ICMS-ST</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>3. Estas armadilhas acontecem na prática?</h2>
+<table><thead><tr><th>#</th><th>O procedimento afirma</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>3.102 × 5.102: 3.102 é entrada de compra do exterior (importação); 5.102 é saída de venda dentro do estado. São operações opostas, não duas versões da mesma. O parâmetro LJPAR.NATOPER guarda a…</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Cadastrar CFOP novo não é rotina de operador. Cada código novo precisa existir na legislação; criar código "para testar" contamina a escrituração.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>CFOP_ENTRADA está vazio em 601 das 613 naturezas. Não conte com ele para saber o código espelho.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>LJMVO (movimento de compra) tem 100.034 registros e NATOPER vazio em todos. A natureza só é gravada no documento fiscal, não no movimento.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>As duas abas precisam ficar coerentes. Uma natureza preenchida só para pessoa física gera nota errada quando o cliente é jurídico.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Descrição é texto de nota. Abreviar demais ("VENDA") dificulta a fiscalização; copiar demais polui o documento.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>4. Perguntas que só quem executa responde</h2>
+<ol><li>Quem decide o CFOP de uma operação nova — fiscal ou contabilidade externa? R: ________________________________________________________________________________________</li></ol>
+<ol><li>As 30 naturezas com "produto importado" são usadas na prática? R: ________________________________________________________________________________________</li></ol>
+<ol><li>1.102 com uma única nota é resíduo de teste? R: ________________________________________________________________________________________</li></ol>
+<ol><li>A venda de produção própria (5.101, 4.724 notas) é a que sai da Fábrica? Como o sistema distingue peça produzida de peça comprada na hora de emitir? R: ________________________________________________________________________________________</li></ol>
+<h2>5. O que falta neste procedimento</h2>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<h2>6. Resultado</h2>
+<ul class="resultado"><li>Confere — pode marcar como validado</li><li>Confere com as correções anotadas acima</li><li>Precisa ser reescrito</li><li>A rotina não é mais usada assim</li></ul>
+<p>Nome de quem validou: ______________________________  Data: ____/____/______</p>
+</section>
+<section class="folha">
+<h1>Validação — Nota fiscal: qual tela usar</h1>
+<p><strong>Rotina:</strong> Nota fiscal: qual tela usar</p>
+<p><strong>Telas:</strong> LJ0157, LJ0177, LJ0194</p>
+<p><strong>Arquivo de origem:</strong> <code>../procedimentos/nota-fiscal-qual-usar.md</code></p>
+<p><strong>Quem responde:</strong> ______________________________  <strong>Data:</strong> ____/____/______</p>
+<p><strong>Estação:</strong> Escritório (fiscal). A loja só vê a nota pronta.</p>
+<p class="dica">Como preencher: leia cada linha e marque <strong>C</strong> se confere ou <strong>N</strong> se não confere. Linha em branco = não sei. No fim, responda as perguntas em aberto. O objetivo é achar onde o procedimento está errado, não escrever bonito.</p>
+<h2>1. A rotina é usada para isto?</h2>
+<table><thead><tr><th>#</th><th>Afirmação do procedimento</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Nota emitida com natureza, cliente ou loja errada.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Rejeição da SEFAZ (a tela Autorização mostra o retorno).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Necessidade de carta de correção ou inutilização de número.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Qualquer caso de nota complementar ou devolução.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>2. Estes campos realmente precisam de atenção?</h2>
+<table><thead><tr><th>#</th><th>Campo</th><th>Por quê</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Cliente e Loja</td><td>erra a loja, erra o destinatário da nota</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Nat. Operação</td><td>define CFOP, CST e o tratamento fiscal inteiro</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Finalidade da Nota</td><td>NF-e normal, devolução, complementar, ajuste</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Tipo de Frete</td><td>muda o valor do frete e o ICMS</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Chave Referenciada</td><td>obrigatória quando a nota referencia outra</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Volumes / Peso / Espécie</td><td>exigidos no transporte e conferidos na chegada</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>3. Estas armadilhas acontecem na prática?</h2>
+<table><thead><tr><th>#</th><th>O procedimento afirma</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Duas telas com nome parecido. LJ0157 é *Impressão da Nota Fiscal* (da transferência); LJ0194 é *Notas Fiscais Diversas*. Trocar as duas gera nota com natureza errada.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>LJ0187 (Notas Fiscais Diversas, no menu) não tem formulário extraído — provavelmente é a versão antiga da LJ0194 ou uma tela carregada de outro módulo. Só a operação confirma.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Cancelar não apaga. O documento volta para a fila; a mensagem do sistema é *"O Sistema irá deixar a transferência disponível para emitir outra nota."*</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>A tela de saída valida a NF-e antes de liberar — consulta NF_E com ID_STATUS IN (10, 77, 88) e modelo 55. Nota em outra situação trava a operação.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>LJENTNF (menu: NOTA FISCAL) também não tem formulário extraído. Não confundir com LJ0177.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Natureza de operação não se adivinha. Se a nota é de transferência, use a natureza de transferência; se é venda, a de venda.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>4. Perguntas que só quem executa responde</h2>
+<ol><li>A mercadoria está saindo para outra loja? → LJ0157 (transferência). R: ________________________________________________________________________________________</li></ol>
+<ol><li>A mercadoria está entrando, veio de fornecedor? → LJ0177 (entrada). R: ________________________________________________________________________________________</li></ol>
+<ol><li>É venda, bonificação, brinde, remessa para conserto ou outro caso avulso? → LJ0194 (nota diversa). R: ________________________________________________________________________________________</li></ol>
+<h2>5. O que falta neste procedimento</h2>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<h2>6. Resultado</h2>
+<ul class="resultado"><li>Confere — pode marcar como validado</li><li>Confere com as correções anotadas acima</li><li>Precisa ser reescrito</li><li>A rotina não é mais usada assim</li></ul>
+<p>Nome de quem validou: ______________________________  Data: ____/____/______</p>
+</section>
+<section class="folha">
+<h1>Validação — Parâmetros do sistema (<code>LJ0093</code>)</h1>
+<p><strong>Rotina:</strong> Parâmetros do sistema (<code>LJ0093</code>)</p>
+<p><strong>Telas:</strong> LJ0093</p>
+<p><strong>Arquivo de origem:</strong> <code>../procedimentos/parametros-do-sistema.md</code></p>
+<p><strong>Quem responde:</strong> ______________________________  <strong>Data:</strong> ____/____/______</p>
+<p><strong>Estação:</strong> Escritório — administração do sistema. A Fábrica sente o efeito, mas não deve mexer.</p>
+<p class="dica">Como preencher: leia cada linha e marque <strong>C</strong> se confere ou <strong>N</strong> se não confere. Linha em branco = não sei. No fim, responda as perguntas em aberto. O objetivo é achar onde o procedimento está errado, não escrever bonito.</p>
+<h2>1. A rotina é usada para isto?</h2>
+<table><thead><tr><th>#</th><th>Afirmação do procedimento</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Qualquer mudança em Nota Fiscal, CSOSN, Simples ou CFOP.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Ligar limite de crédito.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Configurar exportação/importação entre lojas.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Mudança de tabela de preço padrão.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>2. Estes campos realmente precisam de atenção?</h2>
+<table><thead><tr><th>#</th><th>Campo</th><th>Por quê</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Tabela de Preço Padrão</td><td>muda o preço de tudo que a loja vende</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Forma de Pagamento Padrão</td><td>muda a forma que a venda assume sem escolha</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>NATOPER / CFOP</td><td>muda a tributação da nota</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>CSOSN / Simples</td><td>muda o imposto de toda emissão</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Exportação (S/N)</td><td>desligar quebra a integração com a matriz</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Usa Limite de Crédito</td><td>hoje N; ligar bloqueia venda de cliente inadimplente</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>3. Estas armadilhas acontecem na prática?</h2>
+<table><thead><tr><th>#</th><th>O procedimento afirma</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Não existe "cancelar". Sair da tela grava. Fechar no X também.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>É uma linha só. Não há parâmetro por loja: o que vale para a loja 0 vale para todas — exceto o que estiver em tabelas por loja (LJTABPRECOLOJA, LJFPG.LOJA).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>NATOPER = 3.102 não é o CFOP da venda. É natureza de entrada (compra). As notas de saída usam 5.102 / 5.101. Ver natureza-da-operacao.md.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>LOJACLI = 5 com CLIPADRAO vazio: a loja do cliente padrão está definida, mas não há cliente padrão. Combinação estranha — confirmar se é intencional.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>DATAULTIMPORT = 1899 é o "nunca" do sistema. A importação está ligada e nunca rodou.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>LINK_CHAT aponta para o Movidesk, não para um chat interno do Gera. Se o CT Intelligence for integrado, este campo é o precedente de como o sistema já embute chat externo.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>4. Perguntas que só quem executa responde</h2>
+<ol><li>Quem tem permissão para abrir LJ0093 hoje? (o log mostra 94 aberturas, última em 15/09/2025) R: ________________________________________________________________________________________</li></ol>
+<ol><li>LOJACLI = 5 sem cliente padrão é resíduo ou intenção? R: ________________________________________________________________________________________</li></ol>
+<ol><li>NATOPER = 3.102 (compra) está certo como padrão, ou deveria ser a natureza de venda? R: ________________________________________________________________________________________</li></ol>
+<ol><li>As exportações estão S, mas a importação nunca rodou (DATAULTIMPORT 1899). A troca de dados com a matriz acontece por outro caminho? R: ________________________________________________________________________________________</li></ol>
+<ol><li>LOJATRANSFERENCIA e TABPRECOENTRADA vazios: a entrada de fornecedor usa qual tabela de preço na prática? R: ________________________________________________________________________________________</li></ol>
+<h2>5. O que falta neste procedimento</h2>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<h2>6. Resultado</h2>
+<ul class="resultado"><li>Confere — pode marcar como validado</li><li>Confere com as correções anotadas acima</li><li>Precisa ser reescrito</li><li>A rotina não é mais usada assim</li></ul>
+<p>Nome de quem validou: ______________________________  Data: ____/____/______</p>
+</section>
+<section class="folha">
+<h1>Validação — Pedido de compra</h1>
+<p><strong>Rotina:</strong> Pedido de compra</p>
+<p><strong>Telas:</strong> LJ0092</p>
+<p><strong>Arquivo de origem:</strong> <code>../procedimentos/pedido-de-compra.md</code></p>
+<p><strong>Quem responde:</strong> ______________________________  <strong>Data:</strong> ____/____/______</p>
+<p><strong>Estação:</strong> Escritório / compras. Nunca foi usado em loja.</p>
+<p class="dica">Como preencher: leia cada linha e marque <strong>C</strong> se confere ou <strong>N</strong> se não confere. Linha em branco = não sei. No fim, responda as perguntas em aberto. O objetivo é achar onde o procedimento está errado, não escrever bonito.</p>
+<h2>1. A rotina é usada para isto?</h2>
+<table><thead><tr><th>#</th><th>Afirmação do procedimento</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Registrar a intenção de compra de mercadoria de um fornecedor.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Acompanhar entrega (parcelas, prazo, prorrogação).</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Dar baixa no que chegou, total ou parcialmente.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Cancelar item ou pedido inteiro.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>2. Estes campos realmente precisam de atenção?</h2>
+<table><thead><tr><th>#</th><th>Campo</th><th>Por quê</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Fornecedor (Credor)</td><td>é quem recebe o pedido; errado, o pedido vai para o fornecedor errado</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Loja Destino</td><td>define para onde a mercadoria vai — e qual tabela de preço vale</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Pedido Forn.</td><td>é o número que o fornecedor reconhece; sem ele a conferência na entrega fica difícil</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Preço</td><td>vem de LJTPREI (PRECO1/2/3) conforme a tabela; pode ser alterado à mão</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>IPI %</td><td>entra no valor do item e no total</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Dt Entrega</td><td>é o que se cobra do fornecedor</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>3. Estas armadilhas acontecem na prática?</h2>
+<table><thead><tr><th>#</th><th>O procedimento afirma</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>A tabela está vazia porque o módulo não é usado. Não confunda "0 pedidos" com "os pedidos foram apagados" nem com "o filtro está errado".</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Pedido de compra ≠ entrada de estoque. A baixa do pedido não movimenta LJEST. Quem dá entrada é a nota fiscal de entrada.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Fornecedor no Gera é "Credor" (LJCRE) — na tela de fornecedor o título é *Cadastro de Credores*. Não procure "Fornecedor" no menu.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Existe só 1 transportadora cadastrada (LJTRA) — se o pedido exigir outra, o cadastro precisa ser feito antes.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Item cancelado continua na grade. Somar sem descontar CANC infla o total.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>A baixa é manual. Não existe integração automática com a nota do fornecedor.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>4. Perguntas que só quem executa responde</h2>
+<ol><li>A compra é controlada onde, já que não é no Gera? (planilha, e-mail, ERP da matriz?) R: ________________________________________________________________________________________</li></ol>
+<ol><li>O módulo foi desativado de propósito ou nunca foi implantado? R: ________________________________________________________________________________________</li></ol>
+<ol><li>Se for usar, quem cadastra os fornecedores (LJCRE, 26 registros) e as transportadoras (LJTRA, 1 registro)? R: ________________________________________________________________________________________</li></ol>
+<ol><li>A baixa do pedido deve ser feita por quem recebe a mercadoria ou pelo escritório? R: ________________________________________________________________________________________</li></ol>
+<h2>5. O que falta neste procedimento</h2>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<h2>6. Resultado</h2>
+<ul class="resultado"><li>Confere — pode marcar como validado</li><li>Confere com as correções anotadas acima</li><li>Precisa ser reescrito</li><li>A rotina não é mais usada assim</li></ul>
+<p>Nome de quem validou: ______________________________  Data: ____/____/______</p>
+</section>
+<section class="folha">
+<h1>Validação — Transferência de estoque entre lojas</h1>
+<p><strong>Rotina:</strong> Transferência de estoque entre lojas</p>
+<p><strong>Telas:</strong> LJ0121, LJ0111_N</p>
+<p><strong>Arquivo de origem:</strong> <code>../procedimentos/transferencia-entre-lojas.md</code></p>
+<p><strong>Quem responde:</strong> ______________________________  <strong>Data:</strong> ____/____/______</p>
+<p><strong>Estação:</strong> Escritório (origem e, às vezes, recebedor) e loja de destino (recebimento).</p>
+<p class="dica">Como preencher: leia cada linha e marque <strong>C</strong> se confere ou <strong>N</strong> se não confere. Linha em branco = não sei. No fim, responda as perguntas em aberto. O objetivo é achar onde o procedimento está errado, não escrever bonito.</p>
+<h2>1. A rotina é usada para isto?</h2>
+<table><thead><tr><th>#</th><th>Afirmação do procedimento</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Transferência para loja — envio normal de peças entre lojas.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Retirada / ajuste no estoque da loja — o escritório recebe peças que estavam na loja; a entrada é feita em modo Importada.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Devolução para fábrica e Saída para conserto — opções do campo</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>2. Estes campos realmente precisam de atenção?</h2>
+<table><thead><tr><th>#</th><th>Campo</th><th>Por quê</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>Tipo de Saída</td><td>Envio — Define transferência, devolução ou conserto</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>Loja Destino</td><td>Envio — Erro manda a peça para a loja errada</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>Tabela de Preço</td><td>Envio e entrada — Muda o valor do documento</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>Quantidade por item</td><td>Envio — Base do que o destino espera</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Loja Origem</td><td>Entrada — Confirma de onde veio</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>Controle</td><td>Entrada — Amarra a entrada ao documento enviado</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>3. Estas armadilhas acontecem na prática?</h2>
+<table><thead><tr><th>#</th><th>O procedimento afirma</th><th>C</th><th>N</th><th>Observação</th></tr></thead><tbody><tr><td>1</td><td>A grade de consulta mostra o nome da loja errado. No teste, o Controle 5156 (LOJA_DESTINO = 1 = INTERNACIONAL) apareceu como "1 COLOR TIME ESCRITORIO". Confie no código, não no nome.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>2</td><td>QTDE_REC é exceção, não regra. Em 32.226 itens, só 14 têm recebimento registrado — são os casos de retirada/ajuste recebidos pelo escritório.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>3</td><td>A entrada também grava em LJTRANSF (Controle 5157, LOJA_DESTINO = 0, DOCTOORIGEM = NULL). Explicação encontrada no formulário: o campo *Loja Origem* da tela de entrada está ligado ao campo…</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>4</td><td>SITUAC não é confiável — 47% dos registros de LJTRANSF estão NULL.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>5</td><td>Descrições do menu sem acento (TRANSFER?NCIA) — defeito de dados do ERP.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr><tr><td>6</td><td>A tela de envio valida a NF-e antes de liberar. O formulário consulta NF_E (ID_STATUS IN (10, 77, 88), modelo 55). Se a nota não estiver em situação válida, a operação não avança.</td><td class="marcar">☐</td><td class="marcar">☐</td><td></td></tr></tbody></table>
+<h2>4. Perguntas que só quem executa responde</h2>
+<ol><li>Quando se usa Devolução para Fábrica e Saída para Conserto? R: ________________________________________________________________________________________</li></ol>
+<ol><li>A conferência da loja é feita na entrada Automática ou Manual no dia a dia? (o sistema oferece as duas) R: ________________________________________________________________________________________</li></ol>
+<ol><li>A entrada por Conserto é usada para peças que voltam de reparo? R: ________________________________________________________________________________________</li></ol>
+<h2>5. O que falta neste procedimento</h2>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<div class="linhas"><span></span><span></span><span></span></div>
+<h2>6. Resultado</h2>
+<ul class="resultado"><li>Confere — pode marcar como validado</li><li>Confere com as correções anotadas acima</li><li>Precisa ser reescrito</li><li>A rotina não é mais usada assim</li></ul>
+<p>Nome de quem validou: ______________________________  Data: ____/____/______</p>
+</section>
+</body></html>

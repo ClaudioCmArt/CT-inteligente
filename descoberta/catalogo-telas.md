@@ -1,0 +1,1058 @@
+# Catalogo de telas do Gera 3
+
+Gerado de `descoberta/formularios/` por `gerar_telas.py`.
+Cada linha: **legenda da tela** — programa — tabelas citadas.
+
+## DLLEstoque
+
+- **Transferência** — `TFLJ0111_N` — NF_E, LJMAQ, LJPCX, LJTRANSF, LJLOJ, LJREF
+- **Alteração de Dados Fiscais** — `TFRMALTERACAODADOSFISCAIS` — LFIPI, LFPIS, DBO, LJCRE, LFCSOSN
+- **Devolução de Fornecedor** — `TFRMDEVOLUCAOFORNECEDOR` — —
+- **Forncedor** — `TFRMENTRADACONHECIMENTO` — —
+- **Valor** — `TFRMENTRADANOTAFISCAL` — LFSIT, LFPIS, LFCSOSN, DBO, LJREFC, LJCOR
+- **Data Chegada** — `TFRMFILTROCONHECIMENTOTRANSPORTE` — —
+- **Espécie** — `TFRMFILTROENTRADANOTAFISCAL` — —
+- **Nome** — `TFRMPESQUISA` — —
+- **Data Emissão** — `TFRMPESQUISACONHECIMENTO` — —
+- **Espécie** — `TFRMPESQUISANOTAFORNECEDOR` — —
+- **frmRelNFELogErro** — `TFRMRELNFELOGERRO` — —
+- **Consulta de Referências** — `TFRM_LJ0036` — LJCRE, LJBAR, LJGRU, LJCOL
+- **Entrada no Estoque** — `TFRM_LJ0086` — LJPCX, LJREF, LJREFC, LJREFT, LJBAR, LJMAQ
+- **Entrada no Estoque** — `TFRM_LJ00861` — —
+- **Entrada no Estoque** — `TFRM_LJ00862` — LJLOJ, LJREF
+- **Movimentação no Estoque** — `TFRM_LJ0113` — LJLOJ, LJREF, LJCOL
+- **Transferência** — `TFRM_LJ01131` — —
+- **Sintético da Movimentação do Estoque** — `TFRM_LJ01132` — —
+- **Login do Usuário Gerente** — `TFRM_LOGINGER` — LJPAR
+- **Conhecimentos de Transporte** — `TFRM_MAR0053` — —
+- **gtBMPEngineDlg** — `TGTBMPENGINEDLG` — —
+- **gtDocumentDlg** — `TGTDOCUMENTDLG` — —
+- **gtExcelEngineDlg** — `TGTEXCELENGINEDLG` — —
+- **gtGIFEngineDlg** — `TGTGIFENGINEDLG` — —
+- **Preview** — `TGTIMGPRVWDLG` — —
+- **gtPlainSheetDlg** — `TGTPLAINSHEETDLG` — —
+- **gtRTFEngineDlg** — `TGTRTFENGINEDLG` — —
+- **gtXHTMLEngineDlg** — `TGTXHTMLENGINEDLG` — —
+- **Database Login** — `TLOGINDIALOG` — —
+- **Enter password** — `TPASSWORDDIALOG` — —
+- **About QuickReport** — `TQRABOUTBOX` — —
+- **Report Settings** — `TQRCOMPED` — —
+- **User Defined Functions Edtor** — `TQRENVIRONMENTEDITOR` — —
+- **Expression settings** — `TQREXPREDITORFORM` — —
+- **Text Settings** — `TQRLABELEDITORFORM` — —
+- **Printing progress** — `TQRPROGRESSFORM` — —
+- **Print Preview** — `TQRSTANDARDPREVIEW` — —
+- **QRX Text Search** — `TQRXSEARCHDLG` — —
+- **QRX Viewer** — `TQRXSTANDARDVIEWER` — —
+- **QuickReport Preview : Text Search** — `TSEARCHDLG` — —
+- **显示查找摘要** — `TWWFILTERDIALOGVIEW` — —
+- **Super Search** — `TWWFILTERDLG` — —
+- **查找** — `TWWLOCATEDLG` — —
+- **Lookup** — `TWWLOOKUPDLG` — —
+- **Dialog** — `TWWMEMODLG` — —
+- **wwRecordViewForm** — `TWWRECORDVIEWFORM` — —
+- **Edit Rich Text** — `TWWRICHEDITFORM` — —
+- **Paragraph** — `TWWRICHPARAGRAPHDIALOG` — —
+- **制表位** — `TWWRICHTABDIALOG` — —
+
+## DLLExportacao
+
+- **Form8** — `TFORM8` — —
+- **Aguarde** — `TFORMAGUARDE` — —
+- **frmBanner** — `TFRMBANNER` — —
+- **Base** — `TFRMBASE` — —
+- **Configuração de Contas** — `TFRMCADASTROBASE` — —
+- **Cadastro de Cemtro de Resultados** — `TFRMCADASTROCENTRORESULTADO` — —
+- **Histórico Contábil** — `TFRMCADASTROHISTORICOCONTABIL` — —
+- **Pesquisa** — `TFRMCONSULTAOBJETO` — —
+- **Exportação AC Fiscal** — `TFRMEXPORTACAOFORTESACFISCAL` — —
+- **Preencha a relação entre o CSOSN e a CST de ICMS** — `TFRMEXPORTACAOFORTESACFISCALCSOSN` — —
+- **Títulos Por Tipo de Cobrança** — `TFRMFILTRORELATORIOTITULOSPORTIPOCOBRANCA` — —
+- **Imagem das Referêrencias** — `TFRMFILTRORELCATALAGO` — —
+- **Exportação do Bloco K AC Fiscal** — `TFRMFRMEXPORTACAOFORTESACFISCALBLOCOK` — —
+- **Pesquisar** — `TFRMPESQUISA` — —
+- **FrmRelCatalago** — `TFRMRELCATALAGO` — —
+- **Vincular Caixa Transferência da Loja a Conta Corrente** — `TFRMVINCULARCONTACORRENTECAIXATRANFLOJA` — —
+- **Error** — `TFRXINHERITERRORFORM` — —
+- **Page Settings** — `TFRXPAGESETTINGSFORM` — —
+- **Password** — `TFRXPASSWORDFORM` — —
+- **Preview** — `TFRXPREVIEWFORM` — —
+- **Print** — `TFRXPRINTDIALOG` — —
+- **Find text** — `TFRXSEARCHDIALOG` — —
+- **Database Login** — `TLOGINDIALOG` — —
+- **Enter password** — `TPASSWORDDIALOG` — —
+- **Nome** — `TPESQUISAFORM` — —
+- **Report Preview** — `TRAVEPREVIEWFORM` — —
+- **Output Options** — `TRPSETUPFORM` — —
+- **Report Status** — `TRPSTATUSFORM` — —
+
+## DLLVendas
+
+- **ACBrNFeDANFCeFortesFr** — `TACBRNFEDANFCEFORTESFR` — —
+- **ACBrSATExtratoFortes** — `TACBRSATEXTRATOFORTESFR` — —
+- **Confirmação de Impressão** — `TCONFIRMAIMPRESSAOFRM` — —
+- **Custom Filter** — `TCXFILTERDIALOG` — —
+- **cxGridTableViewInplaceEditFormCustomizationForm** — `TCXGRIDTABLEVIEWINPLACEEDITFORMCUSTOMIZATIONFORM` — —
+- **fmFilterControlDialog** — `TFMFILTERCONTROLDIALOG` — —
+- **OnExibeMenu** — `TFORM4` — —
+- **OnObtemCampo** — `TFORM5` — —
+- **Aguarde** — `TFORMAGUARDE` — —
+- **FormDocumentoFiscal** — `TFORMDOCUMENTOFISCAL` — —
+- **FormLayoutBase** — `TFORMLAYOUTBASE` — —
+- **frlDAMDFeRL** — `TFRLDAMDFERL` — —
+- **Manifesto - Retrato** — `TFRLDAMDFERLRETRATO` — —
+- **frlDANFeEventoLR** — `TFRLDANFEEVENTORL` — —
+- **frlDANFeEventoRLRetrato** — `TFRLDANFEEVENTORLRETRATO` — —
+- **frlDANFeLR** — `TFRLDANFERL` — —
+- **DANFe - Etiqueta** — `TFRLDANFERLETIQUETA` — —
+- **frlDANFeRLPaisagem** — `TFRLDANFERLPAISAGEM` — —
+- **frlDANFeRLRetrato** — `TFRLDANFERLRETRATO` — —
+- **DANFe - Simplificado** — `TFRLDANFERLSIMPLIFICADO` — —
+- **frmAniversariantesDoDia** — `TFRMANIVERSARIANTESDODIA` — —
+- **frmCadastroBase** — `TFRMCADASTROBASE` — —
+- **Cadastro Manifesto Eletrônico de Documentos Fiscais** — `TFRMCADASTROMDFE` — —
+- **Cancelamento NF-e** — `TFRMCAMANDOCANCELAMENTO` — —
+- **Camera Dialog** — `TFRMCAMERADIALOG` — —
+- **Cancelamento MDF-e** — `TFRMCANCELAMENTOMDFE` — —
+- **Carta de Correção** — `TFRMCOMANDOCARTACORRECAO` — —
+- **Inutilização NF-e** — `TFRMCOMANDOINUTILIZACAO` — —
+- **Configuração de Email** — `TFRMCONFIGURACAOEMAIL` — —
+- **frmConfiguracaoMFe** — `TFRMCONFIGURACAOMFE` — —
+- **Conhecimento de Transporte Eletrônico** — `TFRMCONHECIMENTOTRANSPORTE` — —
+- **frmConsultaBase** — `TFRMCONSULTABASE` — —
+- **Consulta CFOP** — `TFRMCONSULTACFOP` — —
+- **frmConsultaCFOPVenda** — `TFRMCONSULTACFOPVENDA` — —
+- **Situação** — `TFRMCONSULTAMDFENAOENCERRADA` — —
+- **Pesquisa** — `TFRMCONSULTAOBJETO` — —
+- **frmDescontoAntecido** — `TFRMDESCONTOANTECIDO` — —
+- **Encerramento do MDF-e** — `TFRMENCERRAMENTOMDFE` — —
+- **Nota Fiscal** — `TFRMEXPORTAXML` — —
+- **Série** — `TFRMEXTRAIRXML` — —
+- **Resumo do Fechamento do Caixa** — `TFRMEXTRATOFECHAMENTOCAIXA` — —
+- **Filtro do Relatório do Balancete Horizontal / Vertical** — `TFRMFILTROBALANCETE` — —
+- **frmFiltroCFe** — `TFRMFILTROCFE` — —
+- **Data Emissão** — `TFRMFILTROMDFE` — —
+- **Nota** — `TFRMFILTRONOTAFISCAL` — —
+- **frmFrmRelatorioBalanceteDetalhado** — `TFRMFRMRELATORIOBALANCETEDETALHADO` — —
+- **Gerencial do TEF** — `TFRMGERENCIALTEF` — —
+- **Impressão do Ticket de Troca** — `TFRMIMPRESSAOTICKETTROCA` — —
+- **Descrição do Componente do tipo Outros** — `TFRMINFORMACAOPAGAMENTOFRETE` — —
+- **Informações do Seguro da Carga** — `TFRMINFORMACAOSEGURO` — —
+- **FrmLogEnvioNFe** — `TFRMLOGENVIONFE` — —
+- **frmMDFeDAEventoRL** — `TFRMMDFEDAEVENTORL` — —
+- **Evento - Retrato** — `TFRMMDFEDAEVENTORLRETRATO` — —
+- **frmMessageVendaRecebimento** — `TFRMMESSAGEVENDARECEBIMENTO` — —
+- **frmNFeDAInutRL** — `TFRMNFEDAINUTRL` — —
+- **Inutilização - Retrato** — `TFRMNFEDAINUTRLRETRATO` — —
+- **Nota Fiscal Diversa** — `TFRMNOTAFISCALDIVERSA` — —
+- **Nota Fiscal de Transferencia de ICMS** — `TFRMNOTAFISCALTRANSFERENCIAICMS` — —
+- **Filtro Nota Fiscal de Transferencia de ICMS** — `TFRMNOTAFISCALTRANSFERENCIAICMSFILTRO` — —
+- **Nota Fiscal Eletrônica** — `TFRMNOTASFISCAIS` — —
+- **FrmObservacoesFiscais** — `TFRMOBSERVACOESFISCAIS` — —
+- **FrmPagamentoPendenteSefaz** — `TFRMPAGAMENTOPENDENTESAFAZ` — —
+- **-** — `TFRMPDVVIEWPAGAMENTOBASE` — —
+- **frmPDVViewPagamentoBonus** — `TFRMPDVVIEWPAGAMENTOBONUS` — —
+- **Conta** — `TFRMPDVVIEWPAGAMENTOCHEQUE` — —
+- **frmPDVViewPagamentoOutros** — `TFRMPDVVIEWPAGAMENTOOUTROS` — —
+- **frmPDVViewPagamentoPOSOffline** — `TFRMPDVVIEWPAGAMENTOPOSOFFLINE` — —
+- **frmPDVViewPagamentoPOSOnline** — `TFRMPDVVIEWPAGAMENTOPOSONLINE` — —
+- **PDVView Pagamento TEF** — `TFRMPDVVIEWPAGAMENTOTEF` — —
+- **frmPDVViewSelecaoVendaGeracaoNotaFiscal** — `TFRMPDVVIEWSELECAOVENDAGERACAONOTAFISCAL` — —
+- **Veículo** — `TFRMREBOQUE` — —
+- **frmRelatorioBalancete** — `TFRMRELATORIOBALANCETE` — —
+- **FrmRelatorioComprovanteTEF** — `TFRMRELATORIOCOMPROVANTETEF` — —
+- **FrmRelatorioConsignado** — `TFRMRELATORIOCONSIGNADO` — —
+- **FrmRelatorioCupomNaoFiscal** — `TFRMRELATORIOCUPOMNAOFISCAL` — —
+- **Relatório Vale Corretor** — `TFRMRELATORIOVALECORRETOR` — —
+- **FrmRelatorioVenda** — `TFRMRELATORIOVENDA` — —
+- **frmRespostaTEF** — `TFRMRESPOSTATEF` — —
+- **Seleção de CSTs** — `TFRMSELECAOCSTS` — —
+- **Selecione o Certificado** — `TFRMSELECIONACERTIFICADO` — —
+- **FrmSelecionaDadosNFce** — `TFRMSELECIONADADOSNFCE` — —
+- **Série** — `TFRMSELECIONANFCESERIE` — —
+- **FrmSelecionaSerieNFCe** — `TFRMSELECIONASERIENFCE` — —
+- **Select columns** — `TFRMSELECTCOLUMN` — —
+- **Séries NFCe** — `TFRMSERIESNFCE` — —
+- **Unidades de Carga** — `TFRMUNIDADESCARGA` — —
+- **Unidades de Carga Conhecimento Transporte** — `TFRMUNIDADESCARGACONHECIMENTO` — —
+- **Quantidade Rateada** — `TFRMUNIDADESTRANSPORTE` — —
+- **Quantidade Rateada** — `TFRMUNIDADESTRANSPORTECONHECIMENTO` — —
+- **Dispositivo de Vale-Pedágio** — `TFRMVALEPEDAGIO` — —
+- **REST Dataware - Core** — `TFRM_ABOUT` — —
+- **Barcode editor** — `TFRXBARCODEEDITORFORM` — —
+- **frxFillEditorForm** — `TFRXFILLEDITORFORM` — —
+- **Display Format** — `TFRXFORMATEDITORFORM` — —
+- **Edit Frame** — `TFRXFRAMEEDITORFORM` — —
+- **Highlight** — `TFRXHIGHLIGHTEDITORFORM` — —
+- **Hyperlink Editor** — `TFRXHYPERLINKEDITORFORM` — —
+- **Error** — `TFRXINHERITERRORFORM` — —
+- **Memo** — `TFRXMEMOEDITORFORM` — —
+- **Page Settings** — `TFRXPAGESETTINGSFORM` — —
+- **Password** — `TFRXPASSWORDFORM` — —
+- **Export to PDF** — `TFRXPDFEXPORTDIALOG` — —
+- **Preview** — `TFRXPREVIEWFORM` — —
+- **Print** — `TFRXPRINTDIALOG` — —
+- **Find text** — `TFRXSEARCHDIALOG` — —
+- **System Memo** — `TFRXSYSMEMOEDITORFORM` — —
+- **LayoutEditForm** — `TLAYOUTEDITFORM` — —
+- **Database Login** — `TLOGINDIALOG` — —
+- **Enter password** — `TPASSWORDDIALOG` — —
+- **Report Preview** — `TRAVEPREVIEWFORM` — —
+- **Output Options** — `TRPSETUPFORM` — —
+- **Report Status** — `TRPSTATUSFORM` — —
+
+## DllRelat
+
+- **SIM - Atualizar Chave de Acesso** — `TFNOVACHAVE` — —
+- **Relatório Corretor** — `TFRMFILTROCORRETOR` — LJCID
+- **Comissão por linha** — `TFRMFILTRORELCOMISSAOPORLINHA` — LJLIN, LJLOJ
+- **frmFormBaseFil** — `TFRMFORMBASEFIL` — —
+- **Mapa Diário Venda Bruta** — `TFRMMAPADIARIOVENDABRUTA` — SIPAR, LJLOJ
+- **Nome** — `TFRMPESQUISA` — —
+- **Relatório de comissão por linha** — `TFRMRELCOMISSAOPORLINHA` — —
+- **frmRelcorretor** — `TFRMRELCORRETOR` — —
+- **Filtrar Registros - Cliente** — `TFRM_LJ00151` — LJTAM, LJLOJ, LJTPCLI, LJCID
+- **Geração de arquivo CSV** — `TFRM_LJ001511` — —
+- **Agentes** — `TFRM_LJ00161` — —
+- **Bancos** — `TFRM_LJ00171` — —
+- **Emissão do Romaneio** — `TFRM_LJ00281` — —
+- **Vale do Corretor** — `TFRM_LJ00282` — —
+- **Romaneio de Cliente** — `TFRM_LJ00283` — —
+- **Romaneio de Devolução de Cliente** — `TFRM_LJ00284` — —
+- **Devolução da Consignação** — `TFRM_LJ00286` — —
+- **Emissão do Romaneio por Grupo** — `TFRM_LJ00287` — —
+- **Romaneio de Cliente** — `TFRM_LJ00288` — —
+- **Emissão do Romaneio** — `TFRM_LJ00289` — —
+- **Emissão do Romaneio** — `TFRM_LJ0028A` — —
+- **Emissão do Romaneio** — `TFRM_LJ0028B` — —
+- **Filtrar Registros - Contas a Receber** — `TFRM_LJ00320` — LJAGE, LJTPC, LJCLI, LJTPCLI, LJMOE, LJLOJ
+- **Títulos Abertos por Agente** — `TFRM_LJ0039` — LJLOJ, LJAGE, LJTPC
+- **Rel. Títulos Abertos por Cliente** — `TFRM_LJ0040` — LJCLI, LJAGE, LJLOJ, LJTPI
+- **Titulos por Cliente** — `TFRM_LJ00401` — —
+- **Títulos por Emissão** — `TFRM_LJ0041` — LJAGE, LJLOJ
+- **Titulos em Aberto** — `TFRM_LJ0042` — LJCLI, LJAGE, LJLOJ, LJTPC, LJTPI
+- **Titulos em Atraso Corrigidos** — `TFRM_LJ0043` — LJCLI, LJAGE, LJTPC, LJTPI, LJLOJ
+- **FRM_LJ00431** — `TFRM_LJ00431` — —
+- **Cheques Pré-Datado em Aberto** — `TFRM_LJ0044` — LJBCO, LJCLI, LJCRE, SIPAR, LJLOJ, LJAGE
+- **Seleção - Cheques Pagos no Intervalo - Contas a Receber** — `TFRM_LJ0045` — LJCLI, LJBCO, LJLOJ, LJAGE, LJCRTIP
+- **Baixas por Intervalo** — `TFRM_LJ0046` — LJCLI, LJAGE, LJTPI, LJCRTIP, LJTPC, LJLOJ
+- **Contas a Pagar por Vencimento** — `TFRM_LJ0048` — LJAGE, LJTIP, LJLOJ, LJBCO
+- **FRM_LJ00481** — `TFRM_LJ00481` — —
+- **Contas a  Pagar por Credor** — `TFRM_LJ0051` — LJCRE, LJLOJ, LJBCO, LJAGE
+- **FRM_LJ00511** — `TFRM_LJ00511` — —
+- **Contas a Pagar por Tipo de Credor** — `TFRM_LJ0052` — LJTIP, LJLOJ, LJAGE
+- **FRM_LJ00521** — `TFRM_LJ00521` — —
+- **Contas Pagas por Credor** — `TFRM_LJ0053` — LJAGE, LJLOJ, LJCRE, LJBCO
+- **FRM_LJ00531** — `TFRM_LJ00531` — —
+- **Contas Pagas por Intervalo** — `TFRM_LJ0054` — SIPAR, LJAGE, LJLOJ, LJTIP
+- **FRM_LJ00541** — `TFRM_LJ00541` — —
+- **Contas Pagas por Tipo de Credor** — `TFRM_LJ0055` — SIPAR, LJAGE, LJLOJ, LJTIP
+- **FRM_LJ00551** — `TFRM_LJ00551` — —
+- **Cheques Emitidos por Intervalo** — `TFRM_LJ0056` — SIPAR, LJLOJ, LJBCO
+- **FRM_LJ00561** — `TFRM_LJ00561` — —
+- **Cópia de Cheque** — `TFRM_LJ0057` — SIPAR, LJLOJ, LJBCO, LJCRE
+- **Copia de Cheque** — `TFRM_LJ00571` — —
+- **Resumo por Vencimento** — `TFRM_LJ0058` — LJTIP, LJAGE, SIPAR, LJLOJ, CRDUP
+- **Contas Recebidas no Intervalo** — `TFRM_LJ0059` — SIPAR, LJCRE, LJLOJ, LJTIP
+- **FRM_LJ00591** — `TFRM_LJ00591` — —
+- **Relação de Cidades** — `TFRM_LJ0060` — LJCID
+- **FRM_LJ00601** — `TFRM_LJ00601` — —
+- **Cadastro de Credores** — `TFRM_LJ0061` — LJTIP, LJCID
+- **FRM_LJ00611** — `TFRM_LJ00611` — —
+- **Posição de Estoque** — `TFRM_LJ0065` — LJTPRE, LJGRU, LJLOJ, LJREF, LJTEC, LJLIN
+- **Posição de Estoque - Analítico** — `TFRM_LJ00651` — —
+- **Posição de Estoque - Sintético** — `TFRM_LJ00652` — —
+- **Sintético da Promoção** — `TFRM_LJ00654` — —
+- **Posição de Estoque - Sintético** — `TFRM_LJ00655` — —
+- **Curva ABC por Referência** — `TFRM_LJ0066` — LJCOR, LJTEC, LJGRU, LJCOL, LJREF, LJLOJ
+- **Curva ABC por Referência** — `TFRM_LJ00661` — —
+- **Curva ABC por Referência** — `TFRM_LJ00663` — —
+- **Curva ABC por Referência - Tecido** — `TFRM_LJ00664` — —
+- **Curva ABC por Referência** — `TFRM_LJ00665` — —
+- **Curva ABC por Referência** — `TFRM_LJ00666` — —
+- **Curva ABC por Referencia** — `TFRM_LJ00667` — —
+- **Curva ABC de Clientes** — `TFRM_LJ0067` — LJTPRE, LJLOJ, LJTPCLI, LJCLI, LJCOL, LJCID
+- **Curva ABC de Cliente** — `TFRM_LJ00671` — —
+- **Seleção - Tabela de Preço** — `TFRM_LJ0070` — LJCOL, LJGRU, LJTPRE, DBO
+- **Tabela de Preço** — `TFRM_LJ00701` — —
+- **Vendas no Período - Analítico** — `TFRM_LJ0071` — —
+- **Vendas no Período - Analítico** — `TFRM_LJ00711` — LJCLI, LJLOJ
+- **Vendas no Período - Sintético** — `TFRM_LJ0072` — —
+- **Vendas no Período - Sintético** — `TFRM_LJ00721` — LJLOJ, LJCLI, DBO
+- **Movimentação de Clientes** — `TFRM_LJ0073` — LJCLI, LJLOJ
+- **Movimentação de Cliente** — `TFRM_LJ00731` — —
+- **Comissão de Vendedores** — `TFRM_LJ0074` — LJLOJ, SIUSU
+- **Comissão de Vendedores** — `TFRM_LJ00741` — —
+- **Comissão de Vendedores** — `TFRM_LJ00743` — —
+- **Vendas por Fornecedor** — `TFRM_LJ0079` — LJCRE, LJLOJ
+- **Vendas por Fornecedor** — `TFRM_LJ00791` — —
+- **Consignação Saída / Entrada por Período** — `TFRM_LJ0080` — LJCSG, LJLOJ
+- **Consignação Saída / Entrada por Período** — `TFRM_LJ00801` — —
+- **Consignação Saída / Entrada por Período** — `TFRM_LJ00802` — —
+- **Relatório de Horário de Alteração para Ecommerce** — `TFRM_LJ0081` — LJPAR, DBO
+- **FRM_LJ00811** — `TFRM_LJ00811` — —
+- **Relatório de Situação do Cliente** — `TFRM_LJ00823` — LJCLISITUAC, LJCLI
+- **FRM_LJ008231** — `TFRM_LJ008231` — —
+- **Entrada no Estoque** — `TFRM_LJ00861` — —
+- **Entrada no Estoque** — `TFRM_LJ00862` — LJLOJ, LJREF, LJCOL
+- **Clientes que compraram no período** — `TFRM_LJ0099` — LJCID, LJLOJ, LJREFT
+- **Posição das Consignações** — `TFRM_LJ0100` — LJLIN, LJTPCLI, SIUSU, LJLOJ, LJCOL, LJCSG
+- **Posição Analitica das Consignações** — `TFRM_LJ01001` — —
+- **Mapa Diário de Vendas** — `TFRM_LJ01011` — —
+- **Mapa Diário de Vendas** — `TFRM_LJ01012` — —
+- **Sintético de Vendas** — `TFRM_LJ01021` — —
+- **Vendas por Vendedor** — `TFRM_LJ01022` — —
+- **Vendas por Vendedor 2** — `TFRM_LJ01023` — —
+- **Pedido Pendente** — `TFRM_LJ0103` — —
+- **Pedido Pendente** — `TFRM_LJ01031` — —
+- **Rel Clientes que não compram no periodo** — `TFRM_LJ0109` — LJCID, LJLOJ
+- **Movimentação no Estoque** — `TFRM_LJ0113` — LJLOJ, LJREF, LJCOL, LJGRU, LJCAT, LJTRANSF
+- **Transferência** — `TFRM_LJ01131` — —
+- **Sintético da Movimentação do Estoque** — `TFRM_LJ01132` — —
+- **Relatorio de custo de mercadoria vendida** — `TFRM_LJ0115` — LJLIN, LJGRU, LJTPRE, LJCOL
+- **Troca de Mercadoria** — `TFRM_LJ01152` — —
+- **Troca de Mercadoria** — `TFRM_LJ01154` — —
+- **Emissão do Romaneio** — `TFRM_LJ01155` — —
+- **Troca de Mercadoria** — `TFRM_LJ01156` — —
+- **Notas Fiscais Emitidas** — `TFRM_LJ0117` — LJCLI, LJLOJ, LJNTO, LJCRE, LJCLILOJA
+- **Notas Fiscais Emitidas** — `TFRM_LJ01171` — —
+- **Notas Fiscais Emitidas** — `TFRM_LJ01172` — —
+- **Curva ABC de Vendas** — `TFRM_LJ0123` — LJLOJ
+- **Curva ABC de Vendas** — `TFRM_LJ01231` — —
+- **Comissão de Corretores** — `TFRM_LJ0126` — LJLOJ, LJCLI, LJCRT
+- **Comissão de Corretores** — `TFRM_LJ01261` — —
+- **Fechamento Diário do Estoque** — `TFRM_LJ0127` — LJLOJ, LJBALANCO
+- **Fechamento Diário do Estoque** — `TFRM_LJ01271` — —
+- **Posição do Balanço** — `TFRM_LJ0134` — LJTPRE, LJLOJ, LJBALANCO, LJLIN
+- **Posição do Balanço** — `TFRM_LJ01341` — —
+- **Posição do Balanço** — `TFRM_LJ01342` — —
+- **Posição do Balanço** — `TFRM_LJ01343` — —
+- **Comissão de Vendedores p/ Meta de Venda** — `TFRM_LJ0141` — LJLOJ, LJPAR
+- **Comissão de Vendedores p/ Meta de Venda** — `TFRM_LJ01411` — —
+- **Comissão de Vendedores p/ Meta de Venda** — `TFRM_LJ01412` — —
+- **Mapa Diário de Consignação** — `TFRM_LJ0149` — LJLOJ, LJCSG_ITENS_DEV
+- **Mapa Diário de Consignacao** — `TFRM_LJ01491` — —
+- **Posição Sintética das Consignações** — `TFRM_LJ01531` — —
+- **Entrada / Saída no Estoque** — `TFRM_LJ0154` — LJLOJ, LJCOL, LJGRU, LJCAT, LJLIN, LJMIX
+- **Entrada / Saída do Estoque** — `TFRM_LJ01541` — —
+- **Movimentação de Clientes - Sintético** — `TFRM_LJ0159` — LJCLI, LJLOJ, LJTPCLI
+- **Movimentação de Cliente - Sintético** — `TFRM_LJ01591` — —
+- **Vendas de Clientes por Grupo de Referência** — `TFRM_LJ0161` — LJCLI, LJLOJ
+- **Vendas de Clientes por Grupo de Referência** — `TFRM_LJ01611` — —
+- **Vendas no Período - Vendedor** — `TFRM_LJ0162` — LJLOJ, SIUSU
+- **Vendas no Período - Vendedor** — `TFRM_LJ01621` — —
+- **Filtrar Registros - Clientes** — `TFRM_LJ0163` — —
+- **Configura Etiquetas de Mala Direta** — `TFRM_LJ01631` — —
+- **Impressora M** — `TFRM_LJ01633` — —
+- **Clientes Atendidos - Vendedor** — `TFRM_LJ01636` — —
+- **Impressora M** — `TFRM_LJ01638` — —
+- **Impressora M** — `TFRM_LJ01639` — —
+- **Impressora M** — `TFRM_LJ0163C` — —
+- **Cliente Atendidos - Vendedor** — `TFRM_LJ0164` — LJLOJ, SIUSU
+- **Impressora Mat** — `TFRM_LJ01640` — —
+- **Clientes Atendidos - Vendedor** — `TFRM_LJ01641` — —
+- **Posição de Estoque dos Itens de Promoção** — `TFRM_LJ0168` — LJTPRE, LJBALANCO, LJGRU, LJLOJ, LJREF, LJCOL
+- **Posição de Estoque - Sintético** — `TFRM_LJ01681` — —
+- **Posição de Estoque - Analítico** — `TFRM_LJ01682` — —
+- **Tabela de Promocao** — `TFRM_LJ0169` — LJCOL, LJGRU, LJREF, LJLOJ, LJPRO
+- **Tabela de Promoção** — `TFRM_LJ01691` — —
+- **Posição de Peças em Promoção - Sintético** — `TFRM_LJ01692` — —
+- **Curva ABC de Clientes por Cidade** — `TFRM_LJ0175` — LJLOJ, LJCID, LJCLI, LJTPCLI
+- **Curva ABC de Clientes por Cidade** — `TFRM_LJ01751` — —
+- **Referências Vendidas por Vendedor** — `TFRM_LJ0176` — LJCOL, SIUSU, LJLOJ, LJLIN, LJGRU
+- **Referências vendidas por Vendedor** — `TFRM_LJ01761` — —
+- **Pedidos da Fábrica** — `TFRM_LJ0183` — LJLOJ, LJTPRE, LJCOL
+- **Curva ABC de Referência por Vendedor** — `TFRM_LJ0185` — LJGRU, LJREF, LJLOJ, LJMIX, LJCRE
+- **Curva ABC por Referência por Vendedor** — `TFRM_LJ01851` — —
+- **Curva ABC por Referência por Vendedor** — `TFRM_LJ01852` — —
+- **Posição de Estoque Consolidado das Lojas** — `TFRM_LJ0186` — LJTEC, LJLOJ, LJREF, LJCOL, LJGRU, LJCAT
+- **Posição de Estoque - Analítico** — `TFRM_LJ01862` — —
+- **Posição do estoque fiscal** — `TFRM_LJ0188` — LJBALANCO, LJTPRE, LJREF, LJLOJ, LJEST_FISCAL, FN_ESTOQUEADO
+- **Estoque Fiscal** — `TFRM_LJ01881` — —
+- **Estoque Fiscal** — `TFRM_LJ01882` — —
+- **Estoque Fiscal** — `TFRM_LJ01883` — —
+- **Estoque Fiscal** — `TFRM_LJ01884` — —
+- **Cheques Pré-Datado - Contas a Receber** — `TFRM_LJ0193` — LJBCO, LJCLI, LJLOJ
+- **Cheques Emitidos no dia** — `TFRM_LJ0197` — LJREC, LJLOJ
+- **Cheques emitidos no dia** — `TFRM_LJ01971` — —
+- **Comissão de Corretor em Aberto** — `TFRM_LJ0202` — LJLOJ, LJCRT
+- **Curva ABC por Corretor** — `TFRM_LJ0203` — LJLOJ, LJCRT
+- **Curva ABC de Corretor** — `TFRM_LJ02031` — —
+- **Curva ABC de Corretor** — `TFRM_LJ02032` — —
+- **Posição Diária do Estoque** — `TFRM_LJ0204` — LJBALANCO, LJCRE, LJLOJ, LJREF, LJCOL, LJTEC
+- **Posição Diária do Estoque** — `TFRM_LJ02041` — —
+- **Aniversário de Clientes** — `TFRM_LJ0206` — —
+- **Curva ABC de Referências Vendidas em Promoção** — `TFRM_LJ0207` — LJTEC, LJGRU, LJCOL, LJREF, LJLOJ
+- **Curva ABC de Referências Vendidas em Promoção** — `TFRM_LJ02071` — —
+- **Curva ABC de Referências Vendidas em Promoção** — `TFRM_LJ02072` — —
+- **Clientes por Bairro** — `TFRM_LJ0210` — LJCID, LJLOJ
+- **Configura Etiquetas de Mala Direta** — `TFRM_LJ02101` — —
+- **Impressora M** — `TFRM_LJ02103` — —
+- **Filtrar Registros - Corretores** — `TFRM_LJ0211` — —
+- **Configura Etiquetas de Mala Direta** — `TFRM_LJ02111` — —
+- **Impressora M** — `TFRM_LJ02113` — —
+- **Vendas com preço especial** — `TFRM_LJ0212` — LJTPRE, LJLOJ
+- **Vendas sem Nota Fiscal** — `TFRM_LJ02121` — —
+- **Clientes por Corretor** — `TFRM_LJ0213` — LJCRT
+- **Relatório de Autorizações de Crédito por Autorizador** — `TFRM_LJ0215` — —
+- **Relatório de Autorizações de Crédito por Cliente** — `TFRM_LJ0216` — —
+- **Relatório de Autorização de Crédito - Vendas x Autorizações (Auditoria)** — `TFRM_LJ0217` — —
+- **Troca de Mercadoria na Consignação** — `TFRM_LJ02201` — —
+- **Troca de Mercadoria na Consignação** — `TFRM_LJ02202` — —
+- **Mapa Semanal de Vendas - Por dia** — `TFRM_LJ02241` — —
+- **Modalidades e Tipos de Vendas por Dia** — `TFRM_LJ02242` — —
+- **Mapa Semanal de Vendas - Classificação ABC de Vendas** — `TFRM_LJ02243` — —
+- **Acompanhamento Diário da Eficiência das Vendedoras** — `TFRM_LJ02244` — —
+- **Mapa Diário de Vendas - Analítico** — `TFRM_LJ02245` — LJLOJ
+- **Mapa Diário de Vendas** — `TFRM_LJ022451` — —
+- **Mapa Semanal de vendas - Vendas Semanais por Agente** — `TFRM_LJ02246` — —
+- **Posição de Estoque por Agrupamento em uma Data** — `TFRM_LJ0227` — LJTPRE, SIPAR, LJLOJ, LJCOL, LJGRU, LJBALANCO
+- **Relatorio Posição de Estoque por Agrupamento em uma Data** — `TFRM_LJ02271` — —
+- **FRM_LJ02281** — `TFRM_LJ02281` — —
+- **FRM_LJ02282** — `TFRM_LJ02282` — —
+- **FRM_LJ02283** — `TFRM_LJ02283` — —
+- **FRM_LJ02284** — `TFRM_LJ02284` — —
+- **FRM_LJ02285** — `TFRM_LJ02285` — —
+- **FRM_LJ02286** — `TFRM_LJ02286` — —
+- **Mapa de clientes por estado** — `TFRM_LJ0231` — SIPAR, LJLOJ, LJTPCLI, LJCID
+- **Clientes** — `TFRM_LJ02311` — —
+- **Relatório sintético Mapa de cliente por Estado** — `TFRM_LJ02312` — —
+- **Mapa de venda por agrupamento em uma data** — `TFRM_LJ0232` — LJTPRE, LJBALANCO, LJCOL, LJLOJ, LJCID, LJGRU
+- **Relatorio mapa de venda por agrupamento em uma data** — `TFRM_LJ02321` — —
+- **Saldo por Cliente** — `TFRM_LJ0234` — LJLOJ, LJCLI, LJTPI, LJAGE
+- **Saldo por Cliente** — `TFRM_LJ02341` — —
+- **Cheques devolvidos por cidade** — `TFRM_LJ0235` — LJCID, SIPAR, LJALINEA, LJLOJ, LJBCO, LJCLI
+- **Rel. Curva ABC de Tecido** — `TFRM_LJ0236` — LJBALANCO, LJTPRE, LJLOJ, LJREF, LJGRU, LJTEC
+- **Curva ABC por tecido** — `TFRM_LJ02361` — —
+- **Giro no Estoque** — `TFRM_LJ0237` — LJPAR, LJCOL, LJGRU, LJREF, LJLIN, LJMIX
+- **Rel. Giro no Estoque** — `TFRM_LJ02371` — —
+- **FRM_LJ02372** — `TFRM_LJ02372` — —
+- **Referências** — `TFRM_LJ0240` — LJMIX, LJTEC, LJLIN, LJCOL, LJGRU, LJCRE
+- **Posição de Estoque - Analítico** — `TFRM_LJ02401` — —
+- **FRM_LJ02402** — `TFRM_LJ02402` — —
+- **Frequencia de compras de clientes** — `TFRM_LJ0241` — —
+- **Acompanhamento Geral de Vendas** — `TFRM_LJ0242` — SIPAR, LJLOJ, LJTPCLI
+- **Formas de Pagamento por Vendedor** — `TFRM_LJ02421` — —
+- **Balancete de Pagamentos e a Pagar** — `TFRM_LJ0244` — LJLOJ, LJAGE, LJTIP, LJCRE
+- **FRM_LJ02441** — `TFRM_LJ02441` — —
+- **Demonstrativo de Resultado - por caixa** — `TFRM_LJ0245` — LJPAR
+- **Demonstrativo de resultado** — `TFRM_LJ02451` — —
+- **Demonstrativo de resultado** — `TFRM_LJ02452` — —
+- **Movimento do Caixa** — `TFRM_LJ0248` — LJDIS, LJPAR, LJAGE
+- **Movimento do Caixa** — `TFRM_LJ02481` — —
+- **Cartão Fidelidade** — `TFRM_LJ0249` — LJCLI
+- **Rel. Cartão Fidelidade** — `TFRM_LJ02491` — —
+- **Rel. Cartão Fidelidade** — `TFRM_LJ02492` — —
+- **Gerenciamento do Estoque** — `TFRM_LJ0250` — LJPAR, LJCOL, LJGRU, LJREF, LJLIN, LJMIX
+- **Gerenciamento do Estoque** — `TFRM_LJ02501` — —
+- **Curva ABC  de Estoque por Referência** — `TFRM_LJ0252` — LJTPRE, LJLIN, LJTEC, LJBALANCO, LJLOJ, LJGRU
+- **Curva ABC de Estoque por Referência** — `TFRM_LJ02521` — —
+- **Curva ABC de Estoque por Referência - Coleção** — `TFRM_LJ02522` — —
+- **Curva ABC de Estoque por Referência** — `TFRM_LJ02523` — —
+- **Curva ABC de Estoque por Referência - Tecido** — `TFRM_LJ02524` — —
+- **Curva ABC de Estoque por Referência - Coleção** — `TFRM_LJ02525` — —
+- **Titulos em Aberto - Deduzindo taxa da administradora** — `TFRM_LJ0254` — LJCLI, LJLOJ, LJAGE, LJTPC, LJTPI
+- **Diário Faturamento** — `TFRM_LJ0255` — LJNTO
+- **Diário Auxiliar de Faturamento** — `TFRM_LJ02551` — —
+- **Resumo por Natureza de Operação** — `TFRM_LJ02552` — —
+- **Boletim de Acompanhamento no Mês** — `TFRM_LJ0256` — LJLOJ, LJTPRE
+- **Boletim de Acompanhamento no Mês** — `TFRM_LJ02561` — —
+- **Provisionamento de Pedido** — `TFRM_LJ0258` — LJCRT, LJCLI, LJCRE
+- **Sintético de Provisionamento de Pedido** — `TFRM_LJ02581` — —
+- **Prestação de Contas** — `TFRM_LJ0259` — LJLOJ, LJLIN, LJTPRE
+- **Prestação de Contas** — `TFRM_LJ02591` — —
+- **Acompanhamento de Análise de Estoque** — `TFRM_LJ0260` — LJPAR, LJCOL, LJGRU, LJREF, LJLIN, LJMIX
+- **Acompanhamento de Análise de Venda** — `TFRM_LJ02601` — —
+- **Posição de Vendas Consolidado das Lojas** — `TFRM_LJ0261` — LJREF, LJGRU, LJCOL, LJTEC, LJLIN, LJLOJ
+- **Posição de Vendas Consolidado das Lojas** — `TFRM_LJ02611` — —
+- **Tipo de Credor** — `TFRM_LJ02641` — —
+- **Balanços da Loja** — `TFRM_LJ0265` — LJLOJ
+- **Rel. Balanços da Loja** — `TFRM_LJ02651` — —
+- **Ressuprimento do Estoque** — `TFRM_LJ0266` — LJPAR, LJCOL, LJGRU, LJLIN, LJREF, DBO
+- **Ressuprimento do estoque** — `TFRM_LJ02661` — —
+- **Ressuprimento do estoque** — `TFRM_LJ02662` — —
+- **Ressuprimento do estoque** — `TFRM_LJ02663` — —
+- **Estoque ideal e máximo** — `TFRM_LJ0268` — LJPAR, LJCOL, LJGRU, LJLIN, LJMIX
+- **Estoque ideal e máximo** — `TFRM_LJ02681` — —
+- **Fluxo de Caixa** — `TFRM_LJ0270` — LJDIS, LJPAR, LJAGE
+- **Fluxo de Caixa** — `TFRM_LJ02701` — —
+- **Vendas Canceladas** — `TFRM_LJ0271` — LJLOJ
+- **Vendas Canceladas** — `TFRM_LJ02711` — —
+- **Extrato do Cliente** — `TFRM_LJ0272` — LJTPCLI, LJCSG, LJCLI, LJLOJ
+- **Extrato Analítico** — `TFRM_LJ02721` — —
+- **Extrato Sintético - Consignações** — `TFRM_LJ02722` — —
+- **Vendas por Grade** — `TFRM_LJ0273` — LJPAR, LJCOL, LJGRU, LJREF, LJLIN, LJCLI
+- **Vendas por Grade** — `TFRM_LJ02731` — —
+- **Vendas por Grade** — `TFRM_LJ02732` — —
+- **Curva ABC de Consignação** — `TFRM_LJ0274` — LJLIN, LJCRE, LJLOJ, LJREF, LJCOL, LJCLI
+- **Curva ABC por Referência** — `TFRM_LJ02741` — —
+- **Curva ABC por Referência** — `TFRM_LJ02742` — —
+- **Estoque Consolidado de Loja por Grade** — `TFRM_LJ0275` — LJPAR, LJCOL, LJGRU, LJLIN, LJREF, LJCAT
+- **Estoque Consolidado de Lojas por Grade** — `TFRM_LJ02751` — —
+- **Estoque Consolidado de Lojas por Grade** — `TFRM_LJ02752` — —
+- **Romaneio de Venda - Cancelados** — `TFRM_LJ0276` — SIPAR, LJLOJ, LJCSG
+- **Emissão do Romaneio - Cancelados** — `TFRM_LJ02761` — —
+- **Romaneio de Cliente - Cancelados** — `TFRM_LJ02762` — —
+- **Mapa Anual de Clientes por Estado** — `TFRM_LJ0277` — LJTPCLI, LJCID, LJLOJ, LJCOL, LJLIN
+- **FRM_LJ02771** — `TFRM_LJ02771` — —
+- **Remessa de Duplicatas** — `TFRM_LJ0281` — LJTPI, LJLOJ, LJAGE
+- **FRM_LJ02811** — `TFRM_LJ02811` — —
+- **Transferências entre Lojas** — `TFRM_LJ0282` — LJLOJ
+- **Sintético da Movimentação do Estoque** — `TFRM_LJ02821` — —
+- **Mapa Anual de Vendas por Grupo** — `TFRM_LJ0283` — LJGRU, LJCOL, LJLIN, LJREF, LJLOJ
+- **FRM_LJ02831** — `TFRM_LJ02831` — —
+- **FRM_LJ02832** — `TFRM_LJ02832` — —
+- **Acompanhamento de Vendas com Desconto** — `TFRM_LJ0285` — LJLOJ, LJPAR
+- **Acompanhamento de Peças em Promoção** — `TFRM_LJ02851` — —
+- **Remessa de Cheques** — `TFRM_LJ0287` — LJCRE, LJLOJ
+- **FRM_LJ02871** — `TFRM_LJ02871` — —
+- **Vendas por Coleção** — `TFRM_LJ0288` — LJPAR, LJCOL, LJGRU, LJREF, LJLIN, LJCAT
+- **Vendas por Coleção** — `TFRM_LJ02881` — —
+- **Vendas por Coleção - Sintético** — `TFRM_LJ02882` — —
+- **Trocas Convertidas em Vendas** — `TFRM_LJ0290` — LJLOJ
+- **Relatorio de Trocas Convertidas em Vendas** — `TFRM_LJ02901` — —
+- **Vendas com prazo liberado pelo gerente** — `TFRM_LJ0291` — LJLOJ
+- **FRM_LJ02911** — `TFRM_LJ02911` — —
+- **Sintético a Realizar** — `TFRM_LJ0292` — LJLOJ, LJTPC
+- **FRM_LJ02921** — `TFRM_LJ02921` — —
+- **Devoluções de Cliente** — `TFRM_LJ0293` — LJLOJ
+- **Vendas Canceladas** — `TFRM_LJ02931` — —
+- **FRM_LJ0295** — `TFRM_LJ0295` — —
+- **FRM_LJ0296** — `TFRM_LJ0296` — —
+- **FRM_LJ0297** — `TFRM_LJ0297` — —
+- **FRM_LJ0298** — `TFRM_LJ0298` — —
+- **FRM_LJ0299** — `TFRM_LJ0299` — —
+- **FRM_LJ0300** — `TFRM_LJ0300` — —
+- **FRM_LJ0301** — `TFRM_LJ0301` — —
+- **Movimentações Financeiras** — `TFRM_LJ0303` — LJAGE, LJDIS, LJPAR
+- **Fluxo de Caixa** — `TFRM_LJ03031` — —
+- **Rel. Clientes por Vendedor** — `TFRM_LJ0304` — —
+- **Clientes Atendidos - Vendedor** — `TFRM_LJ03041` — —
+- **Referências Faturadas por Clientes** — `TFRM_LJ0305` — LJCID, LJLOJ, LJCLI, LJREF, LJCOL, LJTEC
+- **Referências Faturadas por Clientes** — `TFRM_LJ03051` — —
+- **Giro X Estoque** — `TFRM_LJ0318` — LJPAR, LJCOL, LJGRU, LJREF, LJLIN, LJMIX
+- **Giro X Estoque** — `TFRM_LJ03181` — —
+- **Saldo das Contas Correntes** — `TFRM_LJ0326` — LJCCO
+- **FRM_LJ03261** — `TFRM_LJ03261` — —
+- **Resumo das Contas Correntes** — `TFRM_LJ0327` — LJCCO, LJTRN
+- **FRM_LJ03271** — `TFRM_LJ03271` — —
+- **Movimentação das Contas Correntes** — `TFRM_LJ0328` — LJCCO, LJTRN
+- **FRM_LJ03281** — `TFRM_LJ03281` — —
+- **Referências vendidas** — `TFRM_LJ0330` — LJLOJ
+- **Vendas sem Nota Fiscal** — `TFRM_LJ03301` — —
+- **Nota Fiscal de Entrada** — `TFRM_LJ0331` — LJCRE, DBO
+- **Posição do Estoque Fiscal** — `TFRM_LJ0334` — LJREF, LJLOJ, FN_ESTOQUEADO, LJEST_FISCAL, LJBALANCO, LJTPRE
+- **Estoque Fiscal** — `TFRM_LJ03341` — —
+- **Histórico de Clientes** — `TFRM_LJ0335` — LJCLI, LJCSG, LJTPCLI, LJLOJ, LJCOL, SIUSU
+- **Histórico de Clientes** — `TFRM_LJ03351` — —
+- **Lista da Vez** — `TFRM_LJ0339` — LJLOJ, LJTPCLI
+- **Vendas no Período - Sintético** — `TFRM_LJ03391` — —
+- **Lista por Loja/Vendedor** — `TFRM_LJ0340` — LJLOJ
+- **FRM_LJ03401** — `TFRM_LJ03401` — —
+- **Resumo Geral por Vendedor** — `TFRM_LJ0341` — LJLOJ, LJLISTA, SIUSU, FN_VENDADIA, LJOCLISTA
+- **FRM_LJ03411** — `TFRM_LJ03411` — —
+- **Resumo Planilha Lista da Vez** — `TFRM_LJ0342` — LJLOJ, LJLISTA, LJOCLISTA, FN_VENDADIA
+- **FRM_LJ03421** — `TFRM_LJ03421` — —
+- **Tabela de Preço Composta** — `TFRM_LJ0345` — —
+- **Outros Recebimentos** — `TFRM_LJ0346` — LJLOJ
+- **Rel. Outros Recebimentos** — `TFRM_LJ03461` — —
+- **Comissão de Vendedor** — `TFRM_LJ0347` — LJTPRE, LJLOJ
+- **Comissão de Vendedor** — `TFRM_LJ03471` — —
+- **Conferência Exportação Sefaz** — `TFRM_LJ0348` — LJLOJ, LJNTO, LJREF, LJCAT
+- **Estoque Fiscal II** — `TFRM_LJ03481` — —
+- **Rel. Inventário SEFAZ** — `TFRM_LJ03482` — —
+- **Venda Pendentes Web Loja** — `TFRM_LJ0352` — LJLOJ
+- **Vendas Pendentes Web Loja** — `TFRM_LJ03521` — —
+- **Posição do estoque fiscal** — `TFRM_LJ0359` — LJBALANCO, LJLOJ, LJEST_FISCAL, FN_ESTOQUEADO, LJREF
+- **Estoque Fiscal** — `TFRM_LJ03591` — —
+- **Posição de Estoque FiscalIII** — `TFRM_LJ0359_01` — LJLOJ, LJREF, LJPVE, LJBALANCO, FN_ESTOQUEADO, LJEST_FISCAL
+- **Estoque Fiscal** — `TFRM_LJ0359_02` — —
+- **Resumo do Caixa** — `TFRM_LJ0360` — LJLOJ, LJBALANCO, LJMAQ, LJREC
+- **Resumo do Caixa** — `TFRM_LJ03601` — —
+- **Posição do Balanço por Lote** — `TFRM_LJ0361` — LJTPRE, LJLOJ, LJLIN, LJBALANCO, SIUSU
+- **Posição do Balanço** — `TFRM_LJ03611` — —
+- **Cartão Fidelidade** — `TFRM_LJ0362` — LJCLI, DBO
+- **Rel. Cartão Fidelidade** — `TFRM_LJ03621` — —
+- **Curva ABC por Grupo** — `TFRM_LJ0363` — LJCOR, LJTEC, LJGRU, LJCOL, LJREF, LJLOJ
+- **Curva ABC por Grupo** — `TFRM_LJ03631` — —
+- **Referencias** — `TFRM_LJ0364` — LJTPRE, LJLOJ
+- **Posição de Estoque - Analítico** — `TFRM_LJ03641` — —
+- **Orçamentos no Período** — `TFRM_LJ0397` — LJLOJ, LJCLI, LJREF, LJPAR
+- **Orçamentos no Período** — `TFRM_LJ03971` — —
+- **Posição de Estoque** — `TFRM_LJ0404` — LJTPRE, LJGRU, LJLOJ, LJREF, LJTEC, LJLIN
+- **Posição de Estoque** — `TFRM_LJ04041` — —
+- **Entrada no estoque pela NFe (XML)** — `TFRM_LJ0405` — —
+- **Frm_LJ04051** — `TFRM_LJ04051` — —
+- **Referências Devolvidas na Troca** — `TFRM_LJ0406` — LJCLI, LJLOJ
+- **Referências Devolvidas na Troca** — `TFRM_LJ04061` — —
+- **Mapa de Vendas Por Hora** — `TFRM_LJ1183` — LJLOJ
+- **FRM_LJ11831** — `TFRM_LJ11831` — —
+- **Movimentação do Fechamento do Caixa** — `TFRM_LJ151515` — —
+- **Histórico de Alteração de Vendas** — `TFRM_LJREL0001` — LJLOJ, SIUSU
+- **FRM_LJREL0001_02** — `TFRM_LJREL0001_02` — —
+- **Rel. Pagamento de Bônus** — `TFRM_PAGAMENTOBONUS` — LJMETA
+- **Rel. Previsão de Pagamento de Bônus** — `TFRM_PREVISAOPAGAMENTOBONUS` — LJMETA
+- **Mapa Diário Venda Bruta** — `TFRM_RELMAPADIARIOVENDABRUTA` — —
+- **Clientes não Visitados** — `TFRM_RELPAGAMENTOBONUS` — —
+- **Previsão de Pagamento de Bônus** — `TFRM_RELPREVISAOPAGAMENTOBONUS` — —
+- **Vendas Por Tipo de Cliente** — `TFRM_RELVENDASPORTIPODECLIENTE` — —
+- **Vendas Por Tipo de Cliente** — `TFRM_VENDASPORTIPODECLIENTE` — LJCLI, LJTPCLI, SIUSU, LJPAR
+- **gtBMPEngineDlg** — `TGTBMPENGINEDLG` — —
+- **gtDocumentDlg** — `TGTDOCUMENTDLG` — —
+- **gtExcelEngineDlg** — `TGTEXCELENGINEDLG` — —
+- **gtGIFEngineDlg** — `TGTGIFENGINEDLG` — —
+- **Preview** — `TGTIMGPRVWDLG` — —
+- **gtPlainSheetDlg** — `TGTPLAINSHEETDLG` — —
+- **gtRTFEngineDlg** — `TGTRTFENGINEDLG` — —
+- **gtXHTMLEngineDlg** — `TGTXHTMLENGINEDLG` — —
+- **Database Login** — `TLOGINDIALOG` — —
+- **Enter password** — `TPASSWORDDIALOG` — —
+- **About QuickReport** — `TQRABOUTBOX` — —
+- **Report Settings** — `TQRCOMPED` — —
+- **User Defined Functions Edtor** — `TQRENVIRONMENTEDITOR` — —
+- **Expression settings** — `TQREXPREDITORFORM` — —
+- **Text Settings** — `TQRLABELEDITORFORM` — —
+- **Printing progress** — `TQRPROGRESSFORM` — —
+- **Print Preview** — `TQRSTANDARDPREVIEW` — —
+- **QRX Text Search** — `TQRXSEARCHDLG` — —
+- **QRX Viewer** — `TQRXSTANDARDVIEWER` — —
+- **QuickReport Preview : Text Search** — `TSEARCHDLG` — —
+- **显示查找摘要** — `TWWFILTERDIALOGVIEW` — —
+- **Super Search** — `TWWFILTERDLG` — —
+- **查找** — `TWWLOCATEDLG` — —
+- **Lookup** — `TWWLOOKUPDLG` — —
+- **Dialog** — `TWWMEMODLG` — —
+- **wwRecordViewForm** — `TWWRECORDVIEWFORM` — —
+- **Edit Rich Text** — `TWWRICHEDITFORM` — —
+- **Paragraph** — `TWWRICHPARAGRAPHDIALOG` — —
+- **制表位** — `TWWRICHTABDIALOG` — —
+
+## SilLoja
+
+- **Custom Filter** — `TCXFILTERDIALOG` — —
+- **fmFilterControlDialog** — `TFMFILTERCONTROLDIALOG` — —
+- **Geração de Backup - Banco de Dados** — `TFRMBACKUP` — —
+- **Gerar arquivo de Referências para Coletor** — `TFRMCOLETOR` — LJGRU
+- **Gerar arquivo para Exportação Clientes Cartão Fidelidade** — `TFRMEXPCLIENTESCARTAOFIDELIDADE` — —
+- **Exportar Financeiro p/ AG Fortes** — `TFRMEXPORTAFINANCAGFORTES` — LJAGE
+- **Doc** — `TFRMFILTROORDEMDESERVICO` — —
+- **Fluxo de Caixa** — `TFRMFLUXODECAIXA` — LJDIS, LJDIA
+- **Gerar arquivo para Terminal de Consulta de Preço** — `TFRMGERTEC` — —
+- **Qtde** — `TFRMORDEMDESERVICO` — —
+- **Pedido de compras** — `TFRMPEDIDOCOMPRA` — LJCRE, LJREF
+- **Nome** — `TFRMPESQUISA` — —
+- **Rel. Comissao Progressiva** — `TFRMRELCOMISSAOPROGRESSIVA` — —
+- **Rel. Margem de Contribuição** — `TFRMRELMARGEMCONTRIBUICAO` — LJREF, LJLOJ, LJGRU, LJCOL, LJCRT, LJCLI
+- **frmRelNFELogErro** — `TFRMRELNFELOGERRO` — —
+- **frmRelOrdemdeServico** — `TFRMRELORDEMDESERVICO` — —
+- **Posição de Estoque** — `TFRMRELPOSICAOESTOQUEDIA` — —
+- **Recibo do Corretor** — `TFRMRELRECIBOCORRETOR` — —
+- **Telemarketing** — `TFRMTELEMARKETING` — LJCID, SIUSU
+- **Títulos a Vencer Contas a Pagar** — `TFRMTITULOSAPAGAR` — DBO
+- **Rel. de Acompanhamento de Metas** — `TFRM_ACOMPANHAMENTODEMETAS` — —
+- **Relatório de Pedidos de Compras em Aberto** — `TFRM_AUTORIZACAODECOMPRA` — LJLIN, LJCRE, LJREF
+- **Bi Comercial** — `TFRM_BIGERENCIAL` — LJTPRE, LJLOJ, CPCLA
+- **Bônus** — `TFRM_BONUS` — LJBONUS
+- **Cartão Fidelidade** — `TFRM_CADASTROCARTAOFIDELIDADE` — LJCLI, LJPAR
+- **Cadastro de CSOSN** — `TFRM_CADASTROCSOSN` — LFCSOSN
+- **CST ICMS** — `TFRM_CADASTROICMS` — LFSIT
+- **CST IPI** — `TFRM_CADASTROIPI` — LFIPI, DBO
+- **Natureza da Receita (PIS/Cofins)** — `TFRM_CADASTRONATUREZADARECEITA` — LFNAT, LFPIS
+- **CST PIS/COFINS** — `TFRM_CADASTROPISCOFINS` — LFPIS
+- **Rel. de Clientes não telefonados** — `TFRM_CLIENTESNAOVISITADOS` — —
+- **Comissão Progressiva** — `TFRM_COMISSAOPROGRESSIVA` — LJCOMPROG, LJSEMANAMES
+- **Consulta de Bônus de Cliente** — `TFRM_CONSULTABONUS` — LJMETA
+- **CRM** — `TFRM_CRM` — —
+- **Exportação do Layout SEFAZ SP** — `TFRM_EXPORTALAYOUTSEFAZSP` — LJCID
+- **Faixas do Cartão Fidelidade** — `TFRM_FAIXASCARTAOFIDELIDADE` — CARTAOFIDELIDADEFAIXADEPONTOS
+- **Faixas do IRRF** — `TFRM_FAIXASIRRF` — LJIRRF
+- **Rel. Financeiro Fiscal** — `TFRM_FINANCEIROFISCAL` — —
+- **Gerar Arquivo de Estoque** — `TFRM_GERARARQUIVOESTOQUE` — LJTPRE, LJLOJ
+- **Meta de Cliente** — `TFRM_META` — LJMETA
+- **Nota Fiscal** — `TFRM_NOTAESTORNO` — —
+- **Rel. Pagamento de Bônus** — `TFRM_PAGAMENTOBONUS` — LJMETA
+- **Rel. Previsão de Pagamento de Bônus** — `TFRM_PREVISAOPAGAMENTOBONUS` — LJMETA
+- **Recibo de Corretor** — `TFRM_RECIBOCORRETOR` — LJCID
+- **Redução Z** — `TFRM_REDUCAOZ` — LJFISCAL
+- **Rel. Acompanhamento de Metas de Clientes** — `TFRM_RELACOMPMETASCLIENTES` — —
+- **Rel. Analítico de Vendedor por Cliente Telefonados** — `TFRM_RELANALITICOVENDEDORCLIENTESTELEFONADOS` — —
+- **frm_RelatAutorizacaoCompraAnalitico** — `TFRM_RELATAUTORIZACAOCOMPRAANALITICO` — —
+- **Relatório de Pedidos de Compras em Aberto** — `TFRM_RELAUTORIZACAOCOMPRA` — —
+- **frm_RelAutorizacaoCompraAnalitico** — `TFRM_RELAUTORIZACAOCOMPRAANALITICO` — —
+- **Clientes não Visitados** — `TFRM_RELCLIENTESNAOVISITADOS` — —
+- **Re. Comissao Progressiva** — `TFRM_RELCOMISSAOPROGRESSIVA` — —
+- **FRM_RelCRM** — `TFRM_RELCRM` — —
+- **Financeiro Fiscal** — `TFRM_RELFINANCEIROFISCAL` — —
+- **Clientes não Visitados** — `TFRM_RELPAGAMENTOBONUS` — —
+- **Previsão de Pagamento de Bônus** — `TFRM_RELPREVISAOPAGAMENTOBONUS` — —
+- **Rel. Vendedor por Cliente Telefonados** — `TFRM_RELVENDEDORCLIENTESTELEFONADOS` — —
+- **Semana Mês** — `TFRM_SEMANAMES` — LJSEMANAMES
+- **Serviço** — `TFRM_SERVICO` — LJSERVICO
+- **Títulos a Vencer** — `TFRM_TITULOSAVENCER` — LJCLI
+- **Rel. de Vendedor por Clientes Telefonados** — `TFRM_VENDEDORCLIENTESTELEFONADOS` — —
+- **gtBMPEngineDlg** — `TGTBMPENGINEDLG` — —
+- **gtDocumentDlg** — `TGTDOCUMENTDLG` — —
+- **gtExcelEngineDlg** — `TGTEXCELENGINEDLG` — —
+- **gtGIFEngineDlg** — `TGTGIFENGINEDLG` — —
+- **Preview** — `TGTIMGPRVWDLG` — —
+- **gtPlainSheetDlg** — `TGTPLAINSHEETDLG` — —
+- **gtRTFEngineDlg** — `TGTRTFENGINEDLG` — —
+- **gtXHTMLEngineDlg** — `TGTXHTMLENGINEDLG` — —
+- **Database Login** — `TLOGINDIALOG` — —
+- **Enter password** — `TPASSWORDDIALOG` — —
+- **Preview** — `TPREVIEWFORM` — —
+- **About QuickReport** — `TQRABOUTBOX` — —
+- **Report Settings** — `TQRCOMPED` — —
+- **User Defined Functions Edtor** — `TQRENVIRONMENTEDITOR` — —
+- **Expression settings** — `TQREXPREDITORFORM` — —
+- **Text Settings** — `TQRLABELEDITORFORM` — —
+- **Printing progress** — `TQRPROGRESSFORM` — —
+- **Print Preview** — `TQRSTANDARDPREVIEW` — —
+- **QRX Text Search** — `TQRXSEARCHDLG` — —
+- **QRX Viewer** — `TQRXSTANDARDVIEWER` — —
+- **Fluxo de Caixa** — `TRELFLUXODECAIXA1` — —
+- **Fluxo de Caixa** — `TRELFLUXODECAIXA2` — —
+- **RelMargemContribuicao** — `TRELMARGEMCONTRIBUICAO` — —
+- **RelMargemContribuicao2** — `TRELMARGEMCONTRIBUICAO2` — —
+- **QuickReport Preview : Text Search** — `TSEARCHDLG` — —
+- **显示查找摘要** — `TWWFILTERDIALOGVIEW` — —
+- **Super Search** — `TWWFILTERDLG` — —
+- **查找** — `TWWLOCATEDLG` — —
+- **Lookup** — `TWWLOOKUPDLG` — —
+- **Dialog** — `TWWMEMODLG` — —
+- **wwRecordViewForm** — `TWWRECORDVIEWFORM` — —
+- **Edit Rich Text** — `TWWRICHEDITFORM` — —
+- **Paragraph** — `TWWRICHPARAGRAPHDIALOG` — —
+- **制表位** — `TWWRICHTABDIALOG` — —
+
+## Simestrategia
+
+- **Custom Filter** — `TCXFILTERDIALOG` — —
+- **fmFilterControlDialog** — `TFMFILTERCONTROLDIALOG` — —
+- **FMsplash2** — `TFMSPLASH2` — —
+- **SIM - Atualizar Chave de Acesso** — `TFNOVACHAVE` — —
+- **Consulta CEPs - Não usar acentuação nem caracteres especiais** — `TFRMCONSULTACEP` — —
+- **Central Única de Clientes - MARAPONGA MART MODA** — `TFRMCONSULTACLIENTESIMPLESTI` — —
+- **Consulta CNPJ** — `TFRMCONSULTACNPJ` — —
+- **Configuração do Agente** — `TFRMDIAGOLOCONFIGURACAAGENTE` — LJAGE, LJECF_FPG
+- **Relatório venda por tabela de preço** — `TFRMFILTRORELATORIOVENDASTABELAPRECO` — LJCOL, LJCRE, LJTPRE, LJLOJ
+- **frmFormBaseCadastro** — `TFRMFORMBASECADASTRO` — —
+- **frmFormBaseFil** — `TFRMFORMBASEFIL` — —
+- **Sistema Integrado de Loja** — `TFRMGLOBO` — —
+- **IBS / CBS** — `TFRMIBSCBS` — LFCST_IBSCBS, LFCLASSIFICACAO
+- **Informar Grade** — `TFRMINFORMAGRADE` — —
+- **Nome** — `TFRMPESQUISA` — —
+- **Relatório de reaberturas de caixa** — `TFRMRELATORIOREABERTURACAIXA` — —
+- **Relatório de vendas por tabela de preço** — `TFRMRELATORIOVENDASTABELAPRECO` — —
+- **Cadastro Tipo de Sócio Torcedor** — `TFRM_CADASTROTIPOSOCIOTORCEDOR` — TIPOSOCIO
+- **Consulta de CEP** — `TFRM_CEP` — CEP
+- **SIM Loja - Sistema Integrado de Loja** — `TFRM_COPYRIGHT` — —
+- **Cores** — `TFRM_LJ0001` — —
+- **Tamanhos** — `TFRM_LJ0002` — —
+- **Grupo das Referências** — `TFRM_LJ0003` — —
+- **Corretor** — `TFRM_LJ0006` — —
+- **Filtrar Registros - Corretor** — `TFRM_LJ00061` — LJCID
+- **Cidades** — `TFRM_LJ0007` — PAISES
+- **Filtrar Registros - Cidade** — `TFRM_LJ00071` — LJCID
+- **Credor** — `TFRM_LJ0008` — LJCID, LJCLILOJA
+- **Filtrar Registros - Fornecedor** — `TFRM_LJ00081` — LJCID
+- **Condições de Pagamento** — `TFRM_LJ0009` — LJAGE, LJTPI, LJLOJ, LJMEIOPGTO, FORMA_PAGAMENTO
+- **Filtrar Registros - Condições de Pagamento** — `TFRM_LJ00092` — LJLOJ, LJTPI, LJAGE
+- **Tipo de Movimento** — `TFRM_LJ0010` — —
+- **Cadastro de Setor** — `TFRM_LJ0011` — —
+- **Filtrar Registros - Cliente** — `TFRM_LJ00151` — LJTAM, LJLOJ, LJTPCLI, LJCID
+- **Clientes** — `TFRM_LJ00153` — —
+- **Clientes** — `TFRM_LJ00154` — —
+- **Agentes** — `TFRM_LJ0016` — —
+- **Notas Fiscais Movimentadas** — `TFRM_LJ00167` — DBO
+- **Banco** — `TFRM_LJ0017` — —
+- **Tipo de Cobrança** — `TFRM_LJ0018` — —
+- **Tipo de Baixa** — `TFRM_LJ0019` — —
+- **Coleção** — `TFRM_LJ0020` — —
+- **Tipo de Credor** — `TFRM_LJ0021` — LJCLA, LJTIP
+- **Referências** — `TFRM_LJ0022` — LJRHI, LJTEC, LJREFC, LJLIN, LJCRE, LFCDF
+- **Filtrar Referências** — `TFRM_LJ00221` — LJLIN, LJCRE, LJGRU, LJCOL, LJMIX
+- **Tabela de Preço** — `TFRM_LJ0023` — LJREF, LJCOL, LJGRU, LJTEC, LJTPREI, LJTPRE
+- **Tabela de Promoção** — `TFRM_LJ0024` — LJTEC, LJLIN, LJREF, LJPRO, LJLOJ, SIPAR
+- **Caixa** — `TFRM_LJ0028` — LJCRTROCA, CARTAOFIDELIDADEFAIXADEPONTOS, LJCSG, LJNTO, LJFPG, LJCSG_ITENS_DEV
+- **Emissão do Romaneio** — `TFRM_LJ00285` — —
+- **Dólar** — `TFRM_LJ0029` — —
+- **Posição de Estoque** — `TFRM_LJ0031` — LJREF, LJCRE, LJEST, LJGRU, LJLOJ, LJLIN
+- **Contas a Receber** — `TFRM_LJ0032` — LJCRBAI, LJCREC, VIEW_CLIENTE, LJLOJ, SIPAR, LJMOE
+- **Filtrar Registros - Contas a Receber** — `TFRM_LJ00321` — LJMOE, LJTPI, LJTPC, LJAGE, LJCLI, LJLOJ
+- **Recibo** — `TFRM_LJ00322` — SIPAR
+- **FRM_LJ00323** — `TFRM_LJ00323` — —
+- **Cheques** — `TFRM_LJ0033` — LJCHQ, LJPVE_CHEQUE, LJCREC, LJCRBAI, LJCHQ_ALINEA, LJTRN
+- **Filtrar Cheques** — `TFRM_LJ00331` — LJLOJ, LJCLI, VIEW_CLIENTE, LJCRE
+- **Informe** — `TFRM_LJ00332` — —
+- **Consulta de Preço** — `TFRM_LJ0034` — LJEST, LJREF, LJCOR, LJREFT, LJTAM, LJTPRE
+- **Moedas** — `TFRM_LJ0035` — —
+- **Consulta de Referências** — `TFRM_LJ0036` — LJCRE, LJEST, LJBAR, LJREF, LJPAR, LJGRU
+- **Baixas** — `TFRM_LJ0038` — LJLOJ, LJBCO, LJCCO, SIPAR, LJMOE, LJCRBAI
+- **Filtrar Registros - Contas a Receber** — `TFRM_LJ00381` — LJTPI, LJAGE, LJLOJ, LJTPC, LJCLI, LJMOE
+- **Dias Úteis** — `TFRM_LJ0062` — LJDIA
+- **Gerar Dias Úteis** — `TFRM_LJ00621` — —
+- **Curva ABC por Referência** — `TFRM_LJ0066` — LJCOR, LJTEC, LJGRU, LJCOL, LJREF, LJLOJ
+- **Curva ABC por Referência** — `TFRM_LJ00661` — —
+- **Gráfico da Curva ABC de Referência** — `TFRM_LJ00662` — —
+- **Curva ABC por Referência** — `TFRM_LJ00663` — —
+- **Curva ABC por Referência - Tecido** — `TFRM_LJ00664` — —
+- **Curva ABC por Referência** — `TFRM_LJ00665` — —
+- **Curva ABC por Referência** — `TFRM_LJ00666` — —
+- **Curva ABC de Clientes** — `TFRM_LJ0067` — LJTPRE, LJLOJ, LJTPCLI, LJCLI, LJCOL, LJCID
+- **Curva ABC de Cliente** — `TFRM_LJ00671` — —
+- **Curva ABC por Vendedor** — `TFRM_LJ0068` — LJLOJ, SIPAR
+- **Curva ABC de Vendedor** — `TFRM_LJ00681` — —
+- **Gráfico do Fluxo Diário de Vendas por Vendedor** — `TFRM_LJ00682` — —
+- **Comissão de Vendedores** — `TFRM_LJ0074` — LJLOJ, SIUSU
+- **Comissão de Vendedores** — `TFRM_LJ00741` — —
+- **Comissão de Vendedores** — `TFRM_LJ00743` — —
+- **Lista de pedidos e transferencias a serem importadas** — `TFRM_LJ0075` — —
+- **Impressão do Cupom Fiscal / Nota Fiscal** — `TFRM_LJ0077` — —
+- **Consignação Saída / Entrada por Período** — `TFRM_LJ0080` — LJCSG, LJLOJ
+- **Consignação Saída / Entrada por Período** — `TFRM_LJ00801` — —
+- **Consignação Saída / Entrada por Período** — `TFRM_LJ00802` — —
+- **Cadastro de Cliente** — `TFRM_LJ0082` — —
+- **Carta de Cobrança** — `TFRM_LJ00821` — —
+- **COBRANÇA** — `TFRM_LJ00822` — —
+- **Entrada no Estoque** — `TFRM_LJ0086` — LJREF, LJREFC, LJREFT, LJBAR, LJMAQ
+- **Pedido de Compra** — `TFRM_LJ0092` — LJREF, LJPEDIDO, LJPEDITEM, LJREFT, LJREFC, LJTPREI
+- **Quantidade a ser baixada** — `TFRM_LJ00921` — —
+- **Parâmetros da Cobrança** — `TFRM_LJ0093` — LJCLILOJA, LJCRE, LJTIP, LJTRN, LJCAR, LJNTO
+- **Romaneio de Venda** — `TFRM_LJ0094` — LJPVE, LJPVI, SIUSU, LJCRT, LJCSG, LJLOJ
+- **Resumo por CFOP** — `TFRM_LJ0095` — —
+- **Clientes que compraram no período** — `TFRM_LJ0099` — LJCID, LJLOJ, LJREFT
+- **Posição das Consignações** — `TFRM_LJ0100` — LJLIN, LJTPCLI, SIUSU, LJLOJ, LJCOL, LJCSG
+- **Mapa Diário de Vendas - Gráfico** — `TFRM_LJ0101` — SIPAR, LJLOJ, LJTPCLI
+- **Gráfico do Mapa Diário de Vendas** — `TFRM_LJ01013` — —
+- **Fechamento do Caixa** — `TFRM_LJ0106` — LJLOJ, LJREC
+- **Fechamento do Caixa** — `TFRM_LJ01061` — —
+- **Fechamento do Caixa** — `TFRM_LJ01062` — —
+- **Fechamento do Caixa** — `TFRM_LJ01063` — —
+- **Fechamento do Caixa** — `TFRM_LJ01064` — —
+- **Fechamento do Caixa** — `TFRM_LJ01065` — —
+- **Fechamento do Caixa** — `TFRM_LJ01066` — —
+- **Fechamento do Caixa** — `TFRM_LJ01067` — —
+- **Fechamento do Caixa** — `TFRM_LJ01068` — —
+- **Fechamento do Caixa** — `TFRM_LJ01069` — —
+- **FRM_LJ0106A** — `TFRM_LJ0106A` — —
+- **FRM_LJ0106B** — `TFRM_LJ0106B` — —
+- **Fechamento do Caixa** — `TFRM_LJ0106C` — —
+- **Gerar Posição de Estoque para Balanço** — `TFRM_LJ0107` — LJLOJ, LJPAR, LJLIN, LJREF, LJCOL, LJSEQ
+- **Ajuste do Balanço** — `TFRM_LJ0108` — LJSEQ, LJMVI, LJBALANCO, LJBALANCO_ITEM, LJLOJ, LJTPREI
+- **Natureza da Operação** — `TFRM_LJ0110` — LJNTO, LFPIS, LFIPI, LFSIT, LFCSOSN, LFCST_IBSCBS
+- **Transferência** — `TFRM_LJ0111` — LJPAR, SIPAR, LJTRANSF, LJEST, LJTRANSF_ITEM, LJPCX
+- **Entrada no Estoque - Fornecedor** — `TFRM_LJ0112` — SIPAR, LJLOJ, LJCRE
+- **Entrada no Estoque - Fornecedor** — `TFRM_LJ01121` — —
+- **Movimentação no Estoque** — `TFRM_LJ0113` — LJLOJ, LJREF, LJCOL
+- **Transferência** — `TFRM_LJ01131` — —
+- **Sintético da Movimentação do Estoque** — `TFRM_LJ01132` — —
+- **Transportadoras** — `TFRM_LJ0114` — LJCID, LJTRA
+- **Filtrar Registros - Transportadora** — `TFRM_LJ01141` — LJCID
+- **Movimentação de Ítens no Estoque** — `TFRM_LJ0119` — LJLOJ, LJREF, LJCOL, LJGRU, LJTPD, LJMVI
+- **FRM_LJ01191** — `TFRM_LJ01191` — —
+- **Ficha de Movimentação de Ítens no Estoque** — `TFRM_LJ01192` — —
+- **Ficha de Movimentação de Ítens no Estoque** — `TFRM_LJ01193` — —
+- **Importação de Corretores do SINCOM** — `TFRM_LJ0120` — LJPEDI, LJCID, CORRETOR
+- **Entrada no Estoque** — `TFRM_LJ0121` — LJREF, LJBAR, LJMAQ, LJPAR, LJREFT, LJTPRE
+- **Fechamento Diário do Estoque** — `TFRM_LJ0127` — LJLOJ, LJBALANCO
+- **Fechamento Diário do Estoque** — `TFRM_LJ01271` — —
+- **Importar dados do Coletor** — `TFRM_LJ0133` — LJBAR, LJLOJ, LJBALANCO, COD_BAR
+- **Dados do Coletor** — `TFRM_LJ01331` — —
+- **FRM_LJ01332** — `TFRM_LJ01332` — —
+- **Dados do Coletor** — `TFRM_LJ01333` — —
+- **FRM_LJ01334** — `TFRM_LJ01334` — —
+- **Entrada no Estoque-Transferência** — `TFRM_LJ0137` — LJMAQ, LJPCX, LJREF, LJLOJ, LJREFT, LJREFC
+- **Entrada no Estoque - Transferência Importada** — `TFRM_LJ01371` — —
+- **Transferência Importada** — `TFRM_LJ01372` — LJLOJ
+- **Metas de Venda** — `TFRM_LJ0140` — LJMTV, LJSEQ, SIPAR, LJLOJ, LJMTV_PERC
+- **Comissão de Vendedores p/ Meta de Venda** — `TFRM_LJ0141` — LJLOJ, LJPAR
+- **Comissão de Vendedores p/ Meta de Venda** — `TFRM_LJ01411` — —
+- **Comissão de Vendedores p/ Meta de Venda** — `TFRM_LJ01412` — —
+- **Cópia de Arquivos** — `TFRM_LJ0142` — —
+- **Envio e Recepção de Arquivos** — `TFRM_LJ0144` — LJREF, LJPED, LJLOJ, LJCID, LJCLI, CPCID
+- **Entrada no Estoque de Balanço de Representante** — `TFRM_LJ0147` — LJBAR, LJLOJ, LJBALANCO, SIPAR
+- **Entrada no Estoque - Coletor** — `TFRM_LJ01471` — —
+- **Imprimir código de barra** — `TFRM_LJ0152` — LJREF, LJREFC, LJREFT
+- **Impressão da Nota Fiscal** — `TFRM_LJ0157` — LJCID, LJCLILOJA, LJPVE, LJCLI, LJTRA, LJICMS
+- **Impressão do Código de Barra** — `TFRM_LJ0160` — LJTEC, LJLIN, LJTPRE, LJTPREI, LJLOJ, LJREF
+- **Impressão de Codigos de Barra** — `TFRM_LJ01601` — —
+- **Impressão de Codigos de Barra** — `TFRM_LJ01602` — —
+- **Impressão de Codigos de Barra** — `TFRM_LJ01603` — —
+- **Filtrar Registros - Clientes** — `TFRM_LJ0163` — —
+- **Configura Etiquetas de Mala Direta** — `TFRM_LJ01631` — —
+- **Impressora M** — `TFRM_LJ01633` — —
+- **Clientes Atendidos - Vendedor** — `TFRM_LJ01636` — —
+- **Impressora M** — `TFRM_LJ01638` — —
+- **Impressora M** — `TFRM_LJ01639` — —
+- **Impressora M** — `TFRM_LJ0163C` — —
+- **Balanço - Código de Barra** — `TFRM_LJ0165` — LJLOJ, LJBAR, LJREFT, LJBALANCO, LJREF, LJSEQ
+- **Mapa de Vendas por Loja** — `TFRM_LJ0167` — LJLOJ
+- **Gráfico do Mapa Diário de Vendas** — `TFRM_LJ01671` — —
+- **Vendas Por Loja** — `TFRM_LJ01672` — —
+- **Cadastro de Tipo de Cliente** — `TFRM_LJ0171` — —
+- **Cadastro de Tecido** — `TFRM_LJ0172` — —
+- **Curva ABC de Clientes por Cidade** — `TFRM_LJ0175` — LJLOJ, LJCID, LJCLI, LJTPCLI
+- **Curva ABC de Clientes por Cidade** — `TFRM_LJ01751` — —
+- **Nota Fiscal de Entrada** — `TFRM_LJ0177` — —
+- **Baixa Automática de Títulos** — `TFRM_LJ0178` — LJLOJ, LJBCO, LJCCO, LJCRTIP, LJCRBAI, LJCLI
+- **Cadastro de Usuários** — `TFRM_LJ0179` — SIUSU
+- **Cadastro de Loja** — `TFRM_LJ0180` — LJCID, LJLOJ, LJTPRE, LJTABPRECOLOJA
+- **Estornar Balanço** — `TFRM_LJ0181` — LJLOJ
+- **Estornar Dados do Lote** — `TFRM_LJ0182` — LJLOJ, LJBALANCO, LJBAR, COD_BAR, DBO
+- **Estoque Fiscal** — `TFRM_LJ0184` — LJLOJ, LJREF
+- **Rel. Carga Inicial Estoque Fiscal** — `TFRM_LJ01841` — —
+- **Notas Fiscais Emitidas** — `TFRM_LJ0191` — LJLOJ, LJNTO
+- **Notas Fiscais Emitidas** — `TFRM_LJ01912` — —
+- **Balanço por Grade** — `TFRM_LJ0192` — LJREF, LJREFT, LJTPRE, LJSEQ, LJLOJ, LJBALANCO
+- **Notas Fiscais Diversas - Venda e Transferência** — `TFRM_LJ0194` — LJSEQ, LJCLILOJA, LJCLI, LJCRE, LJEST, LJNTO
+- **Gera Estoque Fiscal** — `TFRM_LJ0195` — LJLOJ, LJREF, LJEST_FISCAL
+- **Configuração da Máquina do Caixa** — `TFRM_LJ0198` — LJMAQ, LJPER, LJPAR, DBO
+- **ICMS por Estado** — `TFRM_LJ0201` — LJICMS, LJICMS_DESTINO
+- **Vendas por Margem de Contribuição** — `TFRM_LJ0208` — LJLOJ, LJCLI, LJLIN, LJREF, LJGRU, LJCOL
+- **Faturamento por Margem de Contribuição** — `TFRM_LJ02081` — —
+- **Filtrar Registros - Corretores** — `TFRM_LJ0211` — —
+- **Configura Etiquetas de Mala Direta** — `TFRM_LJ02111` — —
+- **Impressora M** — `TFRM_LJ02113` — —
+- **Autorização de Crédito** — `TFRM_LJ0214` — SIPAR, LJLOJ, SIUSU
+- **Configuração do Modelo da Nota Fiscal** — `TFRM_LJ0218` — LJNFMOD, LJNFCAM
+- **Faixas de Autorização de Crédito** — `TFRM_LJ0219` — —
+- **Exportação da Base de Dados Auxiliar** — `TFRM_LJ0221` — —
+- **Importação para Base de Dados Auxiliar** — `TFRM_LJ0222` — —
+- **Compactador de Arquivos - Gera Software** — `TFRM_LJ0223` — —
+- **Linha** — `TFRM_LJ0226` — —
+- **Migração de clientes** — `TFRM_LJ0233` — LJCID, LJCLI, LJMETA
+- **Migração de Cidades** — `TFRM_LJ0239` — LJCID
+- **Cadastro de Classes** — `TFRM_LJ0243` — LJCLA
+- **Carta de Adesão** — `TFRM_LJ0246` — LJCAR
+- **Disponível** — `TFRM_LJ0247` — LJDIS
+- **Curva ABC  de Estoque por Referência** — `TFRM_LJ0252` — LJTPRE, LJLIN, LJTEC, LJBALANCO, LJLOJ, LJGRU
+- **Curva ABC de Estoque por Referência** — `TFRM_LJ02521` — —
+- **Curva ABC de Estoque por Referência - Coleção** — `TFRM_LJ02522` — —
+- **Curva ABC de Estoque por Referência** — `TFRM_LJ02523` — —
+- **Curva ABC de Estoque por Referência - Tecido** — `TFRM_LJ02524` — —
+- **Curva ABC de Estoque por Referência - Coleção** — `TFRM_LJ02525` — —
+- **Reposição do Estoque** — `TFRM_LJ0253` — LJSEQ, LJLOJ
+- **Diário Faturamento** — `TFRM_LJ0255` — LJNTO
+- **Diário Auxiliar de Faturamento** — `TFRM_LJ02551` — —
+- **Resumo por Natureza de Operação** — `TFRM_LJ02552` — —
+- **Resumo do Fechamento do Caixa** — `TFRM_LJ0257` — LJLOJ, LJBALANCO, LJREC, LJMAQ
+- **Resumo do Caixa** — `TFRM_LJ02571` — —
+- **Fechamento do Caixa** — `TFRM_LJ02572` — —
+- **Fechamento do Caixa** — `TFRM_LJ02573` — —
+- **Fechamento do caixa** — `TFRM_LJ02574` — —
+- **Transferências de Pontos do Cartão Fidelidade** — `TFRM_LJ0262` — LJCLI, LJPAR
+- **Arquivos da SEFAZ** — `TFRM_LJ0263` — LJTPRE, LJLOJ, LJREF, LJNFI, LJNFDV
+- **Estoque ideal e máximo** — `TFRM_LJ0267` — LJREF, LJREFT, LJPAR, LJBAR, LJTAM
+- **Romaneio de Venda - Cancelados** — `TFRM_LJ0276` — SIPAR, LJLOJ, LJCSG, LJPVE, LJTROCA, LJCLI
+- **Emissão do Romaneio - Cancelados** — `TFRM_LJ02761` — —
+- **Romaneio de Cliente - Cancelados** — `TFRM_LJ02762` — —
+- **Mapa Anual de Clientes por Estado** — `TFRM_LJ0277` — LJTPCLI, LJCID, LJLOJ, LJCOL, LJLIN
+- **FRM_LJ02771** — `TFRM_LJ02771` — —
+- **Curva ABC por Linha** — `TFRM_LJ0278` — LJLIN, LJREF, LJCOL, LJGRU, LJTEC, LJMIX
+- **Curva ABC por Linha** — `TFRM_LJ02781` — —
+- **Alteração de Tìtulos** — `TFRM_LJ0280` — —
+- **Sintético do Realizado** — `TFRM_LJ0289` — LJLOJ
+- **sen** — `TFRM_LJ02891` — —
+- **Gráfico de desembolso por conta** — `TFRM_LJ02892` — —
+- **Bloqueio de Clientes** — `TFRM_LJ0294` — LJCID, LJCLI
+- **Mix** — `TFRM_LJ0306` — —
+- **SINTEGRA** — `TFRM_LJ0307` — LJCID, LJTPREI, LJLOJ, MAFAR, LJCLILOJA, LJPAR
+- **ICMS** — `TFRM_LJ0308` — —
+- **Exportação de Arquivos Para à Internet** — `TFRM_LJ0310` — DBO, LJCREC, LJCRBAI, LJSERVICO, LJOSERVICO_ITENS, LJMVI
+- **NCM** — `TFRM_LJ0311` — DBO
+- **Filtrar Registros - NCM** — `TFRM_LJ03111` — —
+- **Etiquetas de Referências** — `TFRM_LJ0312` — LJREF, LJGRU, LJCOL, LJCRE
+- **Alíneas** — `TFRM_LJ0314` — —
+- **Cadastro de Objetivos** — `TFRM_LJ0315` — —
+- **Cadastro de Resultados** — `TFRM_LJ0316` — —
+- **Conta Corrente** — `TFRM_LJ0319` — LJMVC, LJCCO, LJBCO
+- **Plano de Conta** — `TFRM_LJ0320` — —
+- **Transações** — `TFRM_LJ0322` — LJTRN
+- **Lançamento na Conta Corrente** — `TFRM_LJ0323` — LJBCO, LJCCO, LJMVC, LJTRN, LJLOJ
+- **Contas a Pagar** — `TFRM_LJ0324` — LJBCO, LJCCO, LJTRN, LJMVC, LJTIP, LJAGE
+- **Replicar Parcelas** — `TFRM_LJ03241` — —
+- **Filtrar Registros - Contas a Pagar** — `TFRM_LJ03242` — LJCRE, LJTIP, LJLOJ
+- **Baixas** — `TFRM_LJ0325` — —
+- **Impressão de Carnê** — `TFRM_LJ0329` — LJLOJ, LJCREC, LJPAR, LJCLILOJA, LJCLI
+- **Carnê** — `TFRM_LJ03291` — —
+- **Duplicata** — `TFRM_LJ03292` — —
+- **Cadastro de Estorno** — `TFRM_LJ0332` — LJMEN
+- **Tipos de Documentos** — `TFRM_LJ0333` — —
+- **Lista da vez** — `TFRM_LJ0336` — LJLISTA, LJOCLISTA, LJLOJ, SIUSU, LJCRT, LJTPCLI
+- **FRM_LJ03361** — `TFRM_LJ03361` — —
+- **Cadastro de Ocorrências** — `TFRM_LJ0337` — —
+- **Cadastro de Faixas de Idade** — `TFRM_LJ0338` — —
+- **Exportação Fiscal** — `TFRM_LJ0349` — LJLOJ, LJNTO, LJNFI, LJNFDV, LJFISCAL, LJTPRE
+- **Números / Formulários** — `TFRM_LJ0350` — LJLOJ
+- **Categoria das Referências** — `TFRM_LJ0351` — —
+- **Cadastro de Profissão** — `TFRM_LJ0354` — —
+- **Cadastro de Instituição de Ensino** — `TFRM_LJ0355` — —
+- **Grupo Fiscal** — `TFRM_LJ0358` — —
+- **Cartão Fidelidade** — `TFRM_LJ0362` — LJCLI
+- **Rel. Cartão Fidelidade** — `TFRM_LJ03621` — —
+- **Cadastro de Unidades** — `TFRM_LJ0401` — —
+- **Ratear Valores Nota Fiscal de Entrada** — `TFRM_LJ0403` — LJLOJ, LJNFI, LJNTO, LFSIT, LFIPI, LFPIS
+- **Gênero do Produto** — `TFRM_LJ0405` — —
+- **Cadastro de Bandeiras de Cartão de Crédito** — `TFRM_LJ0491` — LJBND_GEARMAN, BANDEIRA_CARTAO
+- **Cadastro de Administradora** — `TFRM_LJ0493` — LJOPR_GEARMAN, CREDENCIADORACARTAO
+- **Seção** — `TFRM_LJ0494` — —
+- **Contador** — `TFRM_LJ0495` — LJCID, LJCONTADOR, DBO
+- **Manutenção do banco de dados** — `TFRM_LJMNT001` — —
+- **Login do Usuário** — `TFRM_LOGIN` — —
+- **Login do Usuário do Caixa** — `TFRM_LOGINCX` — LJPAR
+- **Login do Usuário Digitador** — `TFRM_LOGINDIG` — LJPAR
+- **Login do Usuário Gerente** — `TFRM_LOGINGER` — LJPAR
+- **Pagamento de Corretor** — `TFRM_PGTOCRT` — LJCRT, LJLOJ, LJCRE, LJBCO, SIUSU, LJCCO
+- **Visualizador de Impressão** — `TFRM_PREVIEW` — —
+- **FRM_RelPagamentoCorretor** — `TFRM_RELPAGAMENTOCORRETOR` — —
+- **FRM_REL_PGTOCRT** — `TFRM_REL_PGTOCRT` — —
+- **Senhas** — `TFRM_SEN001` — —
+- **Cadastro de Usuários** — `TFRM_SEN002` — SIUSU, LJPAR, SIUSU_PERMISSAO_GERENTE
+- **Nova senha** — `TFRM_SEN0021` — —
+- **Cadastrar Programas** — `TFRM_SEN003` — SIPRO, SIGRU
+- **Usuários por programas** — `TFRM_SEN004` — SIPRU
+- **Cadastrar usuário para os programas** — `TFRM_SEN0041` — SIUSU, SIPRO, SIPRU
+- **Selecione o usuário para a filtragem** — `TFRM_SEN0042` — SIUSU
+- **Cadastrar usuário para os programas** — `TFRM_SEN0043` — LJLOJ, SIUSU, SIPRO, SIPRU
+- **Programas por Usuários** — `TFRM_SEN005` — SIPRO, SIPRU, SIUSU
+- **Selecione o programa para a filtragem** — `TFRM_SEN0051` — SIPRO
+- **Seleção de programas por usuários** — `TFRM_SEN006` — SIPRO
+- **Log de programa por usuário** — `TFRM_SEN0061` — —
+- **Seleção de usuários por programas** — `TFRM_SEN007` — SIUSU, SIPRO
+- **Log de programa por usuário** — `TFRM_SEN0071` — —
+- **Seleção de usuário/sistema/programa** — `TFRM_SEN008` — SIGRU, SIPRO, LJPAR
+- **Relação de Usuários** — `TFRM_SEN0081` — —
+- **Relação de Usuários** — `TFRM_SEN0082` — —
+- **Tela de Pesquisa** — `TFRM_SISPESQ` — —
+- **Tipo de Sócio X Tabela de Preço** — `TFRM_TIPOSOCIO` — LJTPRE, TIPOSOCIO, TABPRECOSOCIO
+- **gtBMPEngineDlg** — `TGTBMPENGINEDLG` — —
+- **gtDocumentDlg** — `TGTDOCUMENTDLG` — —
+- **gtExcelEngineDlg** — `TGTEXCELENGINEDLG` — —
+- **gtGIFEngineDlg** — `TGTGIFENGINEDLG` — —
+- **Preview** — `TGTIMGPRVWDLG` — —
+- **gtPlainSheetDlg** — `TGTPLAINSHEETDLG` — —
+- **gtRTFEngineDlg** — `TGTRTFENGINEDLG` — —
+- **gtXHTMLEngineDlg** — `TGTXHTMLENGINEDLG` — —
+- **Database Login** — `TLOGINDIALOG` — —
+- **Enter password** — `TPASSWORDDIALOG` — —
+- **About QuickReport** — `TQRABOUTBOX` — —
+- **Report Settings** — `TQRCOMPED` — —
+- **User Defined Functions Edtor** — `TQRENVIRONMENTEDITOR` — —
+- **Expression settings** — `TQREXPREDITORFORM` — —
+- **Text Settings** — `TQRLABELEDITORFORM` — —
+- **Printing progress** — `TQRPROGRESSFORM` — —
+- **Print Preview** — `TQRSTANDARDPREVIEW` — —
+- **QRX Text Search** — `TQRXSEARCHDLG` — —
+- **QRX Viewer** — `TQRXSTANDARDVIEWER` — —
+- **QuickReport Preview : Text Search** — `TSEARCHDLG` — —
+- **显示查找摘要** — `TWWFILTERDIALOGVIEW` — —
+- **Super Search** — `TWWFILTERDLG` — —
+- **查找** — `TWWLOCATEDLG` — —
+- **Lookup** — `TWWLOOKUPDLG` — —
+- **Dialog** — `TWWMEMODLG` — —
+- **wwRecordViewForm** — `TWWRECORDVIEWFORM` — —
+- **Edit Rich Text** — `TWWRICHEDITFORM` — —
+- **Paragraph** — `TWWRICHPARAGRAPHDIALOG` — —
+- **制表位** — `TWWRICHTABDIALOG` — —
+

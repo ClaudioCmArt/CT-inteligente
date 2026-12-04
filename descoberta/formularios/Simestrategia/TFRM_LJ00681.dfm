@@ -1,0 +1,73 @@
+object TFRM_LJ00681: FRM_LJ00681
+  Left = -21
+  Top = 110
+  Width = 797
+  Height = 444
+  VertScrollBar.Position = 122
+  Caption = Curva ABC de Vendedor
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = MS Sans Serif
+  Font.Style = []
+  OldCreateOrder = False
+  Scaled = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object TQuickRep: QuickRep1
+    Left = 0
+    Top = -122
+    Width = 794
+    Height = 1123
+    Frame.Color = clBlack
+    Frame.DrawTop = False
+    Frame.DrawBottom = False
+    Frame.DrawLeft = False
+    Frame.DrawRight = False
+    BeforePrint = QuickRep1BeforePrint
+    DataSet = QryRelat
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -13
+    Font.Name = Arial
+    Font.Style = []
+    Functions.Strings = (PAGENUMBER COLUMNNUMBER REPORTTITLE)
+    Functions.DATA = (0 0 '')
+    Options = [FirstPageHeader, LastPageFooter]
+    Page.Columns = 1
+    Page.Orientation = poPortrait
+    Page.PaperSize = A4
+    Page.Values = (127 2970 127 2100 127 127 0)
+    PrinterSettings.Copies = 1
+    PrinterSettings.Duplex = False
+    PrinterSettings.FirstPage = 0
+    PrinterSettings.LastPage = 0
+    PrinterSettings.OutputBin = First
+    PrintIfEmpty = True
+    ReportTitle = Curva ABC de Vendedor
+    SnapToGrid = True
+    Units = Inches
+    Zoom = 100
+    PrevFormStyle = fsNormal
+    PreviewInitialState = wsMaximized
+    PrevInitialZoom = qrZoomToWidth
+    PreviewDefaultSaveType = stQRP
+    object TQRBand: ColumnHeaderBand1
+      Left = 48
+      Top = 48
+      Width = 698
+      Height = 129
+      Frame.Color = clBlack
+      Frame.DrawTop = False
+      Frame.DrawBottom = True
+      Frame.DrawLeft = False
+      Frame.DrawRight = False
+      AlignToBottom = False
+      Color = clWhite
+      ForceNewColumn = False
+      ForceNewPage = False
+      Size.Values = (<extended>)
+    end
+  end
+end

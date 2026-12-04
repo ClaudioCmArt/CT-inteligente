@@ -1,0 +1,51 @@
+object TfrmConsultaBase: frmConsultaBase
+  Left = 0
+  Top = 0
+  BorderIcons = []
+  BorderStyle = bsSingle
+  Caption = frmConsultaBase
+  ClientHeight = 247
+  ClientWidth = 487
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = Tahoma
+  Font.Style = []
+  OldCreateOrder = False
+  Position = poDesktopCenter
+  PixelsPerInch = 96
+  TextHeight = 13
+  object TPanel: pnlBotoes
+    Left = 0
+    Top = 214
+    Width = 487
+    Height = 33
+    Align = alBottom
+    TabOrder = 0
+    object TBitBtn: btnCancel
+      AlignWithMargins = True
+      Left = 408
+      Top = 4
+      Width = 75
+      Height = 25
+      Align = alRight
+      Caption = &Cancelar
+      Kind = bkCancel
+      NumGlyphs = 2
+      TabOrder = 0
+    end
+    object TBitBtn: btnConfirma
+      AlignWithMargins = True
+      Left = 327
+      Top = 4
+      Width = 75
+      Height = 25
+      Align = alRight
+      Caption = &OK
+      Kind = bkOK
+      NumGlyphs = 2
+      TabOrder = 1
+    end
+  end
+end

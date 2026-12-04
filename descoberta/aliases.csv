@@ -1,0 +1,36 @@
+termo;recurso;motivo
+fornecedor;TFRM_LJ0061;no Gera, fornecedor é cadastrado como Credor
+fornecedores;TFRM_LJ0061;no Gera, fornecedor é cadastrado como Credor
+inventario;TFRM_LJ0165;no Gera, inventário é chamado de Balanço
+inventario;TFRM_LJ0192;no Gera, inventário é chamado de Balanço
+contagem;TFRM_LJ0165;contagem de estoque é feita no Balanço
+conto;TFRM_LJ0165;contagem de estoque é feita no Balanço
+contar;TFRM_LJ0165;contagem de estoque é feita no Balanço
+contei;TFRM_LJ0165;contagem de estoque é feita no Balanço
+contando;TFRM_LJ0165;contagem de estoque é feita no Balanço
+balanco;TFRM_LJ0108;ajuste de saldo após a contagem
+cliente;TFRM_LJ0082;cadastro de cliente
+clientes;TFRM_LJ0082;cadastro de cliente
+pedido de compra;TFRM_LJ0092;compras de mercadoria para a loja
+compra;TFRM_LJ0092;compras de mercadoria para a loja
+compras;TFRM_LJ0092;compras de mercadoria para a loja
+loja;TFRM_LJ0180;cadastro de loja
+lojas;TFRM_LJ0180;cadastro de loja
+credor;TFRM_LJ0008;cadastro de fornecedor
+credores;TFRM_LJ0008;cadastro de fornecedor
+parametros;TFRM_LJ0093;tela de parâmetros do sistema
+configuracao;TFRM_LJ0093;tela de parâmetros do sistema
+cfop;TFRM_LJ0110;natureza da operação define o CFOP
+natureza da operacao;TFRM_LJ0110;natureza da operação define o CFOP
+forma de pagamento;TFRM_LJ0009;condições de pagamento
+formas de pagamento;TFRM_LJ0009;condições de pagamento
+condicoes de pagamento;TFRM_LJ0009;condições de pagamento
+exportar;TFRM_LJ0310;exportação de arquivos entre lojas
+exportacao;TFRM_LJ0310;exportação de arquivos entre lojas
+exporto;TFRM_LJ0310;exportação de arquivos entre lojas
+exporta;TFRM_LJ0310;exportação de arquivos entre lojas
+exportei;TFRM_LJ0310;exportação de arquivos entre lojas
+copiar dados;TFRM_LJ0310;exportação copia dados entre lojas
+troca de dados;TFRM_LJ0310;exportação de arquivos entre lojas
+importar xml;TFRM_LJIMPXML;entrada de nota por XML
+importacao;TFRM_LJ0310;exportação/importação de arquivos

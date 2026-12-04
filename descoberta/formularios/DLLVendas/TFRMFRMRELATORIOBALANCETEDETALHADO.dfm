@@ -1,0 +1,29 @@
+object TfrmFrmRelatorioBalanceteDetalhado: frmFrmRelatorioBalanceteDetalhado
+  Left = 0
+  Top = 0
+  Caption = frmFrmRelatorioBalanceteDetalhado
+  ClientHeight = 593
+  ClientWidth = 1139
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = Tahoma
+  Font.Style = []
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object TRLReport: rlrprtBalanceteDetalhado
+    Left = 8
+    Top = 8
+    Width = 1123
+    Height = 794
+    DataSource = dsRelat
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clBlack
+    Font.Height = -13
+    Font.Name = Arial
+    Font.Style = []
+    InsideMargins.LeftMargin = <extended>
+  end
+end

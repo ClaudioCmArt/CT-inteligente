@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CT Intelligence — rotinas do Gera 3</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="topo">
+      <div class="marca">
+        <span class="logo">CT</span>
+        <div>
+          <h1>CT Intelligence</h1>
+          <p>Passagem de função — rotinas do Gera 3</p>
+        </div>
+      </div>
+      <div class="estado" id="estado">conectando…</div>
+    </header>
+
+    <div class="layout">
+      <aside class="lateral">
+        <h2>Rotinas documentadas</h2>
+        <ul id="lista-procedimentos" class="lista-procedimentos"></ul>
+        <a class="link-validacao" href="/validacao" target="_blank" rel="noopener">
+          <span>Folhas de validação</span>
+          <span id="lateral-placar" class="link-validacao-numero">—</span>
+        </a>
+        <p class="nota-lateral">
+          O assistente responde apenas com o que está documentado. Se não houver
+          procedimento, ele diz que não encontrou.
+        </p>
+      </aside>
+
+      <main class="conversa">
+        <div id="mensagens" class="mensagens">
+          <div class="mensagem assistente">
+            <div class="bolha">
+              <p class="saudacao">Olá. Sou o assistente das rotinas do Gera 3.</p>
+              <p>
+                Posso explicar o caminho no menu, os passos, os campos que precisam
+                ser conferidos e o que fazer quando algo dá errado.
+              </p>
+              <div class="sugestoes" id="sugestoes"></div>
+              <div class="placar" id="placar" hidden>
+                <div class="placar-topo">
+                  <span class="placar-titulo">Validação das rotinas</span>
+                  <span class="placar-numero" id="placar-numero">—</span>
+                </div>
+                <div class="placar-barra"><span id="placar-barra"></span></div>
+                <p class="placar-texto" id="placar-texto"></p>
+                <a class="placar-link" href="/validacao" target="_blank" rel="noopener">
+                  Abrir as folhas de validação para imprimir ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form id="formulario" class="barra-entrada">
+          <input
+            id="campo"
+            type="text"
+            autocomplete="off"
+            placeholder="Ex.: como faço uma transferência para outra loja?"
+            aria-label="Pergunta"
+          />
+          <button type="submit">Perguntar</button>
+        </form>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

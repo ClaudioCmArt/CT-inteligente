@@ -1,0 +1,49 @@
+object TfrmSelecionaNFCeSerie: frmSelecionaNFCeSerie
+  Left = 0
+  Top = 0
+  BorderIcons = []
+  BorderStyle = bsSingle
+  Caption = Série
+  ClientHeight = 74
+  ClientWidth = 168
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = Tahoma
+  Font.Style = []
+  OldCreateOrder = False
+  Position = poMainFormCenter
+  PixelsPerInch = 96
+  TextHeight = 13
+  object TComboBox: cbbSerieNFCe
+    Left = 12
+    Top = 8
+    Width = 145
+    Height = 24
+    Style = csDropDownList
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -13
+    Font.Name = Tahoma
+    Font.Style = []
+    ParentFont = False
+    TabOrder = 0
+  end
+  object TBitBtn: btnConfirma
+    Left = 35
+    Top = 40
+    Width = 98
+    Height = 25
+    Caption = Confirmar
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -13
+    Font.Name = Tahoma
+    Font.Style = []
+    Glyph.Data = {binario 826}
+    ModalResult = 6
+    ParentFont = False
+    TabOrder = 1
+  end
+end

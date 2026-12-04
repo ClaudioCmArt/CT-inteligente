@@ -1,0 +1,1144 @@
+﻿modulo;recurso;legenda;objetos;sql
+DLLEstoque;TFLJ0111_N;Transferência;161;sim
+DLLEstoque;TFRMALTERACAODADOSFISCAIS;Alteração de Dados Fiscais;102;sim
+DLLEstoque;TFRMDEVOLUCAOFORNECEDOR;Devolução de Fornecedor;52;
+DLLEstoque;TFRMENTRADACONHECIMENTO;Conhecimento de Transporte;81;
+DLLEstoque;TFRMENTRADANOTAFISCAL;Entrada;293;sim
+DLLEstoque;TFRMFILTROCONHECIMENTOTRANSPORTE;Filtrar Conhecimento de Transporte;23;
+DLLEstoque;TFRMFILTROENTRADANOTAFISCAL;Filtro Para Estorno da Entrada Nota Fiscal;48;
+DLLEstoque;TFRMPESQUISA;frmPesquisa;4;
+DLLEstoque;TFRMPESQUISACONHECIMENTO;Pesquisa Conhecimento;28;
+DLLEstoque;TFRMPESQUISANOTAFORNECEDOR;Pesquisar Nota Fiscal Fornecedor;34;
+DLLEstoque;TFRMRELNFELOGERRO;frmRelNFELogErro;2;
+DLLEstoque;TFRM_LJ0036;Consulta de Referências;37;sim
+DLLEstoque;TFRM_LJ0086;Entrada no Estoque;95;sim
+DLLEstoque;TFRM_LJ00861;Entrada no Estoque;2;
+DLLEstoque;TFRM_LJ00862;Entrada no Estoque;63;sim
+DLLEstoque;TFRM_LJ0113;Movimentação no Estoque;39;sim
+DLLEstoque;TFRM_LJ01131;Transferência;2;
+DLLEstoque;TFRM_LJ01132;Sintético da Movimentação do Estoque;2;
+DLLEstoque;TFRM_LOGINGER;Login do Usuário Gerente;15;sim
+DLLEstoque;TFRM_MAR0053;Conhecimentos de Transporte;24;
+DLLEstoque;TFRM_MAR00531;;1;
+DLLEstoque;TFRM_MAR00531_01;;2;
+DLLEstoque;TGTBMPENGINEDLG;gtBMPEngineDlg;6;
+DLLEstoque;TGTDOCUMENTDLG;gtDocumentDlg;86;
+DLLEstoque;TGTEXCELENGINEDLG;gtExcelEngineDlg;13;
+DLLEstoque;TGTGIFENGINEDLG;gtGIFEngineDlg;6;
+DLLEstoque;TGTIMGPRVWDLG;Preview;3;
+DLLEstoque;TGTPLAINSHEETDLG;gtPlainSheetDlg;11;
+DLLEstoque;TGTRTFENGINEDLG;gtRTFEngineDlg;8;
+DLLEstoque;TGTXHTMLENGINEDLG;gtXHTMLEngineDlg;1;
+DLLEstoque;TLOGINDIALOG;Database Login;12;
+DLLEstoque;TPASSWORDDIALOG;Enter password;8;
+DLLEstoque;TQRABOUTBOX;About QuickReport;12;
+DLLEstoque;TQRCOMPED;Report Settings;67;
+DLLEstoque;TQRENVIRONMENTEDITOR;User Defined Functions Edtor;17;
+DLLEstoque;TQREXPREDITORFORM;Expression settings;17;
+DLLEstoque;TQREXPRESSIONBUILDER;VariablePage;66;
+DLLEstoque;TQRLABELEDITORFORM;Text Settings;14;
+DLLEstoque;TQRPROGRESSFORM;Printing progress;4;
+DLLEstoque;TQRSTANDARDPREVIEW;Print Preview;35;
+DLLEstoque;TQRXSEARCHDLG;QRX Text Search;6;
+DLLEstoque;TQRXSTANDARDVIEWER;QRX Viewer;39;
+DLLEstoque;TSEARCHDLG;QuickReport Preview : Text Search;6;
+DLLEstoque;TWWFILTERDIALOGVIEW;显示查找摘要;3;
+DLLEstoque;TWWFILTERDLG;Super Search;34;
+DLLEstoque;TWWLOCATEDLG;查找;13;
+DLLEstoque;TWWLOOKUPDLG;Lookup;10;
+DLLEstoque;TWWMEMODLG;Dialog;6;
+DLLEstoque;TWWRECORDVIEWFORM;wwRecordViewForm;1;
+DLLEstoque;TWWRICHEDITFORM;Edit Rich Text;99;
+DLLEstoque;TWWRICHPARAGRAPHDIALOG;Paragraph;24;
+DLLEstoque;TWWRICHTABDIALOG;制表位;9;
+DLLExportacao;TFORM8;Form8;1;
+DLLExportacao;TFORMAGUARDE;Aguarde;3;
+DLLExportacao;TFRAMESUBESTOQUE;SubEstoque;13;
+DLLExportacao;TFRMBANNER;frmBanner;5;
+DLLExportacao;TFRMBASE;Base;8;
+DLLExportacao;TFRMCADASTROBASE;Configuração de Contas;12;
+DLLExportacao;TFRMCADASTROCENTRORESULTADO;Cadastro de Cemtro de Resultados;17;
+DLLExportacao;TFRMCADASTROHISTORICOCONTABIL;Histórico Contábil;15;
+DLLExportacao;TFRMCONSULTAOBJETO;Pesquisa;4;
+DLLExportacao;TFRMEXPORTACAOFORTESACFISCAL;Exportação AC Fiscal;62;
+DLLExportacao;TFRMEXPORTACAOFORTESACFISCALCSOSN;Preencha a relação entre o CSOSN e a CST de ICMS;10;
+DLLExportacao;TFRMFILTRORELATORIOREMESSARETORNO;Conta;157;
+DLLExportacao;TFRMFILTRORELATORIOTITULOSPORTIPOCOBRANCA;Títulos Por Tipo de Cobrança;130;
+DLLExportacao;TFRMFILTRORELCATALAGO;Imagem das Referêrencias;53;
+DLLExportacao;TFRMFRMEXPORTACAOFORTESACFISCALBLOCOK;Exportação do Bloco K AC Fiscal;34;
+DLLExportacao;TFRMMOVIMENTACAO;tsIndividual;61;
+DLLExportacao;TFRMPADRAO;+;8;
+DLLExportacao;TFRMPESQUISA;Pesquisar;7;
+DLLExportacao;TFRMRELCATALAGO;FrmRelCatalago;2;
+DLLExportacao;TFRMVINCULARCONTACORRENTECAIXATRANFLOJA;Vincular Caixa Transferência da Loja a Conta Corrente;31;
+DLLExportacao;TFRXDIALOGFORM;;1;
+DLLExportacao;TFRXINHERITERRORFORM;Error;8;
+DLLExportacao;TFRXPAGESETTINGSFORM;Page Settings;32;
+DLLExportacao;TFRXPASSWORDFORM;Password;6;
+DLLExportacao;TFRXPREVIEWFORM;Preview;37;
+DLLExportacao;TFRXPRINTDIALOG;Print;37;
+DLLExportacao;TFRXPROGRESS;LMessage;5;
+DLLExportacao;TFRXSEARCHDIALOG;Find text;13;
+DLLExportacao;TLOGINDIALOG;Database Login;12;
+DLLExportacao;TPASSWORDDIALOG;Enter password;8;
+DLLExportacao;TPESQUISAFORM;PesquisaForm;4;
+DLLExportacao;TRAVEPREVIEWFORM;Report Preview;66;
+DLLExportacao;TRPSETUPFORM;Output Options;33;
+DLLExportacao;TRPSTATUSFORM;Report Status;3;
+DLLVendas;TACBRNFEDANFCEFORTESFR;ACBrNFeDANFCeFortesFr;2;
+DLLVendas;TACBRSATEXTRATOFORTESFR;ACBrSATExtratoFortes;2;
+DLLVendas;TCONFIRMAIMPRESSAOFRM;Confirmação de Impressão;11;
+DLLVendas;TCXFILTERDIALOG;Custom Filter;13;
+DLLVendas;TCXGRIDTABLEVIEWINPLACEEDITFORMCUSTOMIZATIONFORM;cxGridTableViewInplaceEditFormCustomizationForm;46;
+DLLVendas;TDXLAYOUTCONTROLCUSTOMIZEFORM;-;206;
+DLLVendas;TFMFILTERCONTROLDIALOG;fmFilterControlDialog;10;
+DLLVendas;TFORM4;OnExibeMenu;9;
+DLLVendas;TFORM5;OnObtemCampo;8;
+DLLVendas;TFORMAGUARDE;Aguarde;3;
+DLLVendas;TFORMDOCUMENTOFISCAL;FormDocumentoFiscal;10;
+DLLVendas;TFORMLAYOUTBASE;FormLayoutBase;10;
+DLLVendas;TFRLDAMDFERL;frlDAMDFeRL;2;
+DLLVendas;TFRLDAMDFERLRETRATO;Manifesto - Retrato;2;
+DLLVendas;TFRLDANFEEVENTORL;frlDANFeEventoLR;3;
+DLLVendas;TFRLDANFEEVENTORLRETRATO;frlDANFeEventoRLRetrato;2;
+DLLVendas;TFRLDANFERL;frlDANFeLR;3;
+DLLVendas;TFRLDANFERLETIQUETA;DANFe - Etiqueta;2;
+DLLVendas;TFRLDANFERLPAISAGEM;frlDANFeRLPaisagem;2;
+DLLVendas;TFRLDANFERLRETRATO;frlDANFeRLRetrato;2;
+DLLVendas;TFRLDANFERLSIMPLIFICADO;DANFe - Simplificado;2;
+DLLVendas;TFRMANIVERSARIANTESDODIA;frmAniversariantesDoDia;20;
+DLLVendas;TFRMAPLICADESCONTORECEBIMENTO;X;18;
+DLLVendas;TFRMCADASTROBASE;frmCadastroBase;23;
+DLLVendas;TFRMCADASTROMDFE;Cadastro Manifesto Eletrônico de Documentos Fiscais;75;
+DLLVendas;TFRMCAMANDOCANCELAMENTO;Cancelamento NF-e;23;
+DLLVendas;TFRMCAMERADIALOG;Camera Dialog;5;
+DLLVendas;TFRMCANCELAMENTOMDFE;Cancelamento MDF-e;20;
+DLLVendas;TFRMCOMANDOCARTACORRECAO;Carta de Correção;25;
+DLLVendas;TFRMCOMANDOINUTILIZACAO;Inutilização NF-e;20;
+DLLVendas;TFRMCONFIGURACAOEMAIL;Configuração de Email;32;
+DLLVendas;TFRMCONFIGURACAOMFE;frmConfiguracaoMFe;110;
+DLLVendas;TFRMCONHECIMENTOTRANSPORTE;Conhecimento de Transporte Eletrônico;34;
+DLLVendas;TFRMCONSULTABASE;frmConsultaBase;4;
+DLLVendas;TFRMCONSULTACFOP;Consulta CFOP;4;
+DLLVendas;TFRMCONSULTACFOPVENDA;frmConsultaCFOPVenda;14;
+DLLVendas;TFRMCONSULTAMDFENAOENCERRADA;Consulta MDF-e não Encerrados;7;
+DLLVendas;TFRMCONSULTAOBJETO;Pesquisa;6;
+DLLVendas;TFRMDESCONTOANTECIDO;frmDescontoAntecido;38;
+DLLVendas;TFRMENCERRAMENTOMDFE;Encerramento do MDF-e;16;
+DLLVendas;TFRMEXPORTAXML;Exportação de XML;24;
+DLLVendas;TFRMEXTRAIRXML;;34;
+DLLVendas;TFRMEXTRATOFECHAMENTOCAIXA;Resumo do Fechamento do Caixa;15;
+DLLVendas;TFRMFILTROBALANCETE;Filtro do Relatório do Balancete Horizontal / Vertical;54;
+DLLVendas;TFRMFILTROCFE;frmFiltroCFe;56;
+DLLVendas;TFRMFILTROMDFE;Filtro MDF-e;21;
+DLLVendas;TFRMFILTRONOTAFISCAL;Filtro Notas Fiscais;16;
+DLLVendas;TFRMFRMRELATORIOBALANCETEDETALHADO;frmFrmRelatorioBalanceteDetalhado;2;
+DLLVendas;TFRMGERENCIALTEF;Gerencial do TEF;5;
+DLLVendas;TFRMIMPRESSAOOUTRASOPERACOES;Loja:;27;
+DLLVendas;TFRMIMPRESSAOTICKETTROCA;Impressão do Ticket de Troca;8;
+DLLVendas;TFRMINFORMACAOPAGAMENTOFRETE;Informações do Pagamento do Frete;41;
+DLLVendas;TFRMINFORMACAOSEGURO;Informações do Seguro da Carga;22;
+DLLVendas;TFRMLOGENVIONFE;FrmLogEnvioNFe;13;
+DLLVendas;TFRMMDFEDAEVENTORL;frmMDFeDAEventoRL;2;
+DLLVendas;TFRMMDFEDAEVENTORLRETRATO;Evento - Retrato;2;
+DLLVendas;TFRMMESSAGEVENDARECEBIMENTO;frmMessageVendaRecebimento;12;
+DLLVendas;TFRMNFEDAINUTRL;frmNFeDAInutRL;3;
+DLLVendas;TFRMNFEDAINUTRLRETRATO;Inutilização - Retrato;65;
+DLLVendas;TFRMNOTAFISCALDIVERSA;Nota Fiscal Diversa;34;
+DLLVendas;TFRMNOTAFISCALTRANSFERENCIAICMS;Nota Fiscal de Transferencia de ICMS;67;
+DLLVendas;TFRMNOTAFISCALTRANSFERENCIAICMSFILTRO;Filtro Nota Fiscal de Transferencia de ICMS;16;
+DLLVendas;TFRMNOTASFISCAIS;Nota Fiscal Eletrônica;33;
+DLLVendas;TFRMOBSERVACOESFISCAIS;FrmObservacoesFiscais;30;
+DLLVendas;TFRMPAGAMENTOPENDENTESAFAZ;FrmPagamentoPendenteSefaz;26;
+DLLVendas;TFRMPARCELAMENTOVENDA;Parcelamento;100;
+DLLVendas;TFRMPDVVIEWPAGAMENTOBASE;-;11;
+DLLVendas;TFRMPDVVIEWPAGAMENTOBONUS;frmPDVViewPagamentoBonus;21;
+DLLVendas;TFRMPDVVIEWPAGAMENTOCHEQUE;frmPDVViewPagamentoCheque;46;
+DLLVendas;TFRMPDVVIEWPAGAMENTOCHEQUESELECAO;Seleção de Cheques;32;
+DLLVendas;TFRMPDVVIEWPAGAMENTOCREDITO;;17;
+DLLVendas;TFRMPDVVIEWPAGAMENTOOUTROS;frmPDVViewPagamentoOutros;18;
+DLLVendas;TFRMPDVVIEWPAGAMENTOPOSOFFLINE;frmPDVViewPagamentoPOSOffline;16;
+DLLVendas;TFRMPDVVIEWPAGAMENTOPOSONLINE;frmPDVViewPagamentoPOSOnline;14;
+DLLVendas;TFRMPDVVIEWPAGAMENTOTEF;PDVView Pagamento TEF;9;
+DLLVendas;TFRMPDVVIEWSELECAOVENDAGERACAONOTAFISCAL;frmPDVViewSelecaoVendaGeracaoNotaFiscal;32;
+DLLVendas;TFRMPESQUISAPDV;Nome;11;
+DLLVendas;TFRMREBOQUE;Veículo;14;
+DLLVendas;TFRMRELATORIOBALANCETE;frmRelatorioBalancete;2;
+DLLVendas;TFRMRELATORIOCOMPROVANTETEF;FrmRelatorioComprovanteTEF;2;
+DLLVendas;TFRMRELATORIOCONSIGNADO;FrmRelatorioConsignado;2;
+DLLVendas;TFRMRELATORIOCUPOMNAOFISCAL;FrmRelatorioCupomNaoFiscal;2;
+DLLVendas;TFRMRELATORIOTROCA;;2;
+DLLVendas;TFRMRELATORIOVALECORRETOR;Relatório Vale Corretor;2;
+DLLVendas;TFRMRELATORIOVENDA;FrmRelatorioVenda;2;
+DLLVendas;TFRMRESPOSTATEF;frmRespostaTEF;6;
+DLLVendas;TFRMSELECAOCSTS;Seleção de CSTs;48;
+DLLVendas;TFRMSELECIONACERTIFICADO;Selecione o Certificado;5;
+DLLVendas;TFRMSELECIONADADOSNFCE;FrmSelecionaDadosNFce;29;
+DLLVendas;TFRMSELECIONADADOSNFE;X;108;
+DLLVendas;TFRMSELECIONANFCESERIE;Série;3;
+DLLVendas;TFRMSELECIONASERIENFCE;FrmSelecionaSerieNFCe;11;
+DLLVendas;TFRMSELECTCOLUMN;Select columns;5;
+DLLVendas;TFRMSERIESNFCE;Séries NFCe;31;
+DLLVendas;TFRMUNIDADESCARGA;Unidades de Carga;17;
+DLLVendas;TFRMUNIDADESCARGACONHECIMENTO;Unidades de Carga Conhecimento Transporte;17;
+DLLVendas;TFRMUNIDADESTRANSPORTE;Unidades de Transporte;21;
+DLLVendas;TFRMUNIDADESTRANSPORTECONHECIMENTO;Uniadades de Transporte Conhecimento Transporte;21;
+DLLVendas;TFRMVALEPEDAGIO;Dispositivo de Vale-Pedágio;13;
+DLLVendas;TFRMVENDATEF;;3;
+DLLVendas;TFRM_ABOUT;REST Dataware - Core;4;
+DLLVendas;TFRXBARCODEEDITORFORM;Barcode editor;20;
+DLLVendas;TFRXDIALOGFORM;;1;
+DLLVendas;TFRXFILLEDITORFORM;frxFillEditorForm;25;
+DLLVendas;TFRXFORMATEDITORFORM;Display Format;14;
+DLLVendas;TFRXFRAMEEDITORFORM;Edit Frame;20;
+DLLVendas;TFRXHIGHLIGHTEDITORFORM;Highlight;20;
+DLLVendas;TFRXHYPERLINKEDITORFORM;Hyperlink Editor;53;
+DLLVendas;TFRXINHERITERRORFORM;Error;8;
+DLLVendas;TFRXMEMOEDITORFORM;Memo;11;
+DLLVendas;TFRXPAGESETTINGSFORM;Page Settings;32;
+DLLVendas;TFRXPASSWORDFORM;Password;6;
+DLLVendas;TFRXPDFEXPORTDIALOG;Export to PDF;55;
+DLLVendas;TFRXPOPUPFORM;;1;
+DLLVendas;TFRXPREVIEWFORM;Preview;37;
+DLLVendas;TFRXPRINTDIALOG;Print;37;
+DLLVendas;TFRXPROGRESS;LMessage;5;
+DLLVendas;TFRXSEARCHDIALOG;Find text;13;
+DLLVendas;TFRXSYSMEMOEDITORFORM;System Memo;24;
+DLLVendas;TLAYOUTEDITFORM;LayoutEditForm;10;
+DLLVendas;TLOGINDIALOG;Database Login;12;
+DLLVendas;TPASSWORDDIALOG;Enter password;8;
+DLLVendas;TRAVEPREVIEWFORM;Report Preview;66;
+DLLVendas;TRPSETUPFORM;Output Options;33;
+DLLVendas;TRPSTATUSFORM;Report Status;3;
+DLLVendas;TSERVERMETHODDATAMODULE;;1;
+DllRelat;TFNOVACHAVE;SIM - Atualizar Chave de Acesso;11;
+DllRelat;TFRAMECOLECAO;Coleções;11;
+DllRelat;TFRAMECORRETOR;Corretor;11;
+DllRelat;TFRAMEMICROCID;[ Micros Regiões ];5;sim
+DllRelat;TFRAME_LOJA;Lojas;11;
+DllRelat;TFRAME_SECAO;Seções;11;
+DllRelat;TFRMFILTROCORRETOR;Relatório Corretor;22;sim
+DllRelat;TFRMFILTRORELCOMISSAOPORLINHA;Comissão por linha;26;sim
+DllRelat;TFRMFORMBASEFIL;frmFormBaseFil;4;
+DllRelat;TFRMMAPADIARIOVENDABRUTA;Mapa Diário Venda Bruta;30;sim
+DllRelat;TFRMPESQUISA;frmPesquisa;5;
+DllRelat;TFRMRELCOMISSAOPORLINHA;Relatório de comissão por linha;2;
+DllRelat;TFRMRELCORRETOR;frmRelcorretor;2;
+DllRelat;TFRM_LJ00151;Filtrar Registros - Cliente;70;sim
+DllRelat;TFRM_LJ001511;Geração de arquivo CSV;13;
+DllRelat;TFRM_LJ00152;;1;
+DllRelat;TFRM_LJ00155;;1;
+DllRelat;TFRM_LJ00156;;1;
+DllRelat;TFRM_LJ00161;Agentes;2;
+DllRelat;TFRM_LJ00171;Bancos;2;
+DllRelat;TFRM_LJ00281;Emissão do Romaneio;2;
+DllRelat;TFRM_LJ00282;Vale do Corretor;2;
+DllRelat;TFRM_LJ00283;Romaneio de Cliente;2;
+DllRelat;TFRM_LJ00284;Romaneio de Devolução de Cliente;2;
+DllRelat;TFRM_LJ00286;Devolução da Consignação;2;
+DllRelat;TFRM_LJ00287;Emissão do Romaneio por Grupo;2;
+DllRelat;TFRM_LJ00288;Romaneio de Cliente;2;
+DllRelat;TFRM_LJ00289;Emissão do Romaneio;2;
+DllRelat;TFRM_LJ0028A;Emissão do Romaneio;2;
+DllRelat;TFRM_LJ0028B;Emissão do Romaneio;2;
+DllRelat;TFRM_LJ00320;Filtrar Registros - Contas a Receber;72;sim
+DllRelat;TFRM_LJ0039;Títulos Abertos por Agente;41;sim
+DllRelat;TFRM_LJ00391;;1;
+DllRelat;TFRM_LJ0040;Rel. Títulos Abertos por Cliente;29;sim
+DllRelat;TFRM_LJ00401;Titulos por Cliente;2;
+DllRelat;TFRM_LJ0041;Títulos por Emissão;28;sim
+DllRelat;TFRM_LJ00411;;1;
+DllRelat;TFRM_LJ0042;Titulos em Aberto;41;sim
+DllRelat;TFRM_LJ00421;;1;
+DllRelat;TFRM_LJ00422;;1;
+DllRelat;TFRM_LJ0043;Titulos em Atraso Corrigidos;44;sim
+DllRelat;TFRM_LJ00431;FRM_LJ00431;2;
+DllRelat;TFRM_LJ0044;Cheques Pré-Datado em Aberto;61;sim
+DllRelat;TFRM_LJ00441;;1;
+DllRelat;TFRM_LJ00443;;1;
+DllRelat;TFRM_LJ0045;Seleção - Cheques Pagos no Intervalo - Contas a Receber;51;sim
+DllRelat;TFRM_LJ00451;;1;
+DllRelat;TFRM_LJ0046;Baixas por Intervalo;58;sim
+DllRelat;TFRM_LJ00461;;1;
+DllRelat;TFRM_LJ0048;Contas a Pagar por Vencimento;44;sim
+DllRelat;TFRM_LJ00481;FRM_LJ00481;2;
+DllRelat;TFRM_LJ0051;Contas a  Pagar por Credor;40;sim
+DllRelat;TFRM_LJ00511;FRM_LJ00511;2;
+DllRelat;TFRM_LJ0052;Contas a Pagar por Tipo de Credor;32;sim
+DllRelat;TFRM_LJ00521;FRM_LJ00521;2;
+DllRelat;TFRM_LJ0053;Contas Pagas por Credor;41;sim
+DllRelat;TFRM_LJ00531;FRM_LJ00531;2;
+DllRelat;TFRM_LJ0054;Contas Pagas por Intervalo;42;sim
+DllRelat;TFRM_LJ00541;FRM_LJ00541;2;
+DllRelat;TFRM_LJ0055;Contas Pagas por Tipo de Credor;39;sim
+DllRelat;TFRM_LJ00551;FRM_LJ00551;2;
+DllRelat;TFRM_LJ0056;Cheques Emitidos por Intervalo;31;sim
+DllRelat;TFRM_LJ00561;FRM_LJ00561;2;
+DllRelat;TFRM_LJ0057;Cópia de Cheque;41;sim
+DllRelat;TFRM_LJ00571;Copia de Cheque;2;
+DllRelat;TFRM_LJ0058;Resumo por Vencimento;30;sim
+DllRelat;TFRM_LJ00581;;1;
+DllRelat;TFRM_LJ0059;Contas Recebidas no Intervalo;39;sim
+DllRelat;TFRM_LJ00591;FRM_LJ00591;2;
+DllRelat;TFRM_LJ0060;Relação de Cidades;10;sim
+DllRelat;TFRM_LJ00601;FRM_LJ00601;2;
+DllRelat;TFRM_LJ0061;Cadastro de Credores;25;sim
+DllRelat;TFRM_LJ00611;FRM_LJ00611;2;
+DllRelat;TFRM_LJ0065;Posição de Estoque;142;sim
+DllRelat;TFRM_LJ00651;Posição de Estoque - Analítico;2;
+DllRelat;TFRM_LJ00652;Posição de Estoque - Sintético;2;
+DllRelat;TFRM_LJ00654;Sintético da Promoção;2;
+DllRelat;TFRM_LJ00655;Posição de Estoque - Sintético;2;
+DllRelat;TFRM_LJ0066;Curva ABC por Referência;104;sim
+DllRelat;TFRM_LJ00661;Curva ABC por Referência;2;
+DllRelat;TFRM_LJ00663;Curva ABC por Referência;2;
+DllRelat;TFRM_LJ00664;Curva ABC por Referência - Tecido;2;
+DllRelat;TFRM_LJ00665;Curva ABC por Referência;2;
+DllRelat;TFRM_LJ00666;Curva ABC por Referência;2;
+DllRelat;TFRM_LJ00667;Curva ABC por Referencia;2;
+DllRelat;TFRM_LJ0067;Curva ABC de Clientes;76;sim
+DllRelat;TFRM_LJ00671;Curva ABC de Cliente;2;
+DllRelat;TFRM_LJ0070;Seleção - Tabela de Preço;37;sim
+DllRelat;TFRM_LJ00701;Tabela de Preço;2;
+DllRelat;TFRM_LJ0071;Vendas no Período - Analítico;2;
+DllRelat;TFRM_LJ00711;Vendas no Período - Analítico;22;sim
+DllRelat;TFRM_LJ0072;Vendas no Período - Sintético;2;
+DllRelat;TFRM_LJ00721;Vendas no Período - Sintético;34;sim
+DllRelat;TFRM_LJ0073;Movimentação de Clientes;22;sim
+DllRelat;TFRM_LJ00731;Movimentação de Cliente;2;
+DllRelat;TFRM_LJ0074;Comissão de Vendedores;26;sim
+DllRelat;TFRM_LJ00741;Comissão de Vendedores;2;
+DllRelat;TFRM_LJ00743;Comissão de Vendedores;2;
+DllRelat;TFRM_LJ0079;Vendas por Fornecedor;26;sim
+DllRelat;TFRM_LJ00791;Vendas por Fornecedor;2;
+DllRelat;TFRM_LJ0080;Consignação Saída / Entrada por Período;30;sim
+DllRelat;TFRM_LJ00801;Consignação Saída / Entrada por Período;2;
+DllRelat;TFRM_LJ00802;Consignação Saída / Entrada por Período;2;
+DllRelat;TFRM_LJ0081;Relatório de Horário de Alteração para Ecommerce;14;sim
+DllRelat;TFRM_LJ00811;FRM_LJ00811;2;
+DllRelat;TFRM_LJ00823;Relatório de Situação do Cliente;23;sim
+DllRelat;TFRM_LJ008231;FRM_LJ008231;2;
+DllRelat;TFRM_LJ00861;Entrada no Estoque;2;
+DllRelat;TFRM_LJ00862;Entrada no Estoque;73;sim
+DllRelat;TFRM_LJ0099;Clientes que compraram no período;43;sim
+DllRelat;TFRM_LJ00991;;1;
+DllRelat;TFRM_LJ0100;Posição das Consignações;87;sim
+DllRelat;TFRM_LJ01001;Posição Analitica das Consignações;2;
+DllRelat;TFRM_LJ01011;Mapa Diário de Vendas;2;
+DllRelat;TFRM_LJ01012;Mapa Diário de Vendas;2;
+DllRelat;TFRM_LJ01021;Sintético de Vendas;2;
+DllRelat;TFRM_LJ01022;Vendas por Vendedor;2;
+DllRelat;TFRM_LJ01023;Vendas por Vendedor 2;2;
+DllRelat;TFRM_LJ0103;Pedido Pendente;10;
+DllRelat;TFRM_LJ01031;Pedido Pendente;2;
+DllRelat;TFRM_LJ0109;Rel Clientes que não compram no periodo;32;sim
+DllRelat;TFRM_LJ01091;;1;
+DllRelat;TFRM_LJ0113;Movimentação no Estoque;63;sim
+DllRelat;TFRM_LJ01131;Transferência;2;
+DllRelat;TFRM_LJ01132;Sintético da Movimentação do Estoque;2;
+DllRelat;TFRM_LJ0115;Relatorio de custo de mercadoria vendida;43;sim
+DllRelat;TFRM_LJ01151;;2;
+DllRelat;TFRM_LJ01152;Troca de Mercadoria;2;
+DllRelat;TFRM_LJ01154;Troca de Mercadoria;2;
+DllRelat;TFRM_LJ01155;Emissão do Romaneio;2;
+DllRelat;TFRM_LJ01156;Troca de Mercadoria;2;
+DllRelat;TFRM_LJ0117;Notas Fiscais Emitidas;49;sim
+DllRelat;TFRM_LJ01171;Notas Fiscais Emitidas;2;
+DllRelat;TFRM_LJ01172;Notas Fiscais Emitidas;2;
+DllRelat;TFRM_LJ0123;Curva ABC de Vendas;18;sim
+DllRelat;TFRM_LJ01231;Curva ABC de Vendas;2;
+DllRelat;TFRM_LJ0126;Comissão de Corretores;31;sim
+DllRelat;TFRM_LJ01261;Comissão de Corretores;2;
+DllRelat;TFRM_LJ0127;Fechamento Diário do Estoque;26;sim
+DllRelat;TFRM_LJ01271;Fechamento Diário do Estoque;2;
+DllRelat;TFRM_LJ0134;Posição do Balanço;52;sim
+DllRelat;TFRM_LJ01341;Posição do Balanço;2;
+DllRelat;TFRM_LJ01342;Posição do Balanço;2;
+DllRelat;TFRM_LJ01343;Posição do Balanço;2;
+DllRelat;TFRM_LJ0141;Comissão de Vendedores p/ Meta de Venda;24;sim
+DllRelat;TFRM_LJ01411;Comissão de Vendedores p/ Meta de Venda;2;
+DllRelat;TFRM_LJ01412;Comissão de Vendedores p/ Meta de Venda;2;
+DllRelat;TFRM_LJ0149;Mapa Diário de Consignação;24;sim
+DllRelat;TFRM_LJ01491;Mapa Diário de Consignacao;2;
+DllRelat;TFRM_LJ01531;Posição Sintética das Consignações;2;
+DllRelat;TFRM_LJ0154;Entrada / Saída no Estoque;59;sim
+DllRelat;TFRM_LJ01541;Entrada / Saída do Estoque;2;
+DllRelat;TFRM_LJ0159;Movimentação de Clientes - Sintético;35;sim
+DllRelat;TFRM_LJ01591;Movimentação de Cliente - Sintético;2;
+DllRelat;TFRM_LJ0161;Vendas de Clientes por Grupo de Referência;21;sim
+DllRelat;TFRM_LJ01611;Vendas de Clientes por Grupo de Referência;2;
+DllRelat;TFRM_LJ0162;Vendas no Período - Vendedor;28;sim
+DllRelat;TFRM_LJ01621;Vendas no Período - Vendedor;2;
+DllRelat;TFRM_LJ0163;Filtrar Registros - Clientes;24;
+DllRelat;TFRM_LJ01631;Configura Etiquetas de Mala Direta;7;
+DllRelat;TFRM_LJ01632;;1;
+DllRelat;TFRM_LJ01633;Impressora M;2;
+DllRelat;TFRM_LJ01634;;1;
+DllRelat;TFRM_LJ01635;;1;
+DllRelat;TFRM_LJ01636;Clientes Atendidos - Vendedor;2;
+DllRelat;TFRM_LJ01637;;1;
+DllRelat;TFRM_LJ01638;Impressora M;2;
+DllRelat;TFRM_LJ01639;Impressora M;2;
+DllRelat;TFRM_LJ0163A;;1;
+DllRelat;TFRM_LJ0163B;;1;
+DllRelat;TFRM_LJ0163C;Impressora M;2;
+DllRelat;TFRM_LJ0163D;;1;
+DllRelat;TFRM_LJ0163E;;1;
+DllRelat;TFRM_LJ0163F;;1;
+DllRelat;TFRM_LJ0163G;;1;
+DllRelat;TFRM_LJ0164;Cliente Atendidos - Vendedor;29;sim
+DllRelat;TFRM_LJ01640;Impressora Mat;2;
+DllRelat;TFRM_LJ01641;Clientes Atendidos - Vendedor;2;
+DllRelat;TFRM_LJ0168;Posição de Estoque dos Itens de Promoção;84;sim
+DllRelat;TFRM_LJ01681;Posição de Estoque - Sintético;2;
+DllRelat;TFRM_LJ01682;Posição de Estoque - Analítico;2;
+DllRelat;TFRM_LJ0169;Tabela de Promocao;55;sim
+DllRelat;TFRM_LJ01691;Tabela de Promoção;2;
+DllRelat;TFRM_LJ01692;Posição de Peças em Promoção - Sintético;2;
+DllRelat;TFRM_LJ0175;Curva ABC de Clientes por Cidade;63;sim
+DllRelat;TFRM_LJ01751;Curva ABC de Clientes por Cidade;2;
+DllRelat;TFRM_LJ0176;Referências Vendidas por Vendedor;63;sim
+DllRelat;TFRM_LJ01761;Referências vendidas por Vendedor;2;
+DllRelat;TFRM_LJ0183;Pedidos da Fábrica;41;sim
+DllRelat;TFRM_LJ01831;;2;
+DllRelat;TFRM_LJ01832;;2;
+DllRelat;TFRM_LJ0185;Curva ABC de Referência por Vendedor;45;sim
+DllRelat;TFRM_LJ01851;Curva ABC por Referência por Vendedor;2;
+DllRelat;TFRM_LJ01852;Curva ABC por Referência por Vendedor;2;
+DllRelat;TFRM_LJ0186;Posição de Estoque Consolidado das Lojas;58;sim
+DllRelat;TFRM_LJ01862;Posição de Estoque - Analítico;2;
+DllRelat;TFRM_LJ0188;Posição do estoque fiscal;61;sim
+DllRelat;TFRM_LJ01881;Estoque Fiscal;2;
+DllRelat;TFRM_LJ01882;Estoque Fiscal;2;
+DllRelat;TFRM_LJ01883;Estoque Fiscal;2;
+DllRelat;TFRM_LJ01884;Estoque Fiscal;2;
+DllRelat;TFRM_LJ0193;Cheques Pré-Datado - Contas a Receber;33;sim
+DllRelat;TFRM_LJ01931;;1;
+DllRelat;TFRM_LJ0197;Cheques Emitidos no dia;17;sim
+DllRelat;TFRM_LJ01971;Cheques emitidos no dia;2;
+DllRelat;TFRM_LJ0202;Comissão de Corretor em Aberto;20;sim
+DllRelat;TFRM_LJ02021;;1;
+DllRelat;TFRM_LJ0203;Curva ABC por Corretor;26;sim
+DllRelat;TFRM_LJ02031;Curva ABC de Corretor;2;
+DllRelat;TFRM_LJ02032;Curva ABC de Corretor;2;
+DllRelat;TFRM_LJ0204;Posição Diária do Estoque;96;sim
+DllRelat;TFRM_LJ02041;Posição Diária do Estoque;2;
+DllRelat;TFRM_LJ0206;Aniversário de Clientes;7;
+DllRelat;TFRM_LJ02061;;1;
+DllRelat;TFRM_LJ0207;Curva ABC de Referências Vendidas em Promoção;46;sim
+DllRelat;TFRM_LJ02071;Curva ABC de Referências Vendidas em Promoção;2;
+DllRelat;TFRM_LJ02072;Curva ABC de Referências Vendidas em Promoção;2;
+DllRelat;TFRM_LJ0210;Clientes por Bairro;38;sim
+DllRelat;TFRM_LJ02101;Configura Etiquetas de Mala Direta;5;
+DllRelat;TFRM_LJ02102;;1;
+DllRelat;TFRM_LJ02103;Impressora M;2;
+DllRelat;TFRM_LJ02104;;1;
+DllRelat;TFRM_LJ0211;Filtrar Registros - Corretores;5;
+DllRelat;TFRM_LJ02111;Configura Etiquetas de Mala Direta;5;
+DllRelat;TFRM_LJ02112;;1;
+DllRelat;TFRM_LJ02113;Impressora M;2;
+DllRelat;TFRM_LJ02114;;1;
+DllRelat;TFRM_LJ0212;Vendas com preço especial;23;sim
+DllRelat;TFRM_LJ02121;Vendas sem Nota Fiscal;2;
+DllRelat;TFRM_LJ0213;Clientes por Corretor;11;sim
+DllRelat;TFRM_LJ02131;;1;
+DllRelat;TFRM_LJ0215;Relatório de Autorizações de Crédito por Autorizador;11;
+DllRelat;TFRM_LJ0216;Relatório de Autorizações de Crédito por Cliente;14;
+DllRelat;TFRM_LJ0217;Relatório de Autorização de Crédito - Vendas x Autorizações (Auditoria);14;
+DllRelat;TFRM_LJ02201;Troca de Mercadoria na Consignação;2;
+DllRelat;TFRM_LJ02202;Troca de Mercadoria na Consignação;2;
+DllRelat;TFRM_LJ02241;Mapa Semanal de Vendas - Por dia;2;
+DllRelat;TFRM_LJ02242;Modalidades e Tipos de Vendas por Dia;2;
+DllRelat;TFRM_LJ02243;Mapa Semanal de Vendas - Classificação ABC de Vendas;2;
+DllRelat;TFRM_LJ02244;Acompanhamento Diário da Eficiência das Vendedoras;2;
+DllRelat;TFRM_LJ02245;Mapa Diário de Vendas - Analítico;20;sim
+DllRelat;TFRM_LJ022451;Mapa Diário de Vendas;2;
+DllRelat;TFRM_LJ02246;Mapa Semanal de vendas - Vendas Semanais por Agente;2;
+DllRelat;TFRM_LJ0227;Posição de Estoque por Agrupamento em uma Data;136;sim
+DllRelat;TFRM_LJ02271;Relatorio Posição de Estoque por Agrupamento em uma Data;2;
+DllRelat;TFRM_LJ02281;FRM_LJ02281;2;
+DllRelat;TFRM_LJ02282;FRM_LJ02282;2;
+DllRelat;TFRM_LJ02283;FRM_LJ02283;2;
+DllRelat;TFRM_LJ02284;FRM_LJ02284;2;
+DllRelat;TFRM_LJ02285;FRM_LJ02285;2;
+DllRelat;TFRM_LJ02286;FRM_LJ02286;2;
+DllRelat;TFRM_LJ0231;Mapa de clientes por estado;51;sim
+DllRelat;TFRM_LJ02311;Clientes;2;
+DllRelat;TFRM_LJ02312;Relatório sintético Mapa de cliente por Estado;2;
+DllRelat;TFRM_LJ0232;Mapa de venda por agrupamento em uma data;173;sim
+DllRelat;TFRM_LJ02321;Relatorio mapa de venda por agrupamento em uma data;2;
+DllRelat;TFRM_LJ0234;Saldo por Cliente;41;sim
+DllRelat;TFRM_LJ02341;Saldo por Cliente;2;
+DllRelat;TFRM_LJ0235;Cheques devolvidos por cidade;54;sim
+DllRelat;TFRM_LJ02351;;1;
+DllRelat;TFRM_LJ0236;Rel. Curva ABC de Tecido;46;sim
+DllRelat;TFRM_LJ02361;Curva ABC por tecido;2;
+DllRelat;TFRM_LJ0237;Giro no Estoque;94;sim
+DllRelat;TFRM_LJ02371;Rel. Giro no Estoque;2;
+DllRelat;TFRM_LJ02372;FRM_LJ02372;2;
+DllRelat;TFRM_LJ0240;Referências;64;sim
+DllRelat;TFRM_LJ02401;Posição de Estoque - Analítico;2;
+DllRelat;TFRM_LJ02402;FRM_LJ02402;2;
+DllRelat;TFRM_LJ0241;Frequencia de compras de clientes;27;
+DllRelat;TFRM_LJ02411;;1;
+DllRelat;TFRM_LJ0242;Acompanhamento Geral de Vendas;54;sim
+DllRelat;TFRM_LJ02421;Formas de Pagamento por Vendedor;2;
+DllRelat;TFRM_LJ0244;Balancete de Pagamentos e a Pagar;49;sim
+DllRelat;TFRM_LJ02441;FRM_LJ02441;2;
+DllRelat;TFRM_LJ0245;Demonstrativo de Resultado - por caixa;20;sim
+DllRelat;TFRM_LJ02451;Demonstrativo de resultado;2;
+DllRelat;TFRM_LJ02452;Demonstrativo de resultado;2;
+DllRelat;TFRM_LJ0248;Movimento do Caixa;31;sim
+DllRelat;TFRM_LJ02481;Movimento do Caixa;2;
+DllRelat;TFRM_LJ0249;Cartão Fidelidade;14;sim
+DllRelat;TFRM_LJ02491;Rel. Cartão Fidelidade;2;
+DllRelat;TFRM_LJ02492;Rel. Cartão Fidelidade;2;
+DllRelat;TFRM_LJ0250;Gerenciamento do Estoque;114;sim
+DllRelat;TFRM_LJ02501;Gerenciamento do Estoque;2;
+DllRelat;TFRM_LJ0252;Curva ABC  de Estoque por Referência;67;sim
+DllRelat;TFRM_LJ02521;Curva ABC de Estoque por Referência;2;
+DllRelat;TFRM_LJ02522;Curva ABC de Estoque por Referência - Coleção;2;
+DllRelat;TFRM_LJ02523;Curva ABC de Estoque por Referência;2;
+DllRelat;TFRM_LJ02524;Curva ABC de Estoque por Referência - Tecido;2;
+DllRelat;TFRM_LJ02525;Curva ABC de Estoque por Referência - Coleção;2;
+DllRelat;TFRM_LJ0254;Titulos em Aberto - Deduzindo taxa da administradora;41;sim
+DllRelat;TFRM_LJ02541;;1;
+DllRelat;TFRM_LJ0255;Diário Faturamento;22;sim
+DllRelat;TFRM_LJ02551;Diário Auxiliar de Faturamento;2;
+DllRelat;TFRM_LJ02552;Resumo por Natureza de Operação;2;
+DllRelat;TFRM_LJ0256;Boletim de Acompanhamento no Mês;28;sim
+DllRelat;TFRM_LJ02561;Boletim de Acompanhamento no Mês;2;
+DllRelat;TFRM_LJ0258;Provisionamento de Pedido;31;sim
+DllRelat;TFRM_LJ02581;Sintético de Provisionamento de Pedido;2;
+DllRelat;TFRM_LJ0259;Prestação de Contas;34;sim
+DllRelat;TFRM_LJ02591;Prestação de Contas;2;
+DllRelat;TFRM_LJ0260;Acompanhamento de Análise de Estoque;58;sim
+DllRelat;TFRM_LJ02601;Acompanhamento de Análise de Venda;2;
+DllRelat;TFRM_LJ0261;Posição de Vendas Consolidado das Lojas;56;sim
+DllRelat;TFRM_LJ02611;Posição de Vendas Consolidado das Lojas;2;
+DllRelat;TFRM_LJ02641;Tipo de Credor;2;
+DllRelat;TFRM_LJ0265;Balanços da Loja;11;sim
+DllRelat;TFRM_LJ02651;Rel. Balanços da Loja;2;
+DllRelat;TFRM_LJ0266;Ressuprimento do Estoque;64;sim
+DllRelat;TFRM_LJ02661;Ressuprimento do estoque;2;
+DllRelat;TFRM_LJ02662;Ressuprimento do estoque;2;
+DllRelat;TFRM_LJ02663;Ressuprimento do estoque;2;
+DllRelat;TFRM_LJ0268;Estoque ideal e máximo;40;sim
+DllRelat;TFRM_LJ02681;Estoque ideal e máximo;2;
+DllRelat;TFRM_LJ0270;Fluxo de Caixa;28;sim
+DllRelat;TFRM_LJ02701;Fluxo de Caixa;2;
+DllRelat;TFRM_LJ0271;Vendas Canceladas;16;sim
+DllRelat;TFRM_LJ02711;Vendas Canceladas;2;
+DllRelat;TFRM_LJ0272;Extrato do Cliente;49;sim
+DllRelat;TFRM_LJ02721;Extrato Analítico;2;
+DllRelat;TFRM_LJ02722;Extrato Sintético - Consignações;2;
+DllRelat;TFRM_LJ0273;Vendas por Grade;111;sim
+DllRelat;TFRM_LJ02731;Vendas por Grade;2;
+DllRelat;TFRM_LJ02732;Vendas por Grade;2;
+DllRelat;TFRM_LJ0274;Curva ABC de Consignação;57;sim
+DllRelat;TFRM_LJ02741;Curva ABC por Referência;2;
+DllRelat;TFRM_LJ02742;Curva ABC por Referência;2;
+DllRelat;TFRM_LJ0275;Estoque Consolidado de Loja por Grade;79;sim
+DllRelat;TFRM_LJ02751;Estoque Consolidado de Lojas por Grade;2;
+DllRelat;TFRM_LJ02752;Estoque Consolidado de Lojas por Grade;2;
+DllRelat;TFRM_LJ0276;Romaneio de Venda - Cancelados;40;sim
+DllRelat;TFRM_LJ02761;Emissão do Romaneio - Cancelados;2;
+DllRelat;TFRM_LJ02762;Romaneio de Cliente - Cancelados;2;
+DllRelat;TFRM_LJ0277;Mapa Anual de Clientes por Estado;57;sim
+DllRelat;TFRM_LJ02771;FRM_LJ02771;2;
+DllRelat;TFRM_LJ0281;Remessa de Duplicatas;33;sim
+DllRelat;TFRM_LJ02811;FRM_LJ02811;2;
+DllRelat;TFRM_LJ0282;Transferências entre Lojas;18;sim
+DllRelat;TFRM_LJ02821;Sintético da Movimentação do Estoque;2;
+DllRelat;TFRM_LJ0283;Mapa Anual de Vendas por Grupo;103;sim
+DllRelat;TFRM_LJ02831;FRM_LJ02831;2;
+DllRelat;TFRM_LJ02832;FRM_LJ02832;2;
+DllRelat;TFRM_LJ0285;Acompanhamento de Vendas com Desconto;23;sim
+DllRelat;TFRM_LJ02851;Acompanhamento de Peças em Promoção;2;
+DllRelat;TFRM_LJ0287;Remessa de Cheques;26;sim
+DllRelat;TFRM_LJ02871;FRM_LJ02871;2;
+DllRelat;TFRM_LJ0288;Vendas por Coleção;117;sim
+DllRelat;TFRM_LJ02881;Vendas por Coleção;2;
+DllRelat;TFRM_LJ02882;Vendas por Coleção - Sintético;2;
+DllRelat;TFRM_LJ0290;Trocas Convertidas em Vendas;14;sim
+DllRelat;TFRM_LJ02901;Relatorio de Trocas Convertidas em Vendas;2;
+DllRelat;TFRM_LJ0291;Vendas com prazo liberado pelo gerente;14;sim
+DllRelat;TFRM_LJ02911;FRM_LJ02911;2;
+DllRelat;TFRM_LJ0292;Sintético a Realizar;26;sim
+DllRelat;TFRM_LJ02921;FRM_LJ02921;2;
+DllRelat;TFRM_LJ0293;Devoluções de Cliente;16;sim
+DllRelat;TFRM_LJ02931;Vendas Canceladas;2;
+DllRelat;TFRM_LJ0295;FRM_LJ0295;2;
+DllRelat;TFRM_LJ0296;FRM_LJ0296;2;
+DllRelat;TFRM_LJ0297;FRM_LJ0297;2;
+DllRelat;TFRM_LJ0298;FRM_LJ0298;2;
+DllRelat;TFRM_LJ0299;FRM_LJ0299;2;
+DllRelat;TFRM_LJ0300;FRM_LJ0300;2;
+DllRelat;TFRM_LJ0301;FRM_LJ0301;2;
+DllRelat;TFRM_LJ0303;Movimentações Financeiras;22;sim
+DllRelat;TFRM_LJ03031;Fluxo de Caixa;2;
+DllRelat;TFRM_LJ0304;Rel. Clientes por Vendedor;29;
+DllRelat;TFRM_LJ03041;Clientes Atendidos - Vendedor;2;
+DllRelat;TFRM_LJ0305;Referências Faturadas por Clientes;55;sim
+DllRelat;TFRM_LJ03051;Referências Faturadas por Clientes;2;
+DllRelat;TFRM_LJ0318;Giro X Estoque;64;sim
+DllRelat;TFRM_LJ03181;Giro X Estoque;2;
+DllRelat;TFRM_LJ0326;Saldo das Contas Correntes;18;sim
+DllRelat;TFRM_LJ03261;FRM_LJ03261;2;
+DllRelat;TFRM_LJ0327;Resumo das Contas Correntes;27;sim
+DllRelat;TFRM_LJ03271;FRM_LJ03271;2;
+DllRelat;TFRM_LJ0328;Movimentação das Contas Correntes;35;sim
+DllRelat;TFRM_LJ03281;FRM_LJ03281;2;
+DllRelat;TFRM_LJ0330;Referências vendidas;13;sim
+DllRelat;TFRM_LJ03301;Vendas sem Nota Fiscal;2;
+DllRelat;TFRM_LJ0331;Nota Fiscal de Entrada;37;sim
+DllRelat;TFRM_LJ0334;Posição do Estoque Fiscal;51;sim
+DllRelat;TFRM_LJ03341;Estoque Fiscal;2;
+DllRelat;TFRM_LJ0335;Histórico de Clientes;74;sim
+DllRelat;TFRM_LJ03351;Histórico de Clientes;2;
+DllRelat;TFRM_LJ0339;Lista da Vez;22;sim
+DllRelat;TFRM_LJ03391;Vendas no Período - Sintético;2;
+DllRelat;TFRM_LJ0340;Lista por Loja/Vendedor;14;sim
+DllRelat;TFRM_LJ03401;FRM_LJ03401;2;
+DllRelat;TFRM_LJ0341;Resumo Geral por Vendedor;61;sim
+DllRelat;TFRM_LJ03411;FRM_LJ03411;2;
+DllRelat;TFRM_LJ0342;Resumo Planilha Lista da Vez;47;sim
+DllRelat;TFRM_LJ03421;FRM_LJ03421;2;
+DllRelat;TFRM_LJ0345;Tabela de Preço Composta;43;
+DllRelat;TFRM_LJ0346;Outros Recebimentos;15;sim
+DllRelat;TFRM_LJ03461;Rel. Outros Recebimentos;2;
+DllRelat;TFRM_LJ0347;Comissão de Vendedor;25;sim
+DllRelat;TFRM_LJ03471;Comissão de Vendedor;2;
+DllRelat;TFRM_LJ0348;Conferência Exportação Sefaz;41;sim
+DllRelat;TFRM_LJ03481;Estoque Fiscal II;2;
+DllRelat;TFRM_LJ03482;Rel. Inventário SEFAZ;2;
+DllRelat;TFRM_LJ0352;Venda Pendentes Web Loja;10;sim
+DllRelat;TFRM_LJ03521;Vendas Pendentes Web Loja;2;
+DllRelat;TFRM_LJ0359;Posição do estoque fiscal;43;sim
+DllRelat;TFRM_LJ03591;Estoque Fiscal;2;
+DllRelat;TFRM_LJ0359_01;Posição de Estoque FiscalIII;54;sim
+DllRelat;TFRM_LJ0359_02;Estoque Fiscal;2;
+DllRelat;TFRM_LJ0360;Resumo do Caixa;44;sim
+DllRelat;TFRM_LJ03601;Resumo do Caixa;2;
+DllRelat;TFRM_LJ0361;Posição do Balanço por Lote;58;sim
+DllRelat;TFRM_LJ03611;Posição do Balanço;2;
+DllRelat;TFRM_LJ0362;Cartão Fidelidade;18;sim
+DllRelat;TFRM_LJ03621;Rel. Cartão Fidelidade;2;
+DllRelat;TFRM_LJ0363;Curva ABC por Grupo;94;sim
+DllRelat;TFRM_LJ03631;Curva ABC por Grupo;2;
+DllRelat;TFRM_LJ0364;Referencias;23;sim
+DllRelat;TFRM_LJ03641;Posição de Estoque - Analítico;2;
+DllRelat;TFRM_LJ0397;Orçamentos no Período;37;sim
+DllRelat;TFRM_LJ03971;Orçamentos no Período;2;
+DllRelat;TFRM_LJ0404;Posição de Estoque;111;sim
+DllRelat;TFRM_LJ04041;Posição de Estoque;2;
+DllRelat;TFRM_LJ0405;Entrada no estoque pela NFe (XML);22;
+DllRelat;TFRM_LJ04051;Frm_LJ04051;2;
+DllRelat;TFRM_LJ0406;Referências Devolvidas na Troca;19;sim
+DllRelat;TFRM_LJ04061;Referências Devolvidas na Troca;2;
+DllRelat;TFRM_LJ1183;Mapa de Vendas Por Hora;16;sim
+DllRelat;TFRM_LJ11831;FRM_LJ11831;2;
+DllRelat;TFRM_LJ151515;Movimentação do Fechamento do Caixa;13;
+DllRelat;TFRM_LJR0001;;1;
+DllRelat;TFRM_LJREL0001;Histórico de Alteração de Vendas;23;sim
+DllRelat;TFRM_LJREL0001_02;FRM_LJREL0001_02;2;
+DllRelat;TFRM_PAGAMENTOBONUS;Rel. Pagamento de Bônus;24;sim
+DllRelat;TFRM_PREVISAOPAGAMENTOBONUS;Rel. Previsão de Pagamento de Bônus;21;sim
+DllRelat;TFRM_RELMAPADIARIOVENDABRUTA;Mapa Diário Venda Bruta;2;
+DllRelat;TFRM_RELPAGAMENTOBONUS;Clientes não Visitados;2;
+DllRelat;TFRM_RELPREVISAOPAGAMENTOBONUS;Previsão de Pagamento de Bônus;2;
+DllRelat;TFRM_RELVENDASPORTIPODECLIENTE;Vendas Por Tipo de Cliente;2;
+DllRelat;TFRM_VENDASPORTIPODECLIENTE;Vendas Por Tipo de Cliente;27;sim
+DllRelat;TGTBMPENGINEDLG;gtBMPEngineDlg;6;
+DllRelat;TGTDOCUMENTDLG;gtDocumentDlg;86;
+DllRelat;TGTEXCELENGINEDLG;gtExcelEngineDlg;13;
+DllRelat;TGTGIFENGINEDLG;gtGIFEngineDlg;6;
+DllRelat;TGTIMGPRVWDLG;Preview;3;
+DllRelat;TGTPLAINSHEETDLG;gtPlainSheetDlg;11;
+DllRelat;TGTRTFENGINEDLG;gtRTFEngineDlg;8;
+DllRelat;TGTXHTMLENGINEDLG;gtXHTMLEngineDlg;1;
+DllRelat;TLOGINDIALOG;Database Login;12;
+DllRelat;TPASSWORDDIALOG;Enter password;8;
+DllRelat;TQRABOUTBOX;About QuickReport;12;
+DllRelat;TQRCOMPED;Report Settings;67;
+DllRelat;TQRENVIRONMENTEDITOR;User Defined Functions Edtor;17;
+DllRelat;TQREXPREDITORFORM;Expression settings;17;
+DllRelat;TQREXPRESSIONBUILDER;VariablePage;66;
+DllRelat;TQRLABELEDITORFORM;Text Settings;14;
+DllRelat;TQRPROGRESSFORM;Printing progress;4;
+DllRelat;TQRSTANDARDPREVIEW;Print Preview;35;
+DllRelat;TQRXSEARCHDLG;QRX Text Search;6;
+DllRelat;TQRXSTANDARDVIEWER;QRX Viewer;39;
+DllRelat;TQR_TESTE;;1;
+DllRelat;TSEARCHDLG;QuickReport Preview : Text Search;6;
+DllRelat;TWWFILTERDIALOGVIEW;显示查找摘要;3;
+DllRelat;TWWFILTERDLG;Super Search;34;
+DllRelat;TWWLOCATEDLG;查找;13;
+DllRelat;TWWLOOKUPDLG;Lookup;10;
+DllRelat;TWWMEMODLG;Dialog;6;
+DllRelat;TWWRECORDVIEWFORM;wwRecordViewForm;1;
+DllRelat;TWWRICHEDITFORM;Edit Rich Text;99;
+DllRelat;TWWRICHPARAGRAPHDIALOG;Paragraph;24;
+DllRelat;TWWRICHTABDIALOG;制表位;9;
+SilLoja;TCXFILTERDIALOG;Custom Filter;14;
+SilLoja;TFMFILTERCONTROLDIALOG;fmFilterControlDialog;10;
+SilLoja;TFRMBACKUP;Geração de Backup - Banco de Dados;13;
+SilLoja;TFRMCOLETOR;Gerar arquivo de Referências para Coletor;20;sim
+SilLoja;TFRMEXPCLIENTESCARTAOFIDELIDADE;Gerar arquivo para Exportação Clientes Cartão Fidelidade;12;
+SilLoja;TFRMEXPORTAFINANCAGFORTES;Exportar Financeiro p/ AG Fortes;22;sim
+SilLoja;TFRMFILTROORDEMDESERVICO;Filtro Para Cosultar Ordem de Serviço;49;
+SilLoja;TFRMFLUXODECAIXA;Fluxo de Caixa;32;sim
+SilLoja;TFRMGERTEC;Gerar arquivo para Terminal de Consulta de Preço;36;
+SilLoja;TFRMORDEMDESERVICO;Ordem de Servico;87;
+SilLoja;TFRMPEDIDOCOMPRA;Pedido de compras;28;sim
+SilLoja;TFRMPESQUISA;frmPesquisa;4;
+SilLoja;TFRMRELCOMISSAOPROGRESSIVA;Rel. Comissao Progressiva;17;
+SilLoja;TFRMRELMARGEMCONTRIBUICAO;Rel. Margem de Contribuição;84;sim
+SilLoja;TFRMRELNFELOGERRO;frmRelNFELogErro;2;
+SilLoja;TFRMRELORDEMDESERVICO;frmRelOrdemdeServico;2;
+SilLoja;TFRMRELPOSICAOESTOQUEDIA;Posição de Estoque;2;
+SilLoja;TFRMRELRECIBOCORRETOR;Recibo do Corretor;2;
+SilLoja;TFRMTELEMARKETING;Telemarketing;116;sim
+SilLoja;TFRMTITULOSAPAGAR;Títulos a Vencer Contas a Pagar;12;sim
+SilLoja;TFRMVIEWBACKUP;Não feche o sistema nem desligue o servidor.;5;
+SilLoja;TFRM_ACOMPANHAMENTODEMETAS;Rel. de Acompanhamento de Metas;22;
+SilLoja;TFRM_AUTORIZACAODECOMPRA;Relatório de Pedidos de Compras em Aberto;34;sim
+SilLoja;TFRM_BIGERENCIAL;Bi Comercial;41;sim
+SilLoja;TFRM_BONUS;Bônus;22;sim
+SilLoja;TFRM_CADASTROCARTAOFIDELIDADE;Cartão Fidelidade;20;sim
+SilLoja;TFRM_CADASTROCSOSN;Cadastro de CSOSN;42;sim
+SilLoja;TFRM_CADASTROICMS;CST ICMS;42;sim
+SilLoja;TFRM_CADASTROIPI;CST IPI;44;sim
+SilLoja;TFRM_CADASTRONATUREZADARECEITA;Natureza da Receita (PIS/Cofins);42;sim
+SilLoja;TFRM_CADASTROPISCOFINS;CST PIS/COFINS;33;sim
+SilLoja;TFRM_CLIENTESNAOVISITADOS;Rel. de Clientes não telefonados;15;
+SilLoja;TFRM_COMISSAOPROGRESSIVA;Comissão Progressiva;48;sim
+SilLoja;TFRM_CONSULTABONUS;Consulta de Bônus de Cliente;42;sim
+SilLoja;TFRM_CRM;CRM;62;
+SilLoja;TFRM_EXPORTALAYOUTSEFAZSP;Exportação do Layout SEFAZ SP;18;sim
+SilLoja;TFRM_FAIXASCARTAOFIDELIDADE;Faixas do Cartão Fidelidade;22;sim
+SilLoja;TFRM_FAIXASIRRF;Faixas do IRRF;23;sim
+SilLoja;TFRM_FINANCEIROFISCAL;Rel. Financeiro Fiscal;15;
+SilLoja;TFRM_GERARARQUIVOESTOQUE;Gerar Arquivo de Estoque;24;sim
+SilLoja;TFRM_META;Meta de Cliente;28;sim
+SilLoja;TFRM_NOTAESTORNO;Nota Fiscal de Estorno;20;
+SilLoja;TFRM_NOTAESTORNOFILTRO;&Sair;74;sim
+SilLoja;TFRM_PAGAMENTOBONUS;Rel. Pagamento de Bônus;24;sim
+SilLoja;TFRM_PREVISAOPAGAMENTOBONUS;Rel. Previsão de Pagamento de Bônus;22;sim
+SilLoja;TFRM_RECIBOCORRETOR;Recibo de Corretor;44;sim
+SilLoja;TFRM_REDUCAOZ;Redução Z;37;sim
+SilLoja;TFRM_RELACOMPMETASCLIENTES;Rel. Acompanhamento de Metas de Clientes;2;
+SilLoja;TFRM_RELANALITICOVENDEDORCLIENTESTELEFONADOS;Rel. Analítico de Vendedor por Cliente Telefonados;2;
+SilLoja;TFRM_RELATAUTORIZACAOCOMPRAANALITICO;frm_RelatAutorizacaoCompraAnalitico;2;
+SilLoja;TFRM_RELAUTORIZACAOCOMPRA;Relatório de Pedidos de Compras em Aberto;2;
+SilLoja;TFRM_RELAUTORIZACAOCOMPRAANALITICO;frm_RelAutorizacaoCompraAnalitico;2;
+SilLoja;TFRM_RELCLIENTESNAOVISITADOS;Clientes não Visitados;2;
+SilLoja;TFRM_RELCOMISSAOPROGRESSIVA;Re. Comissao Progressiva;2;
+SilLoja;TFRM_RELCRM;FRM_RelCRM;2;
+SilLoja;TFRM_RELFINANCEIROFISCAL;Financeiro Fiscal;2;
+SilLoja;TFRM_RELPAGAMENTOBONUS;Clientes não Visitados;2;
+SilLoja;TFRM_RELPREVISAOPAGAMENTOBONUS;Previsão de Pagamento de Bônus;2;
+SilLoja;TFRM_RELVENDEDORCLIENTESTELEFONADOS;Rel. Vendedor por Cliente Telefonados;2;
+SilLoja;TFRM_SEMANAMES;Semana Mês;32;sim
+SilLoja;TFRM_SERVICO;Serviço;16;sim
+SilLoja;TFRM_TITULOSAVENCER;Títulos a Vencer;12;sim
+SilLoja;TFRM_VENDEDORCLIENTESTELEFONADOS;Rel. de Vendedor por Clientes Telefonados;24;
+SilLoja;TGTBMPENGINEDLG;gtBMPEngineDlg;6;
+SilLoja;TGTDOCUMENTDLG;gtDocumentDlg;86;
+SilLoja;TGTEXCELENGINEDLG;gtExcelEngineDlg;13;
+SilLoja;TGTGIFENGINEDLG;gtGIFEngineDlg;6;
+SilLoja;TGTIMGPRVWDLG;Preview;3;
+SilLoja;TGTPLAINSHEETDLG;gtPlainSheetDlg;11;
+SilLoja;TGTRTFENGINEDLG;gtRTFEngineDlg;8;
+SilLoja;TGTXHTMLENGINEDLG;gtXHTMLEngineDlg;1;
+SilLoja;TLOGINDIALOG;Database Login;12;
+SilLoja;TPASSWORDDIALOG;Enter password;8;
+SilLoja;TPREVIEWFORM;Preview;13;
+SilLoja;TQRABOUTBOX;About QuickReport;12;
+SilLoja;TQRCOMPED;Report Settings;67;
+SilLoja;TQRENVIRONMENTEDITOR;User Defined Functions Edtor;17;
+SilLoja;TQREXPREDITORFORM;Expression settings;17;
+SilLoja;TQREXPRESSIONBUILDER;VariablePage;66;
+SilLoja;TQRLABELEDITORFORM;Text Settings;14;
+SilLoja;TQRPROGRESSFORM;Printing progress;4;
+SilLoja;TQRSTANDARDPREVIEW;Print Preview;35;
+SilLoja;TQRXSEARCHDLG;QRX Text Search;6;
+SilLoja;TQRXSTANDARDVIEWER;QRX Viewer;39;
+SilLoja;TRELFLUXODECAIXA1;Fluxo de Caixa;2;
+SilLoja;TRELFLUXODECAIXA2;Fluxo de Caixa;2;
+SilLoja;TRELMARGEMCONTRIBUICAO;RelMargemContribuicao;2;
+SilLoja;TRELMARGEMCONTRIBUICAO2;RelMargemContribuicao2;2;
+SilLoja;TSEARCHDLG;QuickReport Preview : Text Search;6;
+SilLoja;TWWFILTERDIALOGVIEW;显示查找摘要;3;
+SilLoja;TWWFILTERDLG;Super Search;34;
+SilLoja;TWWLOCATEDLG;查找;13;
+SilLoja;TWWLOOKUPDLG;Lookup;10;
+SilLoja;TWWMEMODLG;Dialog;6;
+SilLoja;TWWRECORDVIEWFORM;wwRecordViewForm;1;
+SilLoja;TWWRICHEDITFORM;Edit Rich Text;99;
+SilLoja;TWWRICHPARAGRAPHDIALOG;Paragraph;24;
+SilLoja;TWWRICHTABDIALOG;制表位;9;
+Simestrategia;TCXFILTERDIALOG;Custom Filter;14;
+Simestrategia;TDMSIS;;1029;sim
+Simestrategia;TDUALLISTFORM;>;13;
+Simestrategia;TFMFILTERCONTROLDIALOG;fmFilterControlDialog;10;
+Simestrategia;TFMSPLASH2;FMsplash2;4;
+Simestrategia;TFNOVACHAVE;SIM - Atualizar Chave de Acesso;11;
+Simestrategia;TFRAMEAUTORIZACAOACESSO;Autorização acesso ao XML Sefaz;11;
+Simestrategia;TFRAMEBASE;Base;11;
+Simestrategia;TFRAMELOJA;Loja;3;
+Simestrategia;TFRAMEMICROCID;[ Micros Regiões ];5;sim
+Simestrategia;TFRAMEREFERENCIA;Referência;11;
+Simestrategia;TFRAMESECAO;Seção;11;
+Simestrategia;TFRMCONSULTACEP;Consulta CEPs - Não usar acentuação nem caracteres especiais;18;
+Simestrategia;TFRMCONSULTACLIENTESIMPLESTI;Central Única de Clientes - MARAPONGA MART MODA;76;
+Simestrategia;TFRMCONSULTACNPJ;Consulta CNPJ;4;
+Simestrategia;TFRMDIAGOLOCONFIGURACAAGENTE;Configuração do Agente;23;sim
+Simestrategia;TFRMFILTRORELATORIOVENDASTABELAPRECO;Relatório venda por tabela de preço;41;sim
+Simestrategia;TFRMFORMBASECADASTRO;frmFormBaseCadastro;11;
+Simestrategia;TFRMFORMBASEFIL;frmFormBaseFil;4;
+Simestrategia;TFRMGLOBO;Sistema Integrado de Loja;5;
+Simestrategia;TFRMIBSCBS;IBS / CBS;99;sim
+Simestrategia;TFRMINFORMAGRADE;Informar Grade;22;
+Simestrategia;TFRMPESQUISA;frmPesquisa;4;
+Simestrategia;TFRMRELATORIOREABERTURACAIXA;Relatório de reaberturas de caixa;2;
+Simestrategia;TFRMRELATORIOVENDASTABELAPRECO;Relatório de vendas por tabela de preço;2;
+Simestrategia;TFRMVIEWBACKUP;Não feche o sistema nem desligue o servidor.;5;
+Simestrategia;TFRM_CADASTROTIPOSOCIOTORCEDOR;Cadastro Tipo de Sócio Torcedor;10;sim
+Simestrategia;TFRM_CEP;Consulta de CEP;28;sim
+Simestrategia;TFRM_COPYRIGHT;SIM Loja - Sistema Integrado de Loja;17;
+Simestrategia;TFRM_LJ0001;Cores;10;
+Simestrategia;TFRM_LJ0002;Tamanhos;6;
+Simestrategia;TFRM_LJ0003;Grupo das Referências;19;
+Simestrategia;TFRM_LJ0006;Corretor;50;
+Simestrategia;TFRM_LJ00061;Filtrar Registros - Corretor;28;sim
+Simestrategia;TFRM_LJ0007;Cidades;31;sim
+Simestrategia;TFRM_LJ00071;Filtrar Registros - Cidade;18;sim
+Simestrategia;TFRM_LJ0008;Credor;67;sim
+Simestrategia;TFRM_LJ00081;Filtrar Registros - Fornecedor;28;sim
+Simestrategia;TFRM_LJ0009;Condições de Pagamento;72;sim
+Simestrategia;TFRM_LJ00091;;1;
+Simestrategia;TFRM_LJ00092;Filtrar Registros - Condições de Pagamento;31;sim
+Simestrategia;TFRM_LJ0010;Tipo de Movimento;6;
+Simestrategia;TFRM_LJ0011;Cadastro de Setor;6;
+Simestrategia;TFRM_LJ00151;Filtrar Registros - Cliente;68;sim
+Simestrategia;TFRM_LJ00152;;1;
+Simestrategia;TFRM_LJ00153;Clientes;2;
+Simestrategia;TFRM_LJ00154;Clientes;2;
+Simestrategia;TFRM_LJ00155;;1;
+Simestrategia;TFRM_LJ00156;;1;
+Simestrategia;TFRM_LJ0016;Agentes;19;
+Simestrategia;TFRM_LJ00167;Notas Fiscais Movimentadas;20;sim
+Simestrategia;TFRM_LJ001671;;2;
+Simestrategia;TFRM_LJ0017;Banco;6;
+Simestrategia;TFRM_LJ0018;Tipo de Cobrança;6;
+Simestrategia;TFRM_LJ0019;Tipo de Baixa;6;
+Simestrategia;TFRM_LJ0020;Coleção;7;
+Simestrategia;TFRM_LJ0021;Tipo de Credor;16;sim
+Simestrategia;TFRM_LJ0022;Referências;485;sim
+Simestrategia;TFRM_LJ00221;Filtrar Referências;49;sim
+Simestrategia;TFRM_LJ0023;Tabela de Preço;170;sim
+Simestrategia;TFRM_LJ0024;Tabela de Promoção;236;sim
+Simestrategia;TFRM_LJ0028;Caixa;582;sim
+Simestrategia;TFRM_LJ00285;Emissão do Romaneio;2;
+Simestrategia;TFRM_LJ0029;Dólar;6;
+Simestrategia;TFRM_LJ0031;Posição de Estoque;163;sim
+Simestrategia;TFRM_LJ0032;Contas a Receber;145;sim
+Simestrategia;TFRM_LJ00321;Filtrar Registros - Contas a Receber;67;sim
+Simestrategia;TFRM_LJ00322;Recibo;31;sim
+Simestrategia;TFRM_LJ00323;FRM_LJ00323;2;
+Simestrategia;TFRM_LJ0033;Cheques;285;sim
+Simestrategia;TFRM_LJ00331;Filtrar Cheques;66;sim
+Simestrategia;TFRM_LJ00332;Informe;9;
+Simestrategia;TFRM_LJ0034;Consulta de Preço;194;sim
+Simestrategia;TFRM_LJ0035;Moedas;6;
+Simestrategia;TFRM_LJ0036;Consulta de Referências;37;sim
+Simestrategia;TFRM_LJ0038;Baixas;183;sim
+Simestrategia;TFRM_LJ00381;Filtrar Registros - Contas a Receber;64;sim
+Simestrategia;TFRM_LJ0062;Dias Úteis;13;sim
+Simestrategia;TFRM_LJ00621;Gerar Dias Úteis;13;
+Simestrategia;TFRM_LJ0066;Curva ABC por Referência;100;sim
+Simestrategia;TFRM_LJ00661;Curva ABC por Referência;2;
+Simestrategia;TFRM_LJ00662;Gráfico da Curva ABC de Referência;7;
+Simestrategia;TFRM_LJ00663;Curva ABC por Referência;2;
+Simestrategia;TFRM_LJ00664;Curva ABC por Referência - Tecido;2;
+Simestrategia;TFRM_LJ00665;Curva ABC por Referência;2;
+Simestrategia;TFRM_LJ00666;Curva ABC por Referência;2;
+Simestrategia;TFRM_LJ0067;Curva ABC de Clientes;68;sim
+Simestrategia;TFRM_LJ00671;Curva ABC de Cliente;2;
+Simestrategia;TFRM_LJ0068;Curva ABC por Vendedor;28;sim
+Simestrategia;TFRM_LJ00681;Curva ABC de Vendedor;3;
+Simestrategia;TFRM_LJ00682;Gráfico do Fluxo Diário de Vendas por Vendedor;5;
+Simestrategia;TFRM_LJ0074;Comissão de Vendedores;27;sim
+Simestrategia;TFRM_LJ00741;Comissão de Vendedores;2;
+Simestrategia;TFRM_LJ00743;Comissão de Vendedores;2;
+Simestrategia;TFRM_LJ0075;Lista de pedidos e transferencias a serem importadas;3;
+Simestrategia;TFRM_LJ0077;Impressão do Cupom Fiscal / Nota Fiscal;50;
+Simestrategia;TFRM_LJ0080;Consignação Saída / Entrada por Período;31;sim
+Simestrategia;TFRM_LJ00801;Consignação Saída / Entrada por Período;2;
+Simestrategia;TFRM_LJ00802;Consignação Saída / Entrada por Período;2;
+Simestrategia;TFRM_LJ0082;Cadastro de Cliente;46;
+Simestrategia;TFRM_LJ00821;Carta de Cobrança;2;
+Simestrategia;TFRM_LJ00822;COBRANÇA;2;
+Simestrategia;TFRM_LJ0086;Entrada no Estoque;109;sim
+Simestrategia;TFRM_LJ0092;Pedido de Compra;184;sim
+Simestrategia;TFRM_LJ00921;Quantidade a ser baixada;8;
+Simestrategia;TFRM_LJ0093;Parâmetros da Cobrança;516;sim
+Simestrategia;TFRM_LJ0094;Romaneio de Venda;126;sim
+Simestrategia;TFRM_LJ0095;Resumo por CFOP;10;
+Simestrategia;TFRM_LJ00951;;2;
+Simestrategia;TFRM_LJ0099;Clientes que compraram no período;39;sim
+Simestrategia;TFRM_LJ00991;;2;
+Simestrategia;TFRM_LJ0100;Posição das Consignações;76;sim
+Simestrategia;TFRM_LJ0101;Mapa Diário de Vendas - Gráfico;37;sim
+Simestrategia;TFRM_LJ01013;Gráfico do Mapa Diário de Vendas;5;
+Simestrategia;TFRM_LJ0106;Fechamento do Caixa;20;sim
+Simestrategia;TFRM_LJ01061;Fechamento do Caixa;2;
+Simestrategia;TFRM_LJ01062;Fechamento do Caixa;2;
+Simestrategia;TFRM_LJ01063;Fechamento do Caixa;2;
+Simestrategia;TFRM_LJ01064;Fechamento do Caixa;2;
+Simestrategia;TFRM_LJ01065;Fechamento do Caixa;2;
+Simestrategia;TFRM_LJ01066;Fechamento do Caixa;2;
+Simestrategia;TFRM_LJ01067;Fechamento do Caixa;2;
+Simestrategia;TFRM_LJ01068;Fechamento do Caixa;2;
+Simestrategia;TFRM_LJ01069;Fechamento do Caixa;2;
+Simestrategia;TFRM_LJ0106A;FRM_LJ0106A;2;
+Simestrategia;TFRM_LJ0106B;FRM_LJ0106B;2;
+Simestrategia;TFRM_LJ0106C;Fechamento do Caixa;2;
+Simestrategia;TFRM_LJ0107;Gerar Posição de Estoque para Balanço;75;sim
+Simestrategia;TFRM_LJ0108;Ajuste do Balanço;58;sim
+Simestrategia;TFRM_LJ0110;Natureza da Operação;127;sim
+Simestrategia;TFRM_LJ0111;Transferência;410;sim
+Simestrategia;TFRM_LJ0112;Entrada no Estoque - Fornecedor;28;sim
+Simestrategia;TFRM_LJ01121;Entrada no Estoque - Fornecedor;2;
+Simestrategia;TFRM_LJ0113;Movimentação no Estoque;36;sim
+Simestrategia;TFRM_LJ01131;Transferência;2;
+Simestrategia;TFRM_LJ01132;Sintético da Movimentação do Estoque;2;
+Simestrategia;TFRM_LJ0114;Transportadoras;83;sim
+Simestrategia;TFRM_LJ01141;Filtrar Registros - Transportadora;26;sim
+Simestrategia;TFRM_LJ0119;Movimentação de Ítens no Estoque;51;sim
+Simestrategia;TFRM_LJ01191;FRM_LJ01191;2;
+Simestrategia;TFRM_LJ01192;Ficha de Movimentação de Ítens no Estoque;2;
+Simestrategia;TFRM_LJ01193;Ficha de Movimentação de Ítens no Estoque;2;
+Simestrategia;TFRM_LJ0120;Importação de Corretores do SINCOM;22;sim
+Simestrategia;TFRM_LJ0121;Entrada no Estoque;112;sim
+Simestrategia;TFRM_LJ0127;Fechamento Diário do Estoque;17;sim
+Simestrategia;TFRM_LJ01271;Fechamento Diário do Estoque;2;
+Simestrategia;TFRM_LJ0133;Importar dados do Coletor;52;sim
+Simestrategia;TFRM_LJ01331;Dados do Coletor;2;
+Simestrategia;TFRM_LJ01332;FRM_LJ01332;2;
+Simestrategia;TFRM_LJ01333;Dados do Coletor;2;
+Simestrategia;TFRM_LJ01334;FRM_LJ01334;2;
+Simestrategia;TFRM_LJ0137;Entrada no Estoque-Transferência;122;sim
+Simestrategia;TFRM_LJ01371;Entrada no Estoque - Transferência Importada;2;
+Simestrategia;TFRM_LJ01372;Transferência Importada;18;sim
+Simestrategia;TFRM_LJ0140;Metas de Venda;80;sim
+Simestrategia;TFRM_LJ0141;Comissão de Vendedores p/ Meta de Venda;27;sim
+Simestrategia;TFRM_LJ01411;Comissão de Vendedores p/ Meta de Venda;2;
+Simestrategia;TFRM_LJ01412;Comissão de Vendedores p/ Meta de Venda;2;
+Simestrategia;TFRM_LJ0142;Cópia de Arquivos;30;
+Simestrategia;TFRM_LJ0144;Envio e Recepção de Arquivos;79;sim
+Simestrategia;TFRM_LJ0147;Entrada no Estoque de Balanço de Representante;41;sim
+Simestrategia;TFRM_LJ01471;Entrada no Estoque - Coletor;3;
+Simestrategia;TFRM_LJ0152;Imprimir código de barra;26;sim
+Simestrategia;TFRM_LJ0157;Impressão da Nota Fiscal;327;sim
+Simestrategia;TFRM_LJ0160;Impressão do Código de Barra;105;sim
+Simestrategia;TFRM_LJ01601;Impressão de Codigos de Barra;2;
+Simestrategia;TFRM_LJ01602;Impressão de Codigos de Barra;2;
+Simestrategia;TFRM_LJ01603;Impressão de Codigos de Barra;2;
+Simestrategia;TFRM_LJ0163;Filtrar Registros - Clientes;24;
+Simestrategia;TFRM_LJ01631;Configura Etiquetas de Mala Direta;7;
+Simestrategia;TFRM_LJ01632;;1;
+Simestrategia;TFRM_LJ01633;Impressora M;2;
+Simestrategia;TFRM_LJ01634;;1;
+Simestrategia;TFRM_LJ01635;;1;
+Simestrategia;TFRM_LJ01636;Clientes Atendidos - Vendedor;2;
+Simestrategia;TFRM_LJ01637;;1;
+Simestrategia;TFRM_LJ01638;Impressora M;2;
+Simestrategia;TFRM_LJ01639;Impressora M;2;
+Simestrategia;TFRM_LJ0163A;;1;
+Simestrategia;TFRM_LJ0163B;;1;
+Simestrategia;TFRM_LJ0163C;Impressora M;2;
+Simestrategia;TFRM_LJ0163D;;1;
+Simestrategia;TFRM_LJ0163E;;1;
+Simestrategia;TFRM_LJ0163F;;1;
+Simestrategia;TFRM_LJ0163G;;1;
+Simestrategia;TFRM_LJ0165;Balanço - Código de Barra;59;sim
+Simestrategia;TFRM_LJ0167;Mapa de Vendas por Loja;23;sim
+Simestrategia;TFRM_LJ01671;Gráfico do Mapa Diário de Vendas;2;
+Simestrategia;TFRM_LJ01672;Vendas Por Loja;2;
+Simestrategia;TFRM_LJ0171;Cadastro de Tipo de Cliente;6;
+Simestrategia;TFRM_LJ0172;Cadastro de Tecido;6;
+Simestrategia;TFRM_LJ0175;Curva ABC de Clientes por Cidade;63;sim
+Simestrategia;TFRM_LJ01751;Curva ABC de Clientes por Cidade;2;
+Simestrategia;TFRM_LJ0177;Nota Fiscal de Entrada;85;
+Simestrategia;TFRM_LJ0178;Baixa Automática de Títulos;177;sim
+Simestrategia;TFRM_LJ0179;Cadastro de Usuários;51;sim
+Simestrategia;TFRM_LJ0180;Cadastro de Loja;125;sim
+Simestrategia;TFRM_LJ0181;Estornar Balanço;16;sim
+Simestrategia;TFRM_LJ0182;Estornar Dados do Lote;40;sim
+Simestrategia;TFRM_LJ0184;Estoque Fiscal;31;sim
+Simestrategia;TFRM_LJ01841;Rel. Carga Inicial Estoque Fiscal;2;
+Simestrategia;TFRM_LJ0191;Notas Fiscais Emitidas;25;sim
+Simestrategia;TFRM_LJ01912;Notas Fiscais Emitidas;2;
+Simestrategia;TFRM_LJ0192;Balanço por Grade;86;sim
+Simestrategia;TFRM_LJ0194;Notas Fiscais Diversas - Venda e Transferência;472;sim
+Simestrategia;TFRM_LJ0195;Gera Estoque Fiscal;36;sim
+Simestrategia;TFRM_LJ0198;Configuração da Máquina do Caixa;106;sim
+Simestrategia;TFRM_LJ0201;ICMS por Estado;101;sim
+Simestrategia;TFRM_LJ0208;Vendas por Margem de Contribuição;118;sim
+Simestrategia;TFRM_LJ02081;Faturamento por Margem de Contribuição;3;
+Simestrategia;TFRM_LJ0211;Filtrar Registros - Corretores;14;
+Simestrategia;TFRM_LJ02111;Configura Etiquetas de Mala Direta;4;
+Simestrategia;TFRM_LJ02112;;1;
+Simestrategia;TFRM_LJ02113;Impressora M;3;
+Simestrategia;TFRM_LJ02114;;1;
+Simestrategia;TFRM_LJ0214;Autorização de Crédito;41;sim
+Simestrategia;TFRM_LJ0218;Configuração do Modelo da Nota Fiscal;158;sim
+Simestrategia;TFRM_LJ0219;Faixas de Autorização de Crédito;6;
+Simestrategia;TFRM_LJ0221;Exportação da Base de Dados Auxiliar;7;
+Simestrategia;TFRM_LJ0222;Importação para Base de Dados Auxiliar;14;
+Simestrategia;TFRM_LJ0223;Compactador de Arquivos - Gera Software;14;
+Simestrategia;TFRM_LJ0226;Linha;6;
+Simestrategia;TFRM_LJ0233;Migração de clientes;42;sim
+Simestrategia;TFRM_LJ0239;Migração de Cidades;34;sim
+Simestrategia;TFRM_LJ0243;Cadastro de Classes;10;sim
+Simestrategia;TFRM_LJ0246;Carta de Adesão;24;sim
+Simestrategia;TFRM_LJ0247;Disponível;10;sim
+Simestrategia;TFRM_LJ0252;Curva ABC  de Estoque por Referência;68;sim
+Simestrategia;TFRM_LJ02521;Curva ABC de Estoque por Referência;2;
+Simestrategia;TFRM_LJ02522;Curva ABC de Estoque por Referência - Coleção;2;
+Simestrategia;TFRM_LJ02523;Curva ABC de Estoque por Referência;2;
+Simestrategia;TFRM_LJ02524;Curva ABC de Estoque por Referência - Tecido;2;
+Simestrategia;TFRM_LJ02525;Curva ABC de Estoque por Referência - Coleção;2;
+Simestrategia;TFRM_LJ0253;Reposição do Estoque;26;sim
+Simestrategia;TFRM_LJ0255;Diário Faturamento;21;sim
+Simestrategia;TFRM_LJ02551;Diário Auxiliar de Faturamento;2;
+Simestrategia;TFRM_LJ02552;Resumo por Natureza de Operação;2;
+Simestrategia;TFRM_LJ0257;Resumo do Fechamento do Caixa;47;sim
+Simestrategia;TFRM_LJ02571;Resumo do Caixa;2;
+Simestrategia;TFRM_LJ02572;Fechamento do Caixa;2;
+Simestrategia;TFRM_LJ02573;Fechamento do Caixa;2;
+Simestrategia;TFRM_LJ02574;Fechamento do caixa;2;
+Simestrategia;TFRM_LJ0262;Transferências de Pontos do Cartão Fidelidade;22;sim
+Simestrategia;TFRM_LJ0263;Arquivos da SEFAZ;70;sim
+Simestrategia;TFRM_LJ0267;Estoque ideal e máximo;130;sim
+Simestrategia;TFRM_LJ0276;Romaneio de Venda - Cancelados;43;sim
+Simestrategia;TFRM_LJ02761;Emissão do Romaneio - Cancelados;2;
+Simestrategia;TFRM_LJ02762;Romaneio de Cliente - Cancelados;2;
+Simestrategia;TFRM_LJ0277;Mapa Anual de Clientes por Estado;59;sim
+Simestrategia;TFRM_LJ02771;FRM_LJ02771;3;
+Simestrategia;TFRM_LJ0278;Curva ABC por Linha;70;sim
+Simestrategia;TFRM_LJ02781;Curva ABC por Linha;2;
+Simestrategia;TFRM_LJ0280;Alteração de Tìtulos;16;
+Simestrategia;TFRM_LJ0289;Sintético do Realizado;20;sim
+Simestrategia;TFRM_LJ02891;sen;2;
+Simestrategia;TFRM_LJ02892;Gráfico de desembolso por conta;2;
+Simestrategia;TFRM_LJ0294;Bloqueio de Clientes;30;sim
+Simestrategia;TFRM_LJ0295;;1;
+Simestrategia;TFRM_LJ0296;;1;
+Simestrategia;TFRM_LJ0297;;1;
+Simestrategia;TFRM_LJ0298;;1;
+Simestrategia;TFRM_LJ0299;;1;
+Simestrategia;TFRM_LJ0300;;1;
+Simestrategia;TFRM_LJ0301;;1;
+Simestrategia;TFRM_LJ0306;Mix;6;
+Simestrategia;TFRM_LJ0307;SINTEGRA;87;sim
+Simestrategia;TFRM_LJ0308;ICMS;6;
+Simestrategia;TFRM_LJ0310;Exportação de Arquivos Para à Internet;2054;sim
+Simestrategia;TFRM_LJ0311;NCM;59;sim
+Simestrategia;TFRM_LJ03111;Filtrar Registros - NCM;12;
+Simestrategia;TFRM_LJ0312;Etiquetas de Referências;31;sim
+Simestrategia;TFRM_LJ0314;Alíneas;6;
+Simestrategia;TFRM_LJ0315;Cadastro de Objetivos;6;
+Simestrategia;TFRM_LJ0316;Cadastro de Resultados;6;
+Simestrategia;TFRM_LJ0319;Conta Corrente;54;sim
+Simestrategia;TFRM_LJ0320;Plano de Conta;6;
+Simestrategia;TFRM_LJ0322;Transações;16;sim
+Simestrategia;TFRM_LJ0323;Lançamento na Conta Corrente;153;sim
+Simestrategia;TFRM_LJ0324;Contas a Pagar;242;sim
+Simestrategia;TFRM_LJ03241;Replicar Parcelas;15;
+Simestrategia;TFRM_LJ03242;Filtrar Registros - Contas a Pagar;51;sim
+Simestrategia;TFRM_LJ0325;Baixas;27;
+Simestrategia;TFRM_LJ0329;Impressão de Carnê;60;sim
+Simestrategia;TFRM_LJ03291;Carnê;2;
+Simestrategia;TFRM_LJ03292;Duplicata;2;
+Simestrategia;TFRM_LJ0332;Cadastro de Estorno;11;sim
+Simestrategia;TFRM_LJ0333;Tipos de Documentos;7;
+Simestrategia;TFRM_LJ0336;Lista da vez;162;sim
+Simestrategia;TFRM_LJ03361;FRM_LJ03361;2;
+Simestrategia;TFRM_LJ0337;Cadastro de Ocorrências;8;
+Simestrategia;TFRM_LJ0338;Cadastro de Faixas de Idade;6;
+Simestrategia;TFRM_LJ0349;Exportação Fiscal;93;sim
+Simestrategia;TFRM_LJ0350;Cadastro de AIDFs (Autorização de Identificação de Documentos Fiscais);46;sim
+Simestrategia;TFRM_LJ0351;Categoria das Referências;6;
+Simestrategia;TFRM_LJ0354;Cadastro de Profissão;6;
+Simestrategia;TFRM_LJ0355;Cadastro de Instituição de Ensino;6;
+Simestrategia;TFRM_LJ0358;Grupo Fiscal;6;
+Simestrategia;TFRM_LJ0362;Cartão Fidelidade;13;sim
+Simestrategia;TFRM_LJ03621;Rel. Cartão Fidelidade;2;
+Simestrategia;TFRM_LJ0401;Cadastro de Unidades;6;
+Simestrategia;TFRM_LJ0403;Ratear Valores Nota Fiscal de Entrada;106;sim
+Simestrategia;TFRM_LJ0405;Gênero do Produto;6;
+Simestrategia;TFRM_LJ0491;Cadastro de Bandeiras de Cartão de Crédito;24;sim
+Simestrategia;TFRM_LJ0493;Cadastro de Administradora;25;sim
+Simestrategia;TFRM_LJ0494;Seção;6;
+Simestrategia;TFRM_LJ0495;Contador;88;sim
+Simestrategia;TFRM_LJMNT001;Manutenção do banco de dados;14;
+Simestrategia;TFRM_LOGIN;Login do Usuário;12;
+Simestrategia;TFRM_LOGINCX;Login do Usuário do Caixa;18;sim
+Simestrategia;TFRM_LOGINDIG;Login do Usuário Digitador;18;sim
+Simestrategia;TFRM_LOGINGER;Login do Usuário Gerente;18;sim
+Simestrategia;TFRM_PGTOCRT;Pagamento de Corretor;115;sim
+Simestrategia;TFRM_PREVIEW;Visualizador de Impressão;9;
+Simestrategia;TFRM_RELPAGAMENTOCORRETOR;FRM_RelPagamentoCorretor;2;
+Simestrategia;TFRM_REL_PGTOCRT;FRM_REL_PGTOCRT;2;
+Simestrategia;TFRM_SEN001;Senhas;11;
+Simestrategia;TFRM_SEN002;Cadastro de Usuários;86;sim
+Simestrategia;TFRM_SEN0021;Nova senha;9;
+Simestrategia;TFRM_SEN003;Cadastrar Programas;22;sim
+Simestrategia;TFRM_SEN004;Usuários por programas;15;sim
+Simestrategia;TFRM_SEN0041;Cadastrar usuário para os programas;32;sim
+Simestrategia;TFRM_SEN0042;Selecione o usuário para a filtragem;13;sim
+Simestrategia;TFRM_SEN0043;Cadastrar usuário para os programas;39;sim
+Simestrategia;TFRM_SEN005;Programas por Usuários;40;sim
+Simestrategia;TFRM_SEN0051;Selecione o programa para a filtragem;11;sim
+Simestrategia;TFRM_SEN006;Seleção de programas por usuários;16;sim
+Simestrategia;TFRM_SEN0061;Log de programa por usuário;2;
+Simestrategia;TFRM_SEN007;Seleção de usuários por programas;24;sim
+Simestrategia;TFRM_SEN0071;Log de programa por usuário;2;
+Simestrategia;TFRM_SEN008;Seleção de usuário/sistema/programa;23;sim
+Simestrategia;TFRM_SEN0081;Relação de Usuários;2;
+Simestrategia;TFRM_SEN0082;Relação de Usuários;2;
+Simestrategia;TFRM_SISPESQ;Tela de Pesquisa;5;
+Simestrategia;TFRM_TIPOSOCIO;Tipo de Sócio X Tabela de Preço;26;sim
+Simestrategia;TGTBMPENGINEDLG;gtBMPEngineDlg;6;
+Simestrategia;TGTDOCUMENTDLG;gtDocumentDlg;86;
+Simestrategia;TGTEXCELENGINEDLG;gtExcelEngineDlg;13;
+Simestrategia;TGTGIFENGINEDLG;gtGIFEngineDlg;6;
+Simestrategia;TGTIMGPRVWDLG;Preview;3;
+Simestrategia;TGTPLAINSHEETDLG;gtPlainSheetDlg;11;
+Simestrategia;TGTRTFENGINEDLG;gtRTFEngineDlg;8;
+Simestrategia;TGTXHTMLENGINEDLG;gtXHTMLEngineDlg;1;
+Simestrategia;TLOGINDIALOG;Database Login;12;
+Simestrategia;TPASSWORDDIALOG;Enter password;8;
+Simestrategia;TQRABOUTBOX;About QuickReport;12;
+Simestrategia;TQRCOMPED;Report Settings;67;
+Simestrategia;TQRENVIRONMENTEDITOR;User Defined Functions Edtor;17;
+Simestrategia;TQREXPREDITORFORM;Expression settings;17;
+Simestrategia;TQREXPRESSIONBUILDER;VariablePage;66;
+Simestrategia;TQRLABELEDITORFORM;Text Settings;14;
+Simestrategia;TQRPROGRESSFORM;Printing progress;4;
+Simestrategia;TQRSTANDARDPREVIEW;Print Preview;35;
+Simestrategia;TQRXSEARCHDLG;QRX Text Search;6;
+Simestrategia;TQRXSTANDARDVIEWER;QRX Viewer;39;
+Simestrategia;TSEARCHDLG;QuickReport Preview : Text Search;6;
+Simestrategia;TWWFILTERDIALOGVIEW;显示查找摘要;3;
+Simestrategia;TWWFILTERDLG;Super Search;34;
+Simestrategia;TWWLOCATEDLG;查找;13;
+Simestrategia;TWWLOOKUPDLG;Lookup;10;
+Simestrategia;TWWMEMODLG;Dialog;6;
+Simestrategia;TWWRECORDVIEWFORM;wwRecordViewForm;1;
+Simestrategia;TWWRICHEDITFORM;Edit Rich Text;99;
+Simestrategia;TWWRICHPARAGRAPHDIALOG;Paragraph;24;
+Simestrategia;TWWRICHTABDIALOG;制表位;9;
