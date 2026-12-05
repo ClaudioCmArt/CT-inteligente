@@ -178,6 +178,9 @@ cliente**, não a nota. A nota só documenta fiscalmente o que voltou.
 - nota
 - NF
 - NF-e
+- lançar nota
+- emitir nota
+- emissão de nota
 - NFe
 - cupom fiscal
 - DANFE

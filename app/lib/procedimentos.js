@@ -396,6 +396,10 @@ function detectarIntencoes(pergunta) {
   // crédito dado ao cliente é troca/devolução; limite de crédito é cadastro
   if (/\bcredito\b/.test(p) && !/limite de credito|cartao de credito/.test(p)) alvos.add('credito');
   if (/\b(histor|extrat|investig|descobr|moviment)\w*/.test(p)) alvos.add('historico');
+  // "como cadastro/incluo um X novo" vs. "como consulto/altero um X": o mesmo
+  // procedimento às vezes tem um passo a passo para cada caso, e são bem
+  // diferentes — não adianta mostrar os dois quando a pergunta já diz qual é.
+  if (/\b(cadastro|cadastrar|cadastrado|incluir|incluo|criar|crio|novo|nova)\b/.test(p)) alvos.add('cadastro');
 
   if (alvos.size === 0) alvos.add('resumo');
 
@@ -576,6 +580,16 @@ function montarResposta(proc, pergunta, outros) {
   if (alvos.has('tabelasPreco')) {
     const comTabela = passos.filter((p) => normalizar(p.titulo).includes('tabela de pre'));
     if (comTabela.length) passos = comTabela;
+  }
+
+  // "ver/consultar X" não é "cadastrar X novo": quando o procedimento separa os
+  // dois em passos diferentes, mostra só o que combina com a pergunta.
+  if (alvos.has('consulta') && !alvos.has('cadastro')) {
+    const comConsulta = passos.filter((p) => /\b(consult|alterar)/.test(normalizar(p.titulo)));
+    if (comConsulta.length) passos = comConsulta;
+  } else if (alvos.has('cadastro') && !alvos.has('consulta')) {
+    const comCadastro = passos.filter((p) => /\b(cadastr|incluir|inclu|novo|nova)/.test(normalizar(p.titulo)));
+    if (comCadastro.length) passos = comCadastro;
   }
 
   // pergunta que nomeia um passo específico ("pedido de venda", "trocar a senha")
