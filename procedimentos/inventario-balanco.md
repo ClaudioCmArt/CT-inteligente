@@ -167,5 +167,7 @@ Os dois últimos: loja 0 em **31/10/2024** (2.729 itens, 1.542 divergentes) e lo
 - contagem do estoque
 - auditoria
 - acerto de estoque
+- estoque divergente
+- divergência de estoque
 - ajuste de estoque
 - conferência de estoque

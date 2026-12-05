@@ -518,23 +518,29 @@ function humanizar(resposta) {
   };
 }
 
+// Duas raízes "quase iguais" (ex.: bloque/bloqu, de bloqueio/bloquear) contam
+// como a mesma palavra — o stemmer é simples e varia por conjugação.
+function raizesParecidas(a, b) {
+  if (a === b) return true;
+  const n = Math.min(a.length, b.length, 4);
+  return n >= 3 && a.slice(0, n) === b.slice(0, n);
+}
+
 // Um passo cujo título tem uma palavra que não aparece nos outros passos é o
 // assunto da pergunta ("pedido de venda" no meio de venda/orçamento/transferência).
 function filtrarPassos(passos, pergunta) {
   if (passos.length < 2) return passos;
-  const palavras = normalizar(pergunta)
-    .split(' ')
-    .filter((w) => w.length >= 5 && !PARADAS.has(w));
-  if (palavras.length === 0) return passos;
+  const raizes = tokenizar(pergunta);
+  if (raizes.length === 0) return passos;
 
-  const titulos = passos.map((p) => normalizar(p.titulo || ''));
-  const distintivas = palavras.filter(
-    (w) => titulos.filter((t) => t.includes(w)).length === 1,
+  const titulosRaizes = passos.map((p) => tokenizar(p.titulo || ''));
+  const distintivas = raizes.filter(
+    (r) => titulosRaizes.filter((ts) => ts.some((t) => raizesParecidas(t, r))).length === 1,
   );
   if (distintivas.length === 0) return passos;
 
   const filtrados = passos.filter((_, indice) =>
-    distintivas.every((w) => titulos[indice].includes(w)),
+    distintivas.every((r) => titulosRaizes[indice].some((t) => raizesParecidas(t, r))),
   );
   return filtrados.length ? filtrados : passos;
 }

@@ -141,6 +141,8 @@ inventário, última compra, preços e localização.
 - quantidade em estoque
 - disponível
 - existência
+- verificar estoque
+- conferir estoque
 - consulta de estoque
 - estoque da loja
 - referência
