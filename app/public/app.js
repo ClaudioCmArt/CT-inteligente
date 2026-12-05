@@ -36,6 +36,13 @@ function adicionarMensagem(quem) {
   return bolha;
 }
 
+// Depois que a resposta chega, mostra o começo dela (logo após a pergunta),
+// não o fim — é lá que a leitura precisa começar, mesmo em respostas longas.
+function mostrarComecoDaResposta(bolhaAssistente) {
+  const linha = bolhaAssistente.closest('.mensagem') || bolhaAssistente;
+  linha.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
 function renderizarBloco(bloco) {
   const caixa = elemento('div', 'bloco');
   const conteudo = elemento('div', 'conteudo-bloco');
@@ -175,7 +182,7 @@ async function abrirProcedimento(proc) {
     bolhaAssistente.innerHTML = '';
     bolhaAssistente.appendChild(elemento('p', null, 'Falha ao consultar o servidor. Ele está rodando?'));
   } finally {
-    mensagens.scrollTop = mensagens.scrollHeight;
+    mostrarComecoDaResposta(bolhaAssistente);
   }
 }
 
@@ -213,7 +220,7 @@ async function perguntar(texto) {
     campo.disabled = false;
     botao.disabled = false;
     campo.focus();
-    mensagens.scrollTop = mensagens.scrollHeight;
+    mostrarComecoDaResposta(bolhaAssistente);
   }
 }
 
