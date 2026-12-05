@@ -82,6 +82,16 @@ const servidor = http.createServer(async (req, res) => {
       return json(res, 200, { procedimentos: listar(lerProcedimentos(DIR_PROCEDIMENTOS)) });
     }
 
+    // acesso direto a uma rotina da lista lateral: sem pergunta para
+    // adivinhar, então mostra o procedimento inteiro (visão geral).
+    if (url.pathname === '/api/procedimento' && req.method === 'GET') {
+      const arquivo = url.searchParams.get('arquivo') || '';
+      const procedimentos = lerProcedimentos(DIR_PROCEDIMENTOS);
+      const resposta = responderArquivo(procedimentos, arquivo, '');
+      if (!resposta) return json(res, 404, { tipo: 'nao_encontrado', mensagem: 'Rotina não encontrada.' });
+      return json(res, 200, resposta);
+    }
+
     if (url.pathname === '/api/ask' && req.method === 'POST') {
       const corpo = JSON.parse((await lerCorpo(req)) || '{}');
       const pergunta = String(corpo.pergunta || '');

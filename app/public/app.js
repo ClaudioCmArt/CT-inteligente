@@ -157,6 +157,28 @@ function renderizarNaoEncontrado(dados, bolha) {
   bolha.appendChild(elemento('p', null, 'Se a rotina existe, ela ainda não foi documentada.'));
 }
 
+async function abrirProcedimento(proc) {
+  const bolhaUsuario = adicionarMensagem('usuario');
+  bolhaUsuario.appendChild(elemento('p', null, proc.titulo));
+
+  const bolhaAssistente = adicionarMensagem('assistente');
+  bolhaAssistente.appendChild(elemento('p', 'pensando', 'abrindo a rotina…'));
+
+  try {
+    const resposta = await fetch(`/api/procedimento?arquivo=${encodeURIComponent(proc.arquivo)}`);
+    const dados = await resposta.json();
+    bolhaAssistente.innerHTML = '';
+
+    if (dados.tipo === 'resposta') renderizarResposta(dados, bolhaAssistente);
+    else bolhaAssistente.appendChild(elemento('p', null, dados.mensagem || 'Não encontrei essa rotina.'));
+  } catch (erro) {
+    bolhaAssistente.innerHTML = '';
+    bolhaAssistente.appendChild(elemento('p', null, 'Falha ao consultar o servidor. Ele está rodando?'));
+  } finally {
+    mensagens.scrollTop = mensagens.scrollHeight;
+  }
+}
+
 async function perguntar(texto) {
   const pergunta = texto.trim();
   if (!pergunta) return;
@@ -211,10 +233,13 @@ async function carregarProcedimentos() {
     lista.innerHTML = '';
     for (const proc of dados.procedimentos) {
       const item = elemento('li');
-      item.appendChild(elemento('span', null, proc.titulo));
+      const botao = elemento('button', 'item-procedimento', proc.titulo);
+      botao.type = 'button';
+      botao.title = 'Abrir esta rotina';
+      botao.addEventListener('click', () => abrirProcedimento(proc));
+      item.appendChild(botao);
       const selo = elemento('span', `selo${proc.validado ? ' ok' : ''}`,
         proc.validado ? 'validado' : 'rascunho');
-      item.appendChild(document.createElement('br'));
       item.appendChild(selo);
       lista.appendChild(item);
     }
